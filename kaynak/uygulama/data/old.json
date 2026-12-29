@@ -1,0 +1,6864 @@
+{
+"M": {
+"mini": "Mini 5 Pro",
+"mavic": "Mavic 3T",
+"neo": "Neo 2"
+},
+"F": {
+"kurulum": {
+"mini": [
+[
+"Bataryayı şarj edin",
+"Bataryayı DJI şarj cihazıyla tam doldurun. En uygun sıcaklık 22 – 28 °C’dir.",
+"charge",
+"Şişmiş, ezilmiş, ıslanmış veya yanık kokan bataryayı şarj etmeyin."
+],
+[
+"Koruyucuyu çıkarın",
+"Gimbal ve kamerayı saran koruyucuyu çıkarın. Takılıyken açarsanız drone’un kendini kontrol etmesi bozulabilir.",
+"cover"
+],
+[
+"Bataryayı uyandırın",
+"Güç düğmesine bir kez kısa basın. Batarya ışıkları yanar.",
+"power"
+],
+[
+"Kolları açın",
+"Kolları açın. Sağ arka kol açılınca drone kendiliğinden çalışır.",
+"arm1"
+],
+[
+"Kumandayı hazırlayın",
+"Çubukları takın. RC-N3 kullanıyorsanız telefonu kabloyla bağlayın.",
+"stick",
+0,
+"Android soru sorarsa “yalnızca şarj” seçeneğini seçin."
+],
+[
+"Etkinleştirin",
+"Kumandayı veya telefonu internete bağlayın. DJI Fly uygulamasındaki adımları izleyin ve çıkan güncellemeyi yükleyin.",
+"phone"
+],
+[
+"Kumandayı eşleştirin",
+"DJI Fly kamera ekranında Ayarlar > Kontrol > Yeniden eşleştir seçeneğine dokunun. Sonra drone’un güç düğmesini 4 saniyeden uzun basılı tutun.",
+"link",
+0,
+"İki bip sesi eşleştiğini gösterir."
+]
+],
+"mavic": [
+[
+"Bataryaları şarj edin",
+"Drone bataryası yaklaşık 1 saat 20 dakikada dolar. Kumandayı da USB-C ile şarja takarak uyandırın.",
+"charge",
+"Şişmiş, ezilmiş, ıslanmış veya yanık kokan bataryayı şarj etmeyin."
+],
+[
+"Koruyucuyu çıkarın",
+"Gimbal ve kamerayı saran koruyucuyu çıkarın. Takılıyken açarsanız drone’un kendini kontrol etmesi bozulabilir.",
+"cover"
+],
+[
+"Kolları sırayla açın",
+"Önce ön kolları (1), sonra arka kolları (2) açın.",
+"arms"
+],
+[
+"Pervaneleri takın",
+"İşaretli pervaneyi işaretli motora koyun. Bastırıp ok yönünde kilitlenene kadar çevirin.",
+"twist"
+],
+[
+"Bataryayı takın",
+"İki mandal da tık sesi verene kadar itin.",
+"battin",
+"Yerine oturmayan batarya uçuşta gevşeyebilir."
+],
+[
+"Kumanda çubuklarını takın",
+"Çubukları vidalayın, antenleri açın.",
+"stick"
+],
+[
+"Etkinleştirin",
+"Kumandayı veya telefonu internete bağlayın. DJI Pilot 2 uygulamasındaki adımları izleyin ve çıkan güncellemeyi yükleyin.",
+"phone"
+],
+[
+"Kumandayı eşleştirin",
+"DJI Pilot 2’de kumanda eşleştirmeye dokunun veya C1, C2 ve kayıt düğmesine birlikte basın. Sonra drone’un güç düğmesini 4 saniyeden uzun tutun.",
+"link"
+]
+],
+"neo": [
+[
+"Bataryayı şarj edin",
+"Bataryayı DJI şarj cihazıyla tam doldurun. En uygun sıcaklık 22 – 28 °C’dir.",
+"charge",
+"Şişmiş, ezilmiş, ıslanmış veya yanık kokan bataryayı şarj etmeyin."
+],
+[
+"Bataryayı takın",
+"Bataryayı tık sesi gelene kadar yerine itin.",
+"battin"
+],
+[
+"Koruyucuyu çıkarın",
+"Gimbal ve kamerayı saran koruyucuyu çıkarın. Takılıyken açarsanız drone’un kendini kontrol etmesi bozulabilir.",
+"cover"
+],
+[
+"Drone’u açın",
+"Güç düğmesine bir kez kısa basın, sonra basılı tutun.",
+"power"
+],
+[
+"Telefonu bağlayın",
+"Bluetooth, Wi-Fi ve konumu açın. DJI Fly’daki bağlantı rehberini izleyin.",
+"phone"
+],
+[
+"Etkinleştirin",
+"Kumandayı veya telefonu internete bağlayın. DJI Fly uygulamasındaki adımları izleyin ve çıkan güncellemeyi yükleyin.",
+"phone"
+]
+]
+},
+"pervane": {
+"neo": [
+[
+"Drone’u kapatın, bataryayı çıkarın",
+"Drone tamamen kapansın. Batarya mandallarına basıp bataryayı düz çekin.",
+"batt",
+"Drone açıkken bataryayı çıkarmayın."
+],
+[
+"Korumayı ayırın",
+"Drone’u ters çevirin. Korumanın ortasına basın, ön çıkıntıyı kaldırın, sonra kenar tokalarını açın.",
+"guard",
+"Korumayı yana zorlamayın, kırılabilir."
+],
+[
+"Eski vidayı sökün",
+"Kutudaki tornavidayla ortadaki vidayı çıkarın ve pervaneyi kaldırın. Eski vidayı atın.",
+"unscrew"
+],
+[
+"Doğru pervaneyi eşleştirin",
+"İşaretli pervane işaretli motora, işaretsiz pervane işaretsiz motora gider.",
+"match",
+"Ters takılan pervane drone’un düzgün uçmasını engeller."
+],
+[
+"Yeni vidayı sıkın",
+"Yeni pervaneyle gelen vidayı kullanın. Tornavidayı dik tutun, vida başı düz oturunca durun.",
+"screw",
+"Aşırı sıkmayın."
+],
+[
+"Elle çevirip kontrol edin",
+"Her pervane serbest dönmeli. Çatlak, kırık veya eğri pervaneyi değiştirin.",
+"spin"
+],
+[
+"Korumayı geri takın",
+"Önce ön çıkıntıyı hizalayın, sonra bütün tokaları kapatın.",
+"guard",
+"Gevşek koruma ön LiDAR’ı engelleyebilir.",
+"Vidaları her 30 uçuş saatinde kontrol edin."
+]
+],
+"mavic": [
+[
+"Drone’u kapatın, bataryayı çıkarın",
+"Drone tamamen kapansın. Batarya mandallarına basıp bataryayı düz çekin.",
+"batt",
+"Drone açıkken bataryayı çıkarmayın."
+],
+[
+"Eski pervaneyi çıkarın",
+"Pervaneye bastırın ve ok yönünün tersine çevirin. Yerinden çıkar.",
+"twist"
+],
+[
+"Doğru pervaneyi eşleştirin",
+"İşaretli pervane işaretli motora, işaretsiz pervane işaretsiz motora gider.",
+"match",
+"Ters takılan pervane drone’un düzgün uçmasını engeller."
+],
+[
+"Yeni pervaneyi kilitleyin",
+"Bastırıp ok yönünde kilitlenene kadar çevirin.",
+"twist",
+0,
+"Kılavuzdaki pervane modeli: 9453F."
+],
+[
+"Elle çevirip kontrol edin",
+"Her pervane serbest dönmeli. Çatlak, kırık veya eğri pervaneyi değiştirin.",
+"spin"
+]
+],
+"mini": [
+[
+"Drone’u kapatın, bataryayı çıkarın",
+"Drone tamamen kapansın. Batarya mandallarına basıp bataryayı düz çekin.",
+"batt",
+"Drone açıkken bataryayı çıkarmayın."
+],
+[
+"Renkleri eşleştirin",
+"Mini 5 Pro pervanelerinde gri veya turuncu ok bulunur. Gri işaretli pervane gri işaretli motora, turuncu işaretli pervane turuncu işaretli motora gider.",
+"match",
+"Ters takılan pervane drone’un düzgün uçmasını engeller."
+],
+[
+"Eski pervaneyi çıkarın",
+"Motoru sabit tutun, pervaneyi aşağı bastırıp çevirin. Gri işaretli saat yönünde, turuncu işaretli saat yönünün tersine çevrilince çıkar.",
+"twist",
+0,
+"Vida ve alet gerekmez."
+],
+[
+"Yeni pervaneyi kilitleyin",
+"Aynı renkteki motora oturtun, bastırıp ok yönünde kilitlenene kadar çevirin. Gri saat yönünün tersine, turuncu saat yönünde kilitlenir.",
+"twist",
+"Pervane yerinden oynuyorsa kilitlenmemiştir, yeniden takın.",
+"Yalnız Mini 5 Pro’nun orijinal pervanesini kullanın."
+],
+[
+"Elle çevirip kontrol edin",
+"Her pervane serbest dönmeli. Çatlak, kırık veya eğri pervaneyi değiştirin.",
+"spin"
+]
+]
+},
+"sokum": [
+[
+"Drone’u kapatın, bataryayı çıkarın",
+"Drone tamamen kapansın. Batarya mandallarına basıp bataryayı düz çekin.",
+"batt",
+"Drone açıkken bataryayı çıkarmayın."
+],
+[
+"Fotoğraf çekin, vidaları ayırın",
+"Her adımdan önce fotoğraf çekin. Vidaları çıktıkları yere göre ayrı bölmelere koyun.",
+"photo",
+0,
+"Temiz, aydınlık ve statik elektriğe karşı korumalı bir yerde çalışın."
+],
+[
+"Gövde vidalarını sökün",
+"Uygun uçlu tornavidayı dik tutun ve bastırarak çevirin.",
+"unscrew"
+],
+[
+"Kapağı gevşetin",
+"Plastik aleti birleşim çizgisine sokup yavaşça ilerleyin.",
+"pry",
+"Kapak açılmıyorsa zorlamayın. Gizli vida arayın."
+],
+[
+"Kapağın altına bakın",
+"Kapağı birkaç santim kaldırıp bağlı kablo var mı kontrol edin.",
+"under",
+"Hızlı çekerseniz kablo veya soket kopabilir."
+],
+[
+"Şerit kabloları ayırın",
+"Kilitli soketse önce kilidi açın. Bastırmalı soketse plastik aletle dik kaldırın.",
+"ribbon"
+],
+[
+"Anten kablolarını ayırın",
+"Küçük yuvarlak soketleri dik kaldırın. Hangi kablonun nereye gittiğini not edin.",
+"coax"
+],
+[
+"Arızalı parçada durun",
+"Parçaya ulaşınca daha fazla sökmeyin. Her ek söküm yeni bir risk getirir.",
+"stop"
+]
+],
+"montaj": [
+[
+"Yeni parçayı karşılaştırın",
+"Model kodu, soket sayısı ve vida delikleri eskisiyle aynı olmalı.",
+"compare"
+],
+[
+"Kabloları yoluna yerleştirin",
+"Parçayı oturtun, kabloları fotoğraftaki kanallardan geçirin.",
+"route"
+],
+[
+"Soketleri oturtun",
+"Soketi hizalayın ve düz bastırın. Tam oturduğunu gözle kontrol edin.",
+"press"
+],
+[
+"Vidaları yerine takın",
+"Her vidayı çıktığı deliğe takın. Önce hepsini hafif, sonra çaprazlama sıkın.",
+"long",
+"Uzun vida kartı veya bataryayı delebilir."
+],
+[
+"Hareketi kontrol edin",
+"Kolları açıp kapatın, gimbalı elle hafifçe oynatın. Takılma olmamalı.",
+"move"
+],
+[
+"Teste geçin",
+"Bataryayı takmadan önce içeride vida kalmadığından emin olun. Sonra “Test” sekmesini izleyin.",
+"battin",
+"Pervaneleri henüz takmayın."
+]
+],
+"test": [
+[
+"Pervanesiz açın",
+"Drone’u masada açın. Dinleyin, koklayın, ısınmayı kontrol edin.",
+"bench",
+"Koku, duman veya aşırı ısınma varsa hemen kapatın."
+],
+[
+"Hataları okuyun",
+"Uygulamadaki uyarıları ve drone ışıklarını kontrol edin. Anlamları “Işıklar” sekmesinde.",
+"phone"
+],
+[
+"IMU kalibrasyonu",
+"Drone’u düz ve sabit yüzeye koyun. Uygulamadaki sensör kalibrasyonunu başlatın.",
+"level"
+],
+[
+"Pusula kalibrasyonu",
+"Açık alanda, uygulama ekranındaki yönlere göre drone’u çevirin.",
+"compass"
+],
+[
+"Gimbal kalibrasyonu",
+"Düz yüzeyde başlatın ve bitene kadar dokunmayın.",
+"gimbal",
+0,
+"Gimbal parçası değiştiyse uygulamadaki kalibrasyon yetmeyebilir; servis yazılımı gerekebilir."
+],
+[
+"1 metrede test edin",
+"Drone’u kapatıp pervaneleri takın. Açık alanda, insanlardan uzakta 30 saniye havada tutun.",
+"hover",
+"Kayma, titreme veya farklı motor sesi varsa hemen indirin."
+]
+],
+"kol": {
+"mini": [
+[
+"Hasarı kontrol edin",
+"Videoda ön kol gövde menteşesinden kırık. Kolu, motoru ve gimbalı inceleyip neyin değişeceğine karar verin.",
+"stop",
+"Bataryayı çıkarın.",
+"Yedek kol ve motor kablosunu önceden hazırlayın.",
+10
+],
+[
+"Vidalar ve üst kapak",
+"Batarya yuvasındaki ve gövdedeki vidaları sökün, mavi plastik açma aletiyle üst kapağı gevşetin.",
+"pry",
+"Üst kapakta GNSS anten kablosu bağlı. Kapağı hızlı çekmeyin.",
+0,
+70
+],
+[
+"İçini açın",
+"Kapağı yana yatırın, anten kablosunu koruyun. Yapışkanları sıcak havayla yumuşatın.",
+"under",
+"Plastiği aşırı ısıtmayın.",
+0,
+129
+],
+[
+"İç parçaları alın",
+"Orta gövdeye ulaşana kadar modülleri sökün. Her kablonun yolunu fotoğraflayın.",
+"ribbon",
+0,
+"Orta gövdede ince motor kabloları ve turuncu anten kablosu görülür.",
+263
+],
+[
+"Motor kablolarının lehimi",
+"Kartın üzerindeki motor kablolarını havya ve cımbızla ayırın.",
+"coax",
+"Kablo renklerini ve lehim noktalarını mutlaka önceden fotoğraflayın.",
+"Lehim deneyimi şart. Yoksa servise bırakın.",
+527
+],
+[
+"Kolu menteşeden sökün",
+"Menteşe vidasını sökün, kartı kaldırın ve kolu kablolarıyla birlikte çıkarın.",
+"unscrew",
+0,
+"Kabloları gövde içinden zorlamadan geçirin.",
+588
+],
+[
+"Koldaki parçaları ayırın",
+"Sıcak havayla yapışkanı yumuşatıp kol üzerindeki küçük parçaları ayırın.",
+"stop",
+"Kola ve motora uzun süre ısı vermeyin.",
+0,
+648
+],
+[
+"Kabloları yeni koldan geçirin",
+"İnce teli kılavuz olarak kolun içinden geçirin, motor kablolarını onunla çekin.",
+"route",
+"Kablo keskin kenara sürtmesin, bükülmesin.",
+0,
+790
+],
+[
+"Kartı yerine koyun ve sabitleyin",
+"Kolu takın, kabloları eski yoluna yerleştirin, lehimleyin. Kablo ve soketleri yapıştırıcıyla sabitleyin.",
+"press",
+"Lehim noktaları birbirine değmesin.",
+0,
+922
+],
+[
+"Vidalayın",
+"Modülleri ve vidaları sırayla takın. Termal pedleri yerinde bırakın.",
+"unscrew",
+0,
+"Kol açılıp kapanırken kabloları izleyin.",
+1054
+],
+[
+"Kapağı kapatın",
+"Üst kapağı hizalayıp kenarlardan bastırın, kalan vidaları takın.",
+"long",
+"Kapak kapanmıyorsa sıkışan kablo arayın.",
+"İlk açılışı pervanesiz yapın, sonra test bölümüne geçin.",
+1185
+]
+],
+"mavic": [
+[
+"Hasarı görün, aletleri hazırlayın",
+"Videoda Mavic 3 Enterprise’ın arka sol kolu değişiyor. Sizdeki kolu inceleyin, aynı tarafın yedek kolunu alın.",
+"stop",
+"Bataryayı ve pervaneleri çıkarın.",
+"Gerekenler: havya, T5 ve PH000 tornavida, cımbız, plastik açma aleti. Usta bu işin 3 ile 6 saat sürdüğünü söylüyor.",
+14
+],
+[
+"Alt sensör kapağını açın",
+"Alt vidaları T5 ile sökün. Kapağı kaldırın, içerideki kablo braketini PH000 ile söküp soketi ayırın.",
+"under",
+"Kapak kabloyla bağlıdır. Hızlı çekmeyin.",
+"Bir vidanın üstünde yapıştırıcı var; önce onu cımbızla alın.",
+49
+],
+[
+"Dış kabuğun vidalarını sökün",
+"Kabuğu tutan vidaları T5 ile sırayla sökün. Küçük plastik parçaları da çıkarın.",
+"unscrew",
+"Kameranın yanındaki gizli vidayı sökerken kameranın kendi vidalarına dokunmayın.",
+"Vidaları söktüğünüz sırayla bölmeli kutuya dizin.",
+93
+],
+[
+"Arkadaki siyah kapağı çıkarın",
+"Dronu çevirin. Batarya yuvası tarafındaki gizli vidaları sökün, sonra siyah kapağı çıkarın.",
+"pry",
+"Kapak gelmiyorsa zorlamayın. Altta sökülmemiş vida vardır.",
+0,
+133
+],
+[
+"Dış kabuğu kaldırın",
+"Ön kapağı açma aletiyle kaldırıp altındaki iki vidayı sökün. Ön kolların altındaki iki gizli vidayı da alın, kabuğu kaldırın.",
+"pry",
+"Metal alet plastiği ezebilir. Plastik açma aleti kullanın.",
+"Kolları kapatınca gizli vidalara ulaşmak kolaylaşır.",
+184
+],
+[
+"Fanı ve soğutucuyu alın",
+"Braket, arka sensör ve fan vidalarını PH000 ile sökün. Fanı alın, soğutucuyu plastik aletle kaldırın.",
+"unscrew",
+"Termal macunu silmeyin. Soğutucu bir yerden takılıyorsa vida arayın.",
+0,
+260
+],
+[
+"Anten ve ışık kablosunu ayırın",
+"Anten kablosunu gövdenin içinden yavaşça çekin. Kolun ışık soketini ayırıp kabloyu açın.",
+"ribbon",
+"Diğer kolun kablolarını koparmayın.",
+"Işık kablosu kırmızı, sarı ve siyahtır. Yolunu önceden fotoğraflayın.",
+360
+],
+[
+"Motor kablolarının lehimini sökün",
+"Lehimin üstündeki koruyucu tabakayı havyayla yumuşatın. Kabloları tek tek ısıtıp ayırın.",
+"coax",
+"Kabloların yerini önceden fotoğraflayın. Isıyı uzun süre tutmayın.",
+"Lehim deneyiminiz yoksa bu adımı servise bırakın.",
+401
+],
+[
+"Kolu ve menteşe braketini çıkarın",
+"Kabloları gövdeden geçirip kolu alın. Batarya yuvasındaki iki vidayı PH000 ile sökün, menteşe braketini çıkarın.",
+"unscrew",
+0,
+"Arka plastiği yalnızca kablolar geçecek kadar aralayın.",
+466
+],
+[
+"Yeni kolu takın",
+"Kabloları önce braketten, sonra gövdeden geçirin. Kolu yuvasına oturtup braketi vidalayın.",
+"route",
+"Kablo braketin altında ezilmesin.",
+"Vidaları sıkmadan önce kolun rahat açılıp kapandığını deneyin.",
+506
+],
+[
+"Kabloları lehimleyin",
+"Lehim noktalarına lehim pastası sürün. Her kabloyu fotoğraftaki eski yerine lehimleyin, sonra temizleyin.",
+"coax",
+"Lehimler birbirine değmesin. Değerse bakır örgüyle alıp yeniden yapın.",
+"En son lehimlerin üstüne yalıtkan koruyucu sürün.",
+694
+],
+[
+"Toplayın ve deneyin",
+"Soğutucuyu, fanı, anteni ve soketleri takın. Son vidalardan önce dronu bir kez açıp kol ışığını kontrol edin.",
+"long",
+"İlk açılışı pervanesiz yapın.",
+"Ardından Test bölümündeki adımları uygulayın.",
+787
+]
+]
+}
+},
+"TD": {
+"mini": [
+[
+"Bataryayı çıkarın",
+"Drone tamamen kapalı olsun, bataryayı çıkarın. Vidaları koymak için mıknatıslı mat hazırlayın.",
+"batt"
+],
+[
+"Üst kapağın 4 vidası",
+"İki vida etiketlerin altında, iki vida gimbalın arkasında.",
+"unscrew"
+],
+[
+"Üst kapağı açın",
+"Arkadan, şarj girişi tarafından plastik aletle başlayın.",
+"pry",
+"Kapakta anten kablosu var. Hızlı çekmeyin. UV yapıştırıcıyı ılık havayla yumuşatın; plastiği aşırı ısıtmayın."
+],
+[
+"Gimbal kablosunu ayırın",
+"Siyah koruyucu filmi ısıtıp sökün. Vidayı ve metal braketi çıkarın, gimbal sinyal kablosunu anakarttan ayırın. Gövdeye yapışık kısmı ısıtarak serbest bırakın.",
+"ribbon"
+],
+[
+"Ön üst sensörü gevşetin",
+"İki vidasını sökün ve modülü hafifçe kaldırın. Kabloları bağlı olduğu için tamamen çekmeyin.",
+"under",
+"Kablolardan biri çok incedir. Emin değilseniz önce onu ayırın."
+],
+[
+"Alt kapağı çıkarın",
+"Gimbalın üst bağlantısındaki 2 vidayı sökün. Drone’u çevirin, 2 vidayı daha söküp alt kapağı alın.",
+"unscrew"
+],
+[
+"Gimbalı çıkarın",
+"Lastik titreşim sönümleyicileri çıkarın, sonra gimbal ve kamera bütününü alın. Braket sıkışırsa yanından hafifçe bastırın.",
+"stop",
+0,
+"Gimbal değişimi profesyonel kalibrasyon isteyebilir."
+],
+[
+"Anakart kablolarını ayırın",
+"Soketleri tutan yapıştırıcıyı temizleyin ve bütün kabloları ayırın.",
+"ribbon"
+],
+[
+"Soğutucu ve anakart",
+"3 vidayı sökün, soğutucuyu alın. Kartın altındaki yapışkan tabakayı ısıtarak ayırın ve kartı kaldırın.",
+"under",
+"Sağ arka koldaki küçük katlanma anahtarını eğmeyin. Zarar görürse drone kolu kapalı sanır ve kalkmaz.",
+"Termal macunu kirletmeyin."
+],
+[
+"Ön sensör ve IMU",
+"Ön sensör modülünden IMU kablosunu ısıtarak ayırıp modülü çıkarın. Sonra IMU’nun 2 adet T3 vidasını sökün.",
+"coax",
+"IMU kablosu çok ince ve hassastır."
+],
+[
+"Hoparlör",
+"2 adet T3 vidayı söküp hoparlörü alın.",
+"unscrew"
+],
+[
+"Alt sensör modülü",
+"3 vidayı sökün. Yan düğme ve ışık bulunan kabloyu yapıştırıcıyı yumuşatarak gövdeden ayırın.",
+"under",
+"Kabloyu zorla çekmeyin."
+],
+[
+"Arka kol milleri",
+"Etiketi kaldırın, altındaki vidaları sökün. Mile arkadan bastırıp gövdeden çıkarın.",
+"unscrew"
+],
+[
+"Ön kol milleri",
+"Kolu mile bağlayan 2 vidayı sökün, kolu ayırın. Sonra mili gövdeye bağlayan 3 vidayı çıkarın.",
+"unscrew"
+],
+[
+"Kol, motor ve ESC",
+"Buradan sonrası lehim ister. Kablo yolunu ve renk sırasını fotoğraflayın.",
+"stop",
+"Lehim deneyiminiz yoksa servise bırakın."
+]
+],
+"mavic": [
+[
+"Bataryayı çıkarın",
+"Drone’u kapatın. Arkadaki iki mandala basıp bataryayı düz çekin.",
+"batt",
+"Drone açıkken bataryayı çıkarmayın.",
+"Videodaki drone standart Mavic 3’tür. 3T’de kamera ve gimbal farklıdır."
+],
+[
+"Alttaki vidaları sökün",
+"Gimbal tarafındaki, yan kenardaki ve arka uçtaki vidaları sökün. Bir vida derindedir; uzun uçlu tornavida gerekir.",
+"unscrew",
+0,
+"Vidaları çıktıkları yere göre ayırın. Boyları farklıdır."
+],
+[
+"Arka kapağı çıkarın",
+"Arkada yandan görünen iki vidayı sökün. Açma aletini köşeye sokup tırnakları iki yandan sırayla açın.",
+"pry",
+"Kapak gelmiyorsa zorlamayın, kalan vida arayın."
+],
+[
+"Gimbal yanı ve ön çerçeve",
+"Gimbalın iki yanındaki vidaları sökün. Öndeki ince çerçeveyi aletle çıkarın, altındaki iki vidayı da sökün.",
+"unscrew",
+"Gimbalı sert çevirmeyin."
+],
+[
+"Arkadaki dört vida",
+"Arka kapağın altında kalan dört vidayı sökün.",
+"unscrew",
+0,
+"Vidalardan biri kalırsa üst kabuk açılmaz."
+],
+[
+"Üst kabuğu açın",
+"Aleti yan birleşim çizgisine sokun ve arkaya doğru ilerleyin. Karşı kenarı da açıp kabuğu kaldırın.",
+"pry",
+"Aleti derine sokmayın, içeride kablolar var."
+],
+[
+"Fanı çıkarın",
+"Fanın vidalarını sökün ve fanı yavaşça kaldırın.",
+"under",
+"Fan kablosu bağlı olabilir, hızlı çekmeyin.",
+"Pembe termal pedleri kirletmeyin. Toplarken yeniden kullanılır."
+],
+[
+"Soğutucuyu çıkarın",
+"Arkadaki ve yanlardaki vidaları sökün. Soğutucuya bağlı kabloyu ayırın, sonra soğutucuyu arka ucundan kaldırın.",
+"under",
+"Yapışık kalırsa zorlamayın, kalan vida arayın.",
+"Pedlerin yerini fotoğraflayın."
+],
+[
+"GPS modülünü çıkarın",
+"Köşelerdeki vidaları sökün. Modülü iki elle düz kaldırın ve kablosunu ayırın.",
+"ribbon",
+"Kablo bağlıyken modülü çekmeyin."
+],
+[
+"Anten kablolarını ayırın",
+"Yapıştırıcıyı temizleyin. Anten uçlarını cımbızla dik kaldırın, kabloyu kanalından çıkarın.",
+"coax",
+0,
+"Hangi kablonun nereye gittiğini fotoğraflayın."
+],
+[
+"Görüş sensörlerini çıkarın",
+"İki kenardaki soketleri ayırın. Ön ve arka görüş sensörleri tek çerçeve halinde çıkar.",
+"coax",
+"Çerçeve incedir, bükmeyin."
+],
+[
+"Anakartı çıkarın",
+"Vidaları sökün, soketleri ayırın. Kartı hafif kaldırıp alttaki gimbal şerit kablosunu ayırın, sonra kartı alın.",
+"ribbon",
+"Şerit kablo ayrılmadan kartı çekmeyin, kablo kopar.",
+"Anakart değişirse kalibrasyon gerekir. Gimbal kalibrasyonu servis yazılımı isteyebilir."
+],
+[
+"Gimbalı çıkarın",
+"Drone’u ters çevirin. Üstteki küçük kapağı alın, yan vidaları ve kablo tutucuyu sökün. Gimbalı kablolarıyla birlikte çıkarın.",
+"stop",
+"3T’nin gimbalı ve kablosu farklı olabilir. Videodaki parçayı almayın."
+],
+[
+"Alt kapak ve alt sensörler",
+"Alt kapağın vidalarını sökün, kapağı yana yatırıp kablosunu ayırın. İçindeki görüş sensörünü ve ışık kartını çıkarın.",
+"under",
+"Kapağı hızlı kaldırmayın, kablosu bağlıdır."
+],
+[
+"ESC kartı",
+"Kart gövdenin ortasındadır. Değiştirmek için motor kablolarının lehimini sökmek gerekir.",
+"stop",
+"Lehim deneyiminiz yoksa servise bırakın. Lehimden önce batarya mutlaka çıkmış olmalı.",
+"Kablo renklerini ve yerlerini önceden fotoğraflayın."
+]
+],
+"neo": [
+[
+"Bataryayı çıkarın",
+"Drone’u kapatın. Bataryayı tutup yuvasından çekin.",
+"batt",
+"Drone açıkken bataryayı çıkarmayın.",
+"Vidaları çıktıkları yere göre ayırın."
+],
+[
+"Görüntü aktarım modülü",
+"Drone’da takılıysa önce bu modülü çıkarın. Vidası yuvasından düşmeyen tiptedir; gevşettikten sonra kapağı açın.",
+"pry",
+0,
+"Modülde arıza yoksa içini açmayın."
+],
+[
+"Koruma ve pervaneler",
+"Korumaları kancalarından ayırın, sonra pervaneleri sökün.",
+"guard",
+"Korumayı yana zorlamayın, kırılabilir.",
+"Pervane vidalarını diğer vidalarla karıştırmayın."
+],
+[
+"Gövde vidaları",
+"Alttaki görünen vidaları ve iki yandaki vidaları sökün.",
+"unscrew",
+"Etiket altında vida olup olmadığına bakın."
+],
+[
+"Kapağı yavaşça açın",
+"Kapağı aralayın ve alttaki kabloyu görün. Yapıştırıcıyı ılık havayla yumuşatıp kabloyu ayırın.",
+"under",
+"Hızlı çekmeyin, kablo kopar."
+],
+[
+"Sensörler ve soğutucu",
+"Kapağın içindeki balık gözü kamerayı ve küçük kızılötesi sensörü çıkarın.",
+"stop",
+0,
+"Mavi termal macun yeniden kullanılmayacaksa yenisini hazırlayın."
+],
+[
+"Anakart",
+"Yapıştırıcıyı temizleyin, soketleri ve antenleri ayırın. Kart yapışıktır, yavaşça kaldırın.",
+"ribbon",
+"Kart kalkmıyorsa bağlı kablo arayın, zorlamayın."
+],
+[
+"ESC kartı",
+"ESC kartı anakarttan ayrıdır. Yapıştırıcıyı ve motor kablolarının lehimini açın, iki vidayı sökün.",
+"coax",
+"Lehim ve sıcak hava deneyimi ister. Batarya mutlaka çıkmış olmalı.",
+"Kablo renklerini önceden fotoğraflayın."
+],
+[
+"Üst sensör ve pusula",
+"İnce kabloyu düşük ısıyla yavaşça kaldırın, altındaki vidaları sökün.",
+"under",
+"Pusula ve şarj girişi bu parçadadır. Kablo dardır, kolay kopar.",
+"Plastik ısıyla çabuk şekil değiştirir, ısıyı düşük tutun."
+],
+[
+"Gimbal ve hoparlör",
+"Titreşim sönümleyicilerini ve onları tutan küçük parçayı çıkarın, gimbalı alın. Hoparlör de aynı bölgededir.",
+"stop",
+"Gimbalı kablosundan çekmeyin.",
+"Küçük sabitleme parçasını kaybetmeyin."
+],
+[
+"IMU ve GPS",
+"IMU kablosunu ayırın. Vidasını söküp GPS ile birlikte olan modülü alın.",
+"coax",
+0,
+"Bu modül değişirse sensör kalibrasyonu yapın."
+],
+[
+"LiDAR ve küçük ekran",
+"Ön camı ve ekranı yapışkanından yavaşça ayırın, LiDAR kartının vidalarını sökün.",
+"pry",
+"Ekranı bükmeyin, kırılır."
+],
+[
+"Gimbalın içi, gerekirse",
+"Arkadaki tutucuyu sökün, sonra kameranın kapağını açın.",
+"stop",
+"Şerit kablo çok incedir, değiştirmesi zordur. Emin değilseniz gimbalı komple değiştirin."
+]
+]
+},
+"KD": [
+[
+"Hasarı kontrol edin",
+"Videoda ön kol gövde menteşesinden kırık. Kolu, motoru ve gimbalı inceleyip neyin değişeceğine karar verin.",
+"stop",
+"Bataryayı çıkarın.",
+"Yedek kol ve motor kablosunu önceden hazırlayın.",
+10
+],
+[
+"Vidalar ve üst kapak",
+"Batarya yuvasındaki ve gövdedeki vidaları sökün, mavi plastik açma aletiyle üst kapağı gevşetin.",
+"pry",
+"Üst kapakta GNSS anten kablosu bağlı. Kapağı hızlı çekmeyin.",
+0,
+70
+],
+[
+"İçini açın",
+"Kapağı yana yatırın, anten kablosunu koruyun. Yapışkanları sıcak havayla yumuşatın.",
+"under",
+"Plastiği aşırı ısıtmayın.",
+0,
+129
+],
+[
+"İç parçaları alın",
+"Orta gövdeye ulaşana kadar modülleri sökün. Her kablonun yolunu fotoğraflayın.",
+"ribbon",
+0,
+"Orta gövdede ince motor kabloları ve turuncu anten kablosu görülür.",
+263
+],
+[
+"Motor kablolarının lehimi",
+"Kartın üzerindeki motor kablolarını havya ve cımbızla ayırın.",
+"coax",
+"Kablo renklerini ve lehim noktalarını mutlaka önceden fotoğraflayın.",
+"Lehim deneyimi şart. Yoksa servise bırakın.",
+527
+],
+[
+"Kolu menteşeden sökün",
+"Menteşe vidasını sökün, kartı kaldırın ve kolu kablolarıyla birlikte çıkarın.",
+"unscrew",
+0,
+"Kabloları gövde içinden zorlamadan geçirin.",
+588
+],
+[
+"Koldaki parçaları ayırın",
+"Sıcak havayla yapışkanı yumuşatıp kol üzerindeki küçük parçaları ayırın.",
+"stop",
+"Kola ve motora uzun süre ısı vermeyin.",
+0,
+648
+],
+[
+"Kabloları yeni koldan geçirin",
+"İnce teli kılavuz olarak kolun içinden geçirin, motor kablolarını onunla çekin.",
+"route",
+"Kablo keskin kenara sürtmesin, bükülmesin.",
+0,
+790
+],
+[
+"Kartı yerine koyun ve sabitleyin",
+"Kolu takın, kabloları eski yoluna yerleştirin, lehimleyin. Kablo ve soketleri yapıştırıcıyla sabitleyin.",
+"press",
+"Lehim noktaları birbirine değmesin.",
+0,
+922
+],
+[
+"Vidalayın",
+"Modülleri ve vidaları sırayla takın. Termal pedleri yerinde bırakın.",
+"unscrew",
+0,
+"Kol açılıp kapanırken kabloları izleyin.",
+1054
+],
+[
+"Kapağı kapatın",
+"Üst kapağı hizalayıp kenarlardan bastırın, kalan vidaları takın.",
+"long",
+"Kapak kapanmıyorsa sıkışan kablo arayın.",
+"İlk açılışı pervanesiz yapın, sonra test bölümüne geçin.",
+1185
+]
+],
+"RP": {
+"drone": [
+"Drone, üstten",
+"Gövde ve kapaklar",
+"0:01",
+1000,
+859
+],
+"ustkapak": [
+"Üst kapak",
+"Gövde ve kapaklar",
+"25:37",
+578,
+934
+],
+"altkapak": [
+"Alt kapak",
+"Gövde ve kapaklar",
+"25:37",
+532,
+580
+],
+"ustacik": [
+"Üst kapak açıkken içi",
+"Gövde ve kapaklar",
+"5:43",
+760,
+1000
+],
+"altgovde": [
+"Alt kapak açıkken altı",
+"Gövde ve kapaklar",
+"20:35",
+865,
+1000
+],
+"icgovde": [
+"Anakart çıkınca gövdenin içi",
+"Gövde ve kapaklar",
+"30:26",
+757,
+1000
+],
+"onkol": [
+"Ön kol ve motoru",
+"Kollar ve miller",
+"25:00",
+1000,
+490
+],
+"arkakol": [
+"Arka kol",
+"Kollar ve miller",
+"25:00",
+1000,
+394
+],
+"onmil": [
+"Ön kol mili (cımbız ucunda)",
+"Kollar ve miller",
+"24:18",
+382,
+354
+],
+"arkamil": [
+"Arka kol mili",
+"Kollar ve miller",
+"23:29",
+278,
+378
+],
+"gimbal": [
+"Gimbal ve kamera, tek parça",
+"Gimbal ve kamera",
+"25:37",
+510,
+666
+],
+"gkamera": [
+"Kamera başlığı",
+"Gimbal ve kamera",
+"10:19",
+446,
+398
+],
+"gsogutucu": [
+"Kameranın arka soğutucusu",
+"Gimbal ve kamera",
+"10:19",
+454,
+422
+],
+"gkol1": [
+"Gimbal kolu, motorlu taraf",
+"Gimbal ve kamera",
+"10:19",
+638,
+562
+],
+"gkol2": [
+"Gimbal kolu, karşı taraf",
+"Gimbal ve kamera",
+"10:19",
+638,
+530
+],
+"gkol3": [
+"U biçimli gimbal kolu",
+"Gimbal ve kamera",
+"10:19",
+688,
+408
+],
+"gmotor": [
+"Gimbal motor gövdesi",
+"Gimbal ve kamera",
+"10:19",
+382,
+518
+],
+"gstator": [
+"Gimbal motorunun iç parçası",
+"Gimbal ve kamera",
+"10:19",
+250,
+334
+],
+"kablo": [
+"Gimbal sinyal kablosu",
+"Gimbal ve kamera",
+"10:21",
+1000,
+320
+],
+"anakart2": [
+"Anakart, üst yüz",
+"Elektronik",
+"31:27",
+633,
+1000
+],
+"anakartarka": [
+"Anakart, alt yüz",
+"Elektronik",
+"15:21",
+723,
+1000
+],
+"kartyerinde": [
+"Anakart gövdede, soğutucusu takılı",
+"Elektronik",
+"12:33",
+769,
+1000
+],
+"sogutucu2": [
+"Soğutucu",
+"Elektronik",
+"13:20",
+866,
+674
+],
+"pedler": [
+"Soğutucunun altı ve termal pedler",
+"Elektronik",
+"31:59",
+890,
+674
+],
+"batarya": [
+"Batarya",
+"Elektronik",
+"25:37",
+454,
+594
+],
+"onsensor": [
+"Ön üst sensör modülü",
+"Sensörler ve hoparlör",
+"25:37",
+490,
+494
+],
+"altsensor": [
+"Alt sensör modülü ve kablosu",
+"Sensörler ve hoparlör",
+"25:37",
+508,
+476
+],
+"altsensor2": [
+"Alt sensör, yakından",
+"Sensörler ve hoparlör",
+"21:55",
+858,
+558
+],
+"imu2": [
+"IMU ve ince kablosu",
+"Sensörler ve hoparlör",
+"18:27",
+1000,
+497
+],
+"hoparlor2": [
+"Hoparlör",
+"Sensörler ve hoparlör",
+"19:24",
+1000,
+572
+],
+"aletler": [
+"Videoda kullanılan aletler",
+"Aletler",
+"1:01",
+1000,
+508
+],
+"z-anten": [
+"Anten kablosunun bağlandığı yer",
+"Yakın çekimler",
+"3:52",
+1280,
+720
+],
+"z-soket": [
+"Gimbal soketi ve geniş soket",
+"Yakın çekimler",
+"11:27",
+1280,
+720
+],
+"z-imu": [
+"IMU soketi",
+"Yakın çekimler",
+"31:12",
+1280,
+720
+],
+"z-mil": [
+"Ön milin üç vidası",
+"Yakın çekimler",
+"24:01",
+1280,
+720
+],
+"z-motor": [
+"Motor kablolarının yolu",
+"Yakın çekimler",
+"25:12",
+1280,
+720
+],
+"pervane": [
+"Pervane",
+"Kollar ve miller",
+"4:43",
+415,
+250
+],
+"z-guc": [
+"Güç düğmesi ve dört ışık",
+"Yakın çekimler",
+"0:17",
+960,
+540
+],
+"z-typec": [
+"Type-C şarj girişi (solda) ve hafıza kartı yuvası",
+"Yakın çekimler",
+"43:15",
+960,
+540
+],
+"z-gri": [
+"Gri işaret: saat yönünün tersine kilitlenir",
+"Yakın çekimler",
+"35:27",
+960,
+539
+],
+"z-turuncu": [
+"Turuncu işaret: saat yönünde kilitlenir",
+"Yakın çekimler",
+"35:33",
+960,
+540
+],
+"z-ilk": [
+"Açılışta kol ışıkları ve gimbal testi",
+"Yakın çekimler",
+"43:58",
+960,
+538
+],
+"Mkatli": [
+"Drone, kolları kapalı",
+"Gövde ve kapaklar",
+"0:13",
+563,
+1000
+],
+"Mustkabuk": [
+"Üst kabuk",
+"Gövde ve kapaklar",
+"20:17",
+588,
+1000
+],
+"Markakapak2": [
+"Arka kapak",
+"Gövde ve kapaklar",
+"20:17",
+436,
+260
+],
+"Monkapak": [
+"Öndeki ince çerçeve",
+"Gövde ve kapaklar",
+"20:17",
+504,
+208
+],
+"Mgimkapak": [
+"Gimbalın üstündeki kapak",
+"Gövde ve kapaklar",
+"20:17",
+352,
+256
+],
+"Mic": [
+"Üst kabuk açıkken içi",
+"Gövde ve kapaklar",
+"6:57",
+476,
+1000
+],
+"Mickart": [
+"Soğutucu çıkınca anakart",
+"Gövde ve kapaklar",
+"9:51",
+473,
+1000
+],
+"Mgovde": [
+"Boş gövde, ortada ESC kartı",
+"Gövde ve kapaklar",
+"20:15",
+630,
+1000
+],
+"Maltkapakic": [
+"Alt kapağın içi, sensörler takılı",
+"Gövde ve kapaklar",
+"21:08",
+1000,
+506
+],
+"Marm": [
+"Ön kol, motor ve pervane",
+"Kollar ve pervane",
+"10:16",
+840,
+424
+],
+"Mgimbal": [
+"Gimbal ve kamera (standart Mavic 3)",
+"Gimbal ve kamera",
+"20:15",
+498,
+714
+],
+"Mfan": [
+"Fan",
+"Elektronik",
+"6:50",
+396,
+544
+],
+"Mfanalt": [
+"Fanın altı ve termal ped",
+"Elektronik",
+"7:11",
+350,
+374
+],
+"Mfantam": [
+"Fan, soğutucusuna takılı",
+"Elektronik",
+"20:15",
+380,
+656
+],
+"Msogutucu": [
+"Soğutucunun altı ve termal pedler",
+"Elektronik",
+"9:51",
+476,
+808
+],
+"Mgps": [
+"GPS modülü, üst yüz",
+"Elektronik",
+"10:42",
+490,
+494
+],
+"Mgpsarka": [
+"GPS modülü, alt yüz",
+"Elektronik",
+"10:42",
+572,
+532
+],
+"Manakart": [
+"Anakart, üst yüz",
+"Elektronik",
+"14:43",
+1000,
+605
+],
+"Manakartarka": [
+"Anakart, alt yüz",
+"Elektronik",
+"14:53",
+1000,
+543
+],
+"Mbatdis": [
+"Batarya",
+"Elektronik",
+"0:52",
+1000,
+740
+],
+"Mcerceve": [
+"Ön ve arka görüş sensörleri, tek çerçeve",
+"Sensörler",
+"20:14",
+468,
+1000
+],
+"Maltsensor": [
+"Alt görüş sensörü",
+"Sensörler",
+"18:45",
+830,
+494
+],
+"Mkizilotesi": [
+"Mesafe sensörü",
+"Sensörler",
+"20:15",
+218,
+142
+],
+"Mled": [
+"Alt ışık kartı",
+"Sensörler",
+"19:12",
+356,
+320
+],
+"z-Mderin": [
+"Derindeki vida, uzun uçla",
+"Yakın çekimler",
+"1:05",
+960,
+540
+],
+"z-Mon": [
+"Ön çerçevenin altındaki iki vida",
+"Yakın çekimler",
+"4:34",
+960,
+539
+],
+"z-Marka": [
+"Arkadaki dört vidanın yeri",
+"Yakın çekimler",
+"5:04.5",
+960,
+538
+],
+"z-Mesc": [
+"ESC kartı ve motor kabloları",
+"Yakın çekimler",
+"19:33.6",
+960,
+540
+],
+"z-Mfankablo": [
+"Fan kablosu ve anten kablosunun yolu",
+"Yakın çekimler",
+"35:35.5",
+960,
+541
+],
+"z-Mgimkablo": [
+"Gimbalın kabloları",
+"Yakın çekimler",
+"16:57",
+960,
+541
+],
+"z-Mguc": [
+"Güç düğmesi ve batarya ışıkları",
+"Yakın çekimler",
+"42:11.4",
+960,
+540
+],
+"z-Mhalka": [
+"Ortası beyaz halkalı pervane",
+"Yakın çekimler",
+"42:25.8",
+960,
+540
+],
+"z-Mhalkasiz": [
+"Ortası halkasız pervane",
+"Yakın çekimler",
+"42:25.8",
+960,
+540
+],
+"z-Mkamera": [
+"Açılışta gimbal testi",
+"Yakın çekimler",
+"42:19",
+960,
+540
+],
+"kdrone": [
+"Drone, pervanesiz",
+"Gövde ve kapaklar",
+"0:01",
+982,
+766
+],
+"kacik": [
+"Üst kapak açık, bütün drone",
+"Gövde ve kapaklar",
+"1:51.5",
+985,
+771
+],
+"kmotor": [
+"Motor ve kabloları",
+"Kollar ve miller",
+"12:58.6",
+914,
+1028
+],
+"kayakkapak": [
+"Ön ayağın alt kapağı",
+"Kollar ve miller",
+"12:58.6",
+396,
+281
+],
+"z-kollar": [
+"Eski kol (solda) ve yeni kol",
+"Yakın çekimler",
+"10:42",
+1100,
+1100
+],
+"z-kyeni": [
+"Yeni ön kol",
+"Yakın çekimler",
+"10:33",
+1100,
+618
+],
+"z-klehim": [
+"Motor kablolarının lehim noktaları",
+"Yakın çekimler",
+"8:01",
+1100,
+618
+],
+"z-kmkablo": [
+"Motor kablosunun koldan çıkışı",
+"Yakın çekimler",
+"12:17.2",
+1100,
+996
+],
+"z-kgovde": [
+"Orta gövde ve motor kabloları",
+"Yakın çekimler",
+"6:40",
+1100,
+852
+],
+"z-kisik": [
+"Onarımdan sonra ilk açılış",
+"Yakın çekimler",
+"21:54",
+1100,
+852
+],
+"Ndrone": [
+"Drone, üstten",
+"Gövde ve kapaklar",
+"3:49",
+1000,
+860
+],
+"Nonkapak": [
+"Gimbal koruyucusu",
+"Gövde ve kapaklar",
+"23:42",
+656,
+668
+],
+"Nustkapak": [
+"Alt kapak, soğutma kanallı",
+"Gövde ve kapaklar",
+"23:42",
+425,
+900
+],
+"Nmodul": [
+"Görüntü aktarım modülü ve antenleri",
+"Elektronik",
+"23:42",
+852,
+784
+],
+"Npervane": [
+"Üç kanatlı pervane",
+"Kollar ve pervane",
+"23:42",
+720,
+720
+],
+"Nmotor": [
+"Gimbal motorunun iç parçası",
+"Gimbal ve kamera",
+"23:42",
+228,
+236
+],
+"Nanakart": [
+"Anakart, termal macunlu",
+"Elektronik",
+"23:42",
+832,
+464
+],
+"Nesc": [
+"ESC kartı",
+"Elektronik",
+"23:42",
+492,
+568
+],
+"Ngps": [
+"IMU ve GPS modülü",
+"Elektronik",
+"23:42",
+500,
+852
+],
+"Npusula": [
+"Üst sensör ve Type-C kartı",
+"Sensörler",
+"23:42",
+900,
+618
+],
+"Nsensor": [
+"Balık gözü kamera ve kızılötesi sensör",
+"Sensörler",
+"23:42",
+422,
+900
+],
+"z-Nyuva": [
+"Batarya yuvası ve kamera",
+"Yakın çekimler",
+"4:17",
+1100,
+1045
+],
+"z-Nici": [
+"Anakart çıkınca gövdenin içi",
+"Yakın çekimler",
+"10:54",
+1100,
+618
+],
+"z-Nesc2": [
+"ESC kartı, yakından",
+"Yakın çekimler",
+"12:19",
+1100,
+618
+],
+"z-Nislemci": [
+"Bakır folyonun altındaki işlemci",
+"Yakın çekimler",
+"9:51",
+1100,
+618
+],
+"z-Ngps2": [
+"GPS anteni",
+"Yakın çekimler",
+"16:33",
+1100,
+618
+],
+"z-Nlens2": [
+"Kamera lensi, yakından",
+"Yakın çekimler",
+"21:07.4",
+1100,
+618
+],
+"z-Nlidar": [
+"LiDAR kartı, cam çıkınca",
+"Yakın çekimler",
+"17:26",
+1100,
+618
+],
+"z-Nkapakic": [
+"Alt kapağın içi ve termal macun",
+"Yakın çekimler",
+"7:39.4",
+1100,
+618
+],
+"z-Nacik": [
+"Kapak açık, anakart takılı",
+"Yakın çekimler",
+"9:09.6",
+1000,
+718
+],
+"z-Nkumanda": [
+"Kumandaya bağlı telefonda ilk açılış",
+"Yakın çekimler",
+"8:27.4",
+1000,
+792
+],
+"z-Npervanesiz": [
+"Pervanesiz ilk deneme",
+"Yakın çekimler",
+"8:20.4",
+1000,
+840
+],
+"z-Nescyer": [
+"ESC soğutucusu yerinde",
+"Yakın çekimler",
+"6:27.5",
+1000,
+733
+],
+"z-Nmotorpv": [
+"Pervane takılmadan motorlar",
+"Yakın çekimler",
+"9:49.2",
+1000,
+750
+],
+"ykasa": [
+"Orta kasa",
+"Yedek parçalar",
+"",
+760,
+437
+],
+"ysunger": [
+"Gimbal süngeri",
+"Yedek parçalar",
+"",
+460,
+336
+],
+"ybatplus": [
+"Batarya, Plus model",
+"Yedek parçalar",
+"",
+760,
+595
+],
+"ysogutucu": [
+"Soğutucu kapağı",
+"Yedek parçalar",
+"",
+712,
+536
+],
+"yustkapak": [
+"Üst kapak",
+"Yedek parçalar",
+"",
+736,
+440
+],
+"yptz": [
+"Gimbal kablosu (PTZ)",
+"Yedek parçalar",
+"",
+736,
+408
+],
+"yrubber": [
+"Gimbal lastiği",
+"Yedek parçalar",
+"",
+392,
+384
+],
+"ypervane": [
+"Pervane çifti",
+"Yedek parçalar",
+"",
+728,
+604
+],
+"ykolas": [
+"Arka sağ kol, motorlu",
+"Yedek parçalar",
+"",
+720,
+432
+],
+"yhub": [
+"Çoklu şarj istasyonu",
+"Yedek parçalar",
+"",
+592,
+532
+],
+"ykoruyucu": [
+"Gimbal koruyucusu",
+"Yedek parçalar",
+"",
+632,
+760
+],
+"yaltkasa": [
+"Alt kapak",
+"Yedek parçalar",
+"",
+624,
+720
+],
+"yanakart": [
+"Anakart seti",
+"Yedek parçalar",
+"",
+744,
+528
+],
+"yesc": [
+"ESC kartı",
+"Yedek parçalar",
+"",
+696,
+320
+],
+"ymentese": [
+"Menteşe",
+"Yedek parçalar",
+"",
+280,
+264
+],
+"yroll": [
+"Gimbal roll kolu",
+"Yedek parçalar",
+"",
+664,
+488
+],
+"yrollmotor": [
+"Gimbal roll motoru",
+"Yedek parçalar",
+"",
+480,
+440
+],
+"ykolos": [
+"Ön sol kol, motorlu",
+"Yedek parçalar",
+"",
+696,
+320
+],
+"ykolon": [
+"Ön sağ kol, motorlu",
+"Yedek parçalar",
+"",
+680,
+320
+],
+"ykolasol": [
+"Arka sol kol, motorlu",
+"Yedek parçalar",
+"",
+704,
+376
+],
+"yklips": [
+"Gimbal klipsi",
+"Yedek parçalar",
+"",
+504,
+352
+],
+"yflex": [
+"ESC şerit kablosu",
+"Yedek parçalar",
+"",
+544,
+496
+],
+"yhoparlor": [
+"Hoparlör",
+"Yedek parçalar",
+"",
+656,
+276
+],
+"yimu": [
+"IMU",
+"Yedek parçalar",
+"",
+640,
+360
+],
+"z-Mkkirik": [
+"Kırık arka kol, üstten",
+"Kol değişimi",
+"0:33.2",
+960,
+540
+],
+"z-Mkyeni": [
+"Yeni arka kol, motor ve kabloları",
+"Kol değişimi",
+"0:41.8",
+960,
+540
+],
+"z-Mkalt": [
+"Alt sensör kapağı ve kablo braketi",
+"Kol değişimi",
+"1:11.6",
+960,
+540
+],
+"z-Mkfan": [
+"Dış kabuk çıkınca fan ve GNSS anteni",
+"Kol değişimi",
+"4:06.4",
+960,
+540
+],
+"z-Mkmacun": [
+"Soğutucunun altı ve termal macun",
+"Kol değişimi",
+"5:41",
+960,
+540
+],
+"z-Mksoket": [
+"Işık soketinin bulunduğu kart",
+"Kol değişimi",
+"6:33",
+960,
+540
+],
+"z-Mklehim": [
+"Motor kablolarının lehim noktaları",
+"Kol değişimi",
+"6:52.5",
+960,
+540
+],
+"z-Mkeski": [
+"Sökülen kol, kabloları ve anteni",
+"Kol değişimi",
+"7:49",
+960,
+540
+],
+"z-Mkmentese": [
+"Batarya yuvasından menteşe vidaları",
+"Kol değişimi",
+"8:10",
+960,
+540
+],
+"z-Mkyuva": [
+"Yeni kol yuvasında, kablolar dışarıda",
+"Kol değişimi",
+"9:14.6",
+960,
+540
+],
+"z-Mkkoruma": [
+"Mavi koruyucu sürülmüş lehimler",
+"Kol değişimi",
+"13:01.2",
+960,
+540
+],
+"z-Mkled": [
+"Drone açık, kol ışığı kırmızı",
+"Kol değişimi",
+"13:57",
+960,
+540
+]
+},
+"SP": {
+"sokum": [
+[
+"drone",
+"batarya"
+],
+[
+"aletler"
+],
+[
+"ustkapak",
+"z-anten"
+],
+[
+"ustacik",
+"z-soket"
+],
+[
+"onsensor"
+],
+[
+"altkapak"
+],
+[
+"gimbal",
+"kablo"
+],
+[
+"kartyerinde",
+"z-soket"
+],
+[
+"anakart2",
+"anakartarka",
+"sogutucu2",
+"pedler"
+],
+[
+"onsensor",
+"imu2",
+"z-imu"
+],
+[
+"hoparlor2"
+],
+[
+"altsensor",
+"altsensor2",
+"altgovde"
+],
+[
+"arkamil",
+"arkakol"
+],
+[
+"onmil",
+"onkol",
+"z-mil"
+],
+[
+"onkol",
+"z-motor",
+"kmotor",
+"z-klehim"
+]
+],
+"montaj": [
+[
+"onmil",
+"arkamil",
+"onkol",
+"arkakol"
+],
+[
+"altsensor",
+"hoparlor2",
+"altgovde"
+],
+[
+"imu2",
+"onsensor",
+"z-imu"
+],
+[
+"anakart2",
+"sogutucu2",
+"pedler"
+],
+[
+"kartyerinde",
+"z-soket"
+],
+[
+"gimbal",
+"kablo"
+],
+[
+"altkapak",
+"ustkapak",
+"z-anten"
+],
+[
+"batarya",
+"z-guc",
+"z-ilk"
+]
+],
+"kol": [
+[
+"kdrone"
+],
+[
+"ustkapak"
+],
+[
+"kacik",
+"ustacik"
+],
+[
+"z-kgovde",
+"onsensor",
+"anakart2",
+"sogutucu2"
+],
+[
+"z-klehim"
+],
+[
+"onkol"
+],
+[
+"z-kollar",
+"kmotor",
+"kayakkapak",
+"z-kmkablo"
+],
+[
+"z-kyeni",
+"kmotor"
+],
+[
+"z-klehim"
+],
+[
+"anakart2",
+"sogutucu2",
+"pedler",
+"onsensor"
+],
+[
+"ustkapak",
+"altkapak",
+"z-kisik"
+]
+],
+"kurulum": [
+[
+"batarya",
+"z-typec"
+],
+[
+"gimbal"
+],
+[
+"z-guc",
+"batarya"
+],
+[
+"drone"
+],
+[],
+[],
+[
+"z-guc"
+]
+],
+"pervane": [
+[
+"batarya"
+],
+[
+"z-gri",
+"z-turuncu"
+],
+[
+"pervane",
+"z-gri",
+"z-turuncu"
+],
+[
+"pervane",
+"z-gri",
+"z-turuncu"
+],
+[
+"pervane"
+]
+],
+"test": [
+[
+"z-ilk"
+],
+[],
+[
+"imu2"
+],
+[
+"drone"
+],
+[
+"gimbal"
+],
+[
+"drone"
+]
+]
+},
+"PI": {
+"kol": [
+"onkol",
+"arkakol",
+"kmotor",
+"onmil",
+"arkamil",
+"z-klehim",
+"z-motor"
+],
+"gimbal": [
+"gimbal",
+"gkamera",
+"gsogutucu",
+"gkol1",
+"gkol2",
+"gkol3",
+"gmotor",
+"gstator",
+"kablo"
+],
+"kart": [
+"anakart2",
+"anakartarka",
+"sogutucu2",
+"pedler",
+"imu2"
+],
+"sensor": [
+"onsensor",
+"altsensor",
+"altsensor2"
+],
+"batarya": [
+"batarya",
+"z-guc",
+"z-typec"
+],
+"pervane": [
+"pervane",
+"z-gri",
+"z-turuncu"
+]
+},
+"CP": {
+"s01": [
+[
+0,
+"Mandallara basın, bataryayı arkadan düz çekin"
+]
+],
+"s02": [
+[
+0,
+"Yuvadaki etiketleri kaldırın"
+],
+[
+2.4,
+"Etiketlerin altındaki iki vidayı sökün"
+],
+[
+8.4,
+"Gimbalın arkasındaki iki vidayı sökün"
+]
+],
+"s03": [
+[
+0,
+"Arkadan, şarj girişi tarafından başlayın"
+],
+[
+5,
+"Aleti kenar boyunca yavaşça ilerletin"
+],
+[
+9,
+"Kapağı yana yatırın, hızlı çekmeyin"
+],
+[
+13,
+"Beyaz anten kablosu kapağa bağlıdır"
+],
+[
+17.48,
+"Anten ayrılınca kapağı alın"
+]
+],
+"s04": [
+[
+0,
+"Siyah koruyucu filmi ılık havayla ısıtın"
+],
+[
+4,
+"Filmi cımbızla yavaşça kaldırın"
+],
+[
+9,
+"Vidalı metal braketi çıkarın"
+],
+[
+13,
+"Gimbal sinyal kablosunu serbest bırakın"
+],
+[
+17,
+"Soketin ayrıldığını kontrol edin"
+]
+],
+"s05": [
+[
+0,
+"Ön üst modülün iki vidasını sökün"
+],
+[
+5,
+"Modülü hafifçe kaldırın, kablolar bağlı"
+],
+[
+10,
+"Yeşil ok: gimbal kablosunu tutan yer"
+]
+],
+"s06": [
+[
+0,
+"Gimbal bağlantısındaki sağ vidayı sökün"
+],
+[
+3,
+"Gimbal bağlantısındaki sol vidayı sökün"
+],
+[
+6,
+"Alt kapağı ön kenardan gevşetin"
+],
+[
+9,
+"Aleti yan kenar boyunca ilerletin"
+],
+[
+13,
+"Alt kapağı kaldırıp alın"
+]
+],
+"s07": [
+[
+0,
+"Braketi yanından cımbızla gevşetin"
+],
+[
+5,
+"Lastik sönümleyicileri yuvasından çıkarın"
+],
+[
+9,
+"Kabloyu germeden gimbalı ayırın"
+],
+[
+14,
+"Gimbal, kolları ve kablosuyla tek parçadır"
+]
+],
+"s08": [
+[
+0,
+"Yapıştırıcıyı ısıtıp soketleri temizleyin"
+],
+[
+4,
+"Geniş soket: kabloyu dik kaldırın"
+],
+[
+8,
+"İnce soketi cımbızla ayırın"
+],
+[
+11.52,
+"Soldaki kabloları tek tek ayırın"
+],
+[
+16.52,
+"Anten uçlarını dik kaldırın"
+],
+[
+21.52,
+"Sağdaki soketi ayırın"
+]
+],
+"s09": [
+[
+0,
+"Soğutucunun vidalarını sökün"
+],
+[
+5,
+"Son vidayı sökün"
+],
+[
+9,
+"Soğutucuyu alın, pembe pedlere dokunmayın"
+],
+[
+14,
+"Kartın altındaki yapışkanı gevşetin"
+],
+[
+18,
+"Yeşil ok: katlanma anahtarını eğmeyin"
+],
+[
+21.84,
+"Anakartı yavaşça kaldırıp alın"
+]
+],
+"s10": [
+[
+0,
+"İnce IMU kablosunu ısıtarak gevşetin"
+],
+[
+4,
+"IMU soketini cımbızla ayırın"
+],
+[
+9,
+"Ön sensör modülünü alın"
+],
+[
+13,
+"IMU’nun iki T3 vidasını sökün"
+],
+[
+17,
+"IMU’yu ince kablosuyla çıkarın"
+]
+],
+"s11": [
+[
+0,
+"Hoparlörün sağ vidasını sökün"
+],
+[
+4,
+"Sol vidasını sökün"
+],
+[
+8,
+"Hoparlörü cımbızla kaldırıp alın"
+]
+],
+"s12": [
+[
+0,
+"Sensörün sağ vidasını sökün"
+],
+[
+4,
+"Sol ve orta vidayı sökün"
+],
+[
+8,
+"Işık kartını ısıtıp gevşetin"
+],
+[
+13,
+"Modülü kablosuyla birlikte çıkarın"
+],
+[
+18,
+"Alt sensör modülü ve kablosu"
+]
+],
+"s13": [
+[
+0,
+"Menteşedeki etiketi kaldırın"
+],
+[
+4.48,
+"Altındaki vidaları sökün"
+],
+[
+8.48,
+"Mile arkadan bastırın"
+],
+[
+12,
+"Mili gövdeden çekip çıkarın"
+]
+],
+"s14": [
+[
+0,
+"Kolu mile bağlayan iki vidayı sökün"
+],
+[
+4,
+"Kolu gövdeden ayırın"
+],
+[
+8,
+"Mili tutan üç vidayı sökün"
+],
+[
+13,
+"Mili cımbızla çıkarın"
+]
+],
+"s15": [
+[
+0,
+"Motorlar kolların ucundadır"
+],
+[
+3,
+"Motor kabloları gövde kenarından geçer"
+],
+[
+7,
+"Kablo renklerini ve yolunu fotoğraflayın"
+]
+],
+"m01": [
+[
+0,
+"Ön mili yuvasına yerleştirin"
+],
+[
+3.52,
+"Milin üç vidasını sıkın"
+],
+[
+7.52,
+"Ön kolu mile oturtun"
+],
+[
+11.52,
+"Menteşede kablo sıkışmasın"
+],
+[
+15.52,
+"Arka milin vidalarını sıkın"
+]
+],
+"m02": [
+[
+0,
+"Alt sensörü ve kablo yolunu kontrol edin"
+],
+[
+4,
+"Kabloyu eski kanalından geçirin"
+],
+[
+9,
+"Sensörün vidalarını takın"
+],
+[
+13,
+"Sol ve orta vidayı sıkın"
+],
+[
+17,
+"Hoparlörü yerine koyun"
+],
+[
+21,
+"Hoparlörün iki vidasını sıkın"
+]
+],
+"m03": [
+[
+0,
+"IMU’yu yerine koyup iki vidasını sıkın"
+],
+[
+4.48,
+"Ön sensör modülünü yerleştirin"
+],
+[
+7.48,
+"İnce IMU soketini düz bastırın"
+]
+],
+"m04": [
+[
+0,
+"Anakartın yönünü kontrol edin"
+],
+[
+4,
+"Kartı indirin, altında kablo kalmasın"
+],
+[
+8.48,
+"Pembe termal pedleri kontrol edin"
+],
+[
+12,
+"Soğutucunun vidalarını takın"
+],
+[
+16,
+"Geniş soketleri düz bastırın"
+],
+[
+20,
+"Yan kabloları tek tek takın"
+]
+],
+"m05": [
+[
+0,
+"Videoda sıcak silikon kullanılıyor"
+],
+[
+3.52,
+"Kenardaki soketlere az miktar sürün"
+],
+[
+7.52,
+"Gimbal soketinin yanına az sürün"
+],
+[
+11.52,
+"İnce kabloyu da sabitleyin"
+]
+],
+"m06": [
+[
+0,
+"Kablonun bükülmediğini kontrol edin"
+],
+[
+4,
+"Gimbalı ön yuvaya yaklaştırın"
+],
+[
+9,
+"Kabloyu kılavuzundan geçirin"
+],
+[
+12,
+"Gimbal bağlantısının vidalarını sıkın"
+],
+[
+16.48,
+"Sinyal kablosunu bağlayın"
+]
+],
+"m07": [
+[
+0,
+"Alt kapağı yerine oturtun"
+],
+[
+4,
+"Alt kapağın vidalarını sıkın"
+],
+[
+8,
+"Metal braketi takıp vidalayın"
+],
+[
+13,
+"Üst kapağın antenini bağlayın"
+],
+[
+18,
+"Üst kapağı kenarlarından bastırın"
+],
+[
+22,
+"Gimbalın arkasındaki iki vidayı sıkın"
+],
+[
+26,
+"Batarya yuvasındaki iki vidayı sıkın"
+]
+],
+"m08": [
+[
+0,
+"Bataryayı “tık” sesi gelene kadar itin"
+],
+[
+2.88,
+"Güç düğmesine basın"
+],
+[
+5.16,
+"Gimbal kendini test eder, dokunmayın"
+]
+],
+"u01": [
+[
+0,
+"Type-C şarj girişi arkada; drone kapalıyken takın"
+]
+],
+"u02": [
+[
+0,
+"Koruyucu çıkınca gimbal serbest kalır"
+]
+],
+"u03": [
+[
+0,
+"Güç düğmesine kısa basın, ışıklar yanar"
+]
+],
+"u04": [
+[
+0,
+"Kolları zorlamadan tek tek açın"
+]
+],
+"u07": [
+[
+0,
+"Güç düğmesini 4 saniyeden uzun basılı tutun"
+]
+],
+"p05": [
+[
+0,
+"Çatlak, kırık veya eğri kanat arayın"
+]
+],
+"t01": [
+[
+0,
+"Videoda pervane takılı; siz takmadan açın"
+]
+],
+"t03": [
+[
+0,
+"Drone’u düz yüzeye koyun, kıpırdatmayın"
+]
+],
+"t04": [
+[
+0,
+"Drone’u ekrandaki yönlere göre çevirin"
+]
+],
+"t05": [
+[
+0,
+"Gimbal kendi hareket eder, elinizle dokunmayın"
+]
+],
+"xs01": [
+[
+0,
+"Drone kapalı olsun, bataryaya arkadan ulaşın"
+],
+[
+2.96,
+"İki mandala basıp bataryayı düz çekin"
+]
+],
+"xs02": [
+[
+0,
+"Bir vida derindedir, uzun uçlu tornavida gerekir"
+],
+[
+5,
+"Gimbal tarafındaki alt vidaları sökün"
+],
+[
+9,
+"Tornavidayı dik tutun, vida başını bozmayın"
+],
+[
+13,
+"Yan kenardaki vidaya geçin"
+],
+[
+17,
+"Arka uçtaki vidaları sökün"
+]
+],
+"xs03": [
+[
+0,
+"Arkada, yandan görünen vidayı sökün"
+],
+[
+5,
+"Diğer taraftaki vidayı da sökün"
+],
+[
+9,
+"Açma aletini kapağın köşesine sokun"
+],
+[
+14,
+"Tırnakları iki yandan sırayla açın"
+],
+[
+19,
+"Arka kapağı düz çekip alın"
+]
+],
+"xs04": [
+[
+0,
+"Gimbalı yana çevirin, arkasındaki vidalara bakın"
+],
+[
+4,
+"Bir taraftaki vidaları sökün"
+],
+[
+9,
+"Karşı taraftaki vidaları sökün"
+],
+[
+13,
+"Öndeki ince çerçeveyi aletle gevşetin"
+],
+[
+18,
+"Çerçeveyi çıkarın"
+],
+[
+24,
+"Çerçevenin altındaki ilk vidayı sökün"
+],
+[
+29,
+"Karşıdaki ikinci vidayı sökün"
+]
+],
+"xs05": [
+[
+0,
+"Arkada sağ dıştaki vidayı sökün"
+],
+[
+4,
+"Sol dıştaki vidayı sökün"
+],
+[
+8,
+"Sağ içteki vidayı sökün"
+],
+[
+12,
+"Sol içteki vidayı sökün"
+]
+],
+"xs06": [
+[
+0,
+"Aleti yan birleşim çizgisine sokun"
+],
+[
+5,
+"Arkaya doğru yavaşça ilerleyin"
+],
+[
+10,
+"Karşı kenarı da aynı şekilde açın"
+],
+[
+15,
+"Üst kabuğu kaldırıp yana alın"
+]
+],
+"xs07": [
+[
+0,
+"Fanın sağ üst vidasını sökün"
+],
+[
+4,
+"Alt taraftaki vidayı da sökün"
+],
+[
+8,
+"Fanı yavaşça kaldırın"
+],
+[
+13,
+"Pembe termal pedlere elinizle dokunmayın"
+]
+],
+"xs08": [
+[
+0,
+"Arka taraftaki vidaları sökün"
+],
+[
+4,
+"Sarı etiketli küçük parçanın vidasını sökün"
+],
+[
+9,
+"Yandaki vidayı sökün"
+],
+[
+13,
+"Soğutucunun iki yanındaki vidaları sökün"
+],
+[
+18,
+"Soğutucuya bağlı kabloyu cımbızla ayırın"
+],
+[
+23,
+"Soğutucuyu arka ucundan gevşetin"
+],
+[
+27,
+"Soğutucuyu kaldırın, altında pedler var"
+]
+],
+"xs09": [
+[
+0,
+"GPS modülünün vidasını sökün"
+],
+[
+4,
+"Üst köşelerdeki vidaları sökün"
+],
+[
+8,
+"GPS modülünü iki elle düz kaldırın"
+]
+],
+"xs10": [
+[
+0,
+"Kabloları tutan yapıştırıcıyı temizleyin"
+],
+[
+5,
+"İnce anten ucunu cımbızla dik kaldırın"
+],
+[
+9,
+"Beyaz anten kablosunu ayırın"
+],
+[
+14,
+"Kabloyu kanalından çıkarın"
+]
+],
+"xs11": [
+[
+0,
+"Sağ kenardaki soketi gevşetin"
+],
+[
+4,
+"Soketi cımbızla düz ayırın"
+],
+[
+9,
+"Sol kenardaki kabloyu serbest bırakın"
+],
+[
+13,
+"Beyaz kabloyu yoldan çekin"
+],
+[
+17,
+"Ön ve arka sensörler tek çerçeve halinde çıkar"
+]
+],
+"xs12": [
+[
+0,
+"Anakartın vidalarını sökün"
+],
+[
+5,
+"Arka uçtaki soketi ayırın"
+],
+[
+10,
+"Mavi kabloları kartın yanından ayırın"
+],
+[
+14,
+"Kartı hafif kaldırın, hemen çekmeyin"
+],
+[
+19,
+"Alttaki gimbal şerit kablosunu ayırın"
+],
+[
+24,
+"Kartı arkaya doğru çekip alın"
+],
+[
+29,
+"Kartın arka yüzü siyah filmle kaplıdır"
+]
+],
+"xs13": [
+[
+0,
+"Drone’u ters çevirin, gimbal kapağının vidasını sökün"
+],
+[
+4,
+"Gimbalın üstündeki kapağı kaldırın"
+],
+[
+9,
+"Gimbalı eğip yandaki vidaya ulaşın"
+],
+[
+13,
+"Karşı taraftaki vidayı sökün"
+],
+[
+17,
+"İçerideki kablo tutucunun vidasını sökün"
+],
+[
+22,
+"Tutucuyu alın, kabloları serbest bırakın"
+],
+[
+26,
+"Gimbalı kablolarını germeden çıkarın"
+]
+],
+"xs14": [
+[
+0,
+"Alt kapağın vidalarını sökün"
+],
+[
+4,
+"Kapağı kenarından aletle gevşetin"
+],
+[
+9,
+"Kapağı yana yatırın, kablosu bağlı"
+],
+[
+14,
+"Kablo ayrılınca kapağı alın"
+],
+[
+18,
+"Kapağın içindeki sensör vidalarını sökün"
+],
+[
+23,
+"Alt görüş sensörünü çıkarın"
+],
+[
+28,
+"Alt ışık kartını cımbızla çıkarın"
+]
+],
+"xs15": [
+[
+0,
+"ESC kartı gövdenin ortasındadır"
+],
+[
+4,
+"Motor kabloları havyayla ayrılır"
+],
+[
+9,
+"Bütün parçaları sırayla dizin"
+]
+],
+"xm01": [
+[
+0,
+"Alt ışık kartını yerine koyun"
+],
+[
+5,
+"Mesafe sensörünü yuvasına oturtun"
+],
+[
+9,
+"Sensörün vidalarını sıkın"
+],
+[
+13,
+"Alt görüş sensörünü yerleştirin"
+],
+[
+19,
+"Görüş sensörünün vidalarını sıkın"
+]
+],
+"xm02": [
+[
+0,
+"Kapağın kablosunu karta bağlayın"
+],
+[
+5,
+"Kablo tutucuyu vidalayın"
+],
+[
+10,
+"Kapağı kenarlarından bastırıp oturtun"
+],
+[
+14,
+"Kapağın vidalarını sıkın"
+]
+],
+"xm03": [
+[
+0,
+"Kabloları kartın yolundan çekin"
+],
+[
+5,
+"Gimbal kablosunun soketini kartta bulun"
+],
+[
+10,
+"Kartı arkadan yerine kaydırın"
+],
+[
+15,
+"Yandaki soketi düz bastırın"
+],
+[
+20,
+"Şerit kabloyu cımbızla yerine takın"
+],
+[
+25,
+"Küçük soketleri tek tek kontrol edin"
+]
+],
+"xm04": [
+[
+0,
+"Arka uçtaki soketi takın"
+],
+[
+5,
+"Anakartın vidalarını sıkın"
+],
+[
+10,
+"Sensör çerçevesini gövdeye oturtun"
+],
+[
+14,
+"Çerçevenin kablosunu kanalına yerleştirin"
+],
+[
+19,
+"Sensör soketini düz bastırın"
+]
+],
+"xm05": [
+[
+0,
+"Beyaz anten kablosunu yoluna yatırın"
+],
+[
+4,
+"Anten ucunu soketine bastırın"
+],
+[
+8,
+"Mavi kabloların ucunu kontrol edin"
+],
+[
+12,
+"GPS modülünü yerine koyun"
+],
+[
+17,
+"GPS kablosunu bağlayın"
+],
+[
+21,
+"GPS modülünün vidalarını sıkın"
+]
+],
+"xm06": [
+[
+0,
+"Pedleri kontrol edip soğutucuyu yerleştirin"
+],
+[
+5,
+"Üst taraftaki vidaları takın"
+],
+[
+9,
+"Vidaların boyunu takmadan önce karşılaştırın"
+],
+[
+13,
+"Yan vidaları sıkın"
+],
+[
+17,
+"Sarı etiketli parçayı yerine koyun"
+],
+[
+22,
+"Kablosunu bağlayın"
+]
+],
+"xm07": [
+[
+0,
+"Fanın altındaki pedler temiz olsun"
+],
+[
+4,
+"Fanı yuvasına oturtun"
+],
+[
+8,
+"Fanın vidalarını sıkın"
+],
+[
+12,
+"Fan kablosunu bağlayın"
+],
+[
+17,
+"Kablo pervane kanatlarına değmesin"
+]
+],
+"xm08": [
+[
+0,
+"Üst kabuğu yerine bastırın"
+],
+[
+6,
+"Arkadaki dört vidayı takın"
+],
+[
+11,
+"Her vida çıktığı deliğe gitsin"
+],
+[
+16,
+"Kenarları kontrol edip arka kapağı takın"
+],
+[
+21,
+"Arka kapağın yan vidalarına geçin"
+]
+],
+"xm09": [
+[
+0,
+"Yandaki arka vidaları sıkın"
+],
+[
+4,
+"Alttaki arka vidaları sıkın"
+],
+[
+8,
+"Öndeki vidaları takın"
+],
+[
+13,
+"Derindeki vidayı uzun uçla sıkın"
+],
+[
+17,
+"Ön kenardaki iki vidayı sıkın"
+],
+[
+22,
+"Öndeki ince çerçeveyi takın"
+]
+],
+"xm10": [
+[
+0,
+"Drone’u ters çevirin, kabloları kontrol edin"
+],
+[
+5,
+"Gimbalı yaklaştırıp kablosunu içeri verin"
+],
+[
+10,
+"Şerit kabloyu cımbızla soketine takın"
+],
+[
+15,
+"Kablo tutucuyu vidalayın"
+],
+[
+20,
+"Gimbalı yuvasına oturtup vidalayın"
+],
+[
+25,
+"Yan vidaları sıkın"
+]
+],
+"xm11": [
+[
+0,
+"Gimbal kapağının vidalarını takın"
+],
+[
+5,
+"Bataryayı yerine sürün"
+],
+[
+9,
+"Güç düğmesine basın, ışıklar yanar"
+],
+[
+12.52,
+"Gimbal kendini test eder, dokunmayın"
+],
+[
+15.92,
+"Drone açıldı, uyarı var mı bakın"
+]
+],
+"xu02": [
+[
+0,
+"Koruyucu çıkınca gimbal serbest kalır"
+]
+],
+"xu03": [
+[
+0,
+"Önce ön kolları, sonra arka kolları açın"
+]
+],
+"xu05": [
+[
+0,
+"Bataryayı arkadan, tık sesine kadar itin"
+]
+],
+"xu08": [
+[
+0,
+"Güç düğmesi bataryanın arkasındadır"
+]
+],
+"xp05": [
+[
+0,
+"Çatlak, kırık veya eğri kanat arayın"
+]
+],
+"xt01": [
+[
+0,
+"Videoda pervane takılı, siz takmadan açın"
+]
+],
+"xt03": [
+[
+0,
+"Drone’u düz yüzeye koyun, kıpırdatmayın"
+]
+],
+"xt05": [
+[
+0,
+"Gimbal kendi hareket eder, elinizle tutmayın"
+]
+],
+"xt07": [
+[
+0,
+"Drone’u alçakta tutun, sabit duruyor mu bakın"
+]
+],
+"k01": [
+[
+0,
+"Hasarlı drone, üstten"
+],
+[
+1.84,
+"Kolları tek tek oynatıp karşılaştırın"
+],
+[
+5.84,
+"Menteşede kırık veya boşluk arayın"
+],
+[
+9.84,
+"Gimbalı da kontrol edin"
+]
+],
+"k02": [
+[
+0,
+"Batarya yuvasındaki etiketleri kaldırın"
+],
+[
+4,
+"Etiketlerin altındaki vidaları sökün"
+],
+[
+8,
+"Gimbalın arkasındaki vidaları sökün"
+],
+[
+12,
+"Mavi açma aletiyle üst kapağı gevşetin"
+]
+],
+"k03": [
+[
+0,
+"Kapağı yavaşça yana yatırın"
+],
+[
+5,
+"Anten kablosu kapağa bağlıdır"
+],
+[
+8.52,
+"Yapışkanı ılık havayla yumuşatın"
+],
+[
+11.52,
+"Anteni ayırıp kapağı alın"
+],
+[
+15.52,
+"İçerideki koruyucu filmi kaldırın"
+]
+],
+"k04": [
+[
+0,
+"Ön üst sensör modülünü çıkarın"
+],
+[
+3.52,
+"Soketleri cımbızla tek tek ayırın"
+],
+[
+6.52,
+"Siyah soğutucuyu sökün"
+],
+[
+11,
+"Yapışkanı ısıtıp gevşetin"
+],
+[
+15,
+"Anakarttaki kabloları ayırın"
+],
+[
+20,
+"Anakartı kaldırıp alın"
+],
+[
+23,
+"Orta gövde ve ince motor kabloları görünür"
+]
+],
+"k05": [
+[
+0,
+"Lehim noktalarına flux sürün"
+],
+[
+3.52,
+"Kabloyu cımbızla tutun, lehimi ısıtın"
+],
+[
+7.52,
+"Lehim eriyince kabloyu nazikçe çekin"
+],
+[
+12.52,
+"Diğer kabloları da sırayla ayırın"
+]
+],
+"k06": [
+[
+0,
+"Kolun menteşe vidasını sökün"
+],
+[
+4,
+"Yandaki vidayı da sökün"
+],
+[
+8,
+"Kolu yuvasından oynatarak gevşetin"
+],
+[
+12,
+"Kabloları gövdeden zorlamadan geçirip kolu alın"
+]
+],
+"k07": [
+[
+0,
+"Yeni kolu eskisiyle karşılaştırın"
+],
+[
+4,
+"Koldaki yapışkanı ılık havayla yumuşatın"
+],
+[
+6.8,
+"Motorun vidalarını sökün"
+],
+[
+10.8,
+"Ayağın altındaki kapağı cımbızla açın"
+],
+[
+13.8,
+"Motoru kablolarıyla birlikte çıkarın"
+],
+[
+17.8,
+"Kırmızı ve siyah kabloyu koruyun"
+]
+],
+"k08": [
+[
+0,
+"Motoru ve kablolarını eski koldan alın"
+],
+[
+4.48,
+"İnce teli yeni kolun içinden geçirin"
+],
+[
+8.96,
+"Kabloları tele bağlayıp çekin"
+],
+[
+11.04,
+"Motoru yeni kola oturtun"
+],
+[
+15.52,
+"Motorun vidalarını sıkın"
+],
+[
+20.52,
+"Yeni kol hazır"
+]
+],
+"k09": [
+[
+0,
+"Yeni kolu gövdeye vidalayın"
+],
+[
+5,
+"Kolun rahat açılıp kapandığını deneyin"
+],
+[
+9,
+"Lehim noktalarına flux sürün"
+],
+[
+13.48,
+"Kabloları eski yerlerine lehimleyin"
+],
+[
+18.48,
+"Lehimler birbirine değmesin, kontrol edin"
+]
+],
+"k10": [
+[
+0,
+"Kabloları eski kanallarına yerleştirin"
+],
+[
+4.48,
+"Gimbalın önündeki vidaları sıkın"
+],
+[
+8.48,
+"Anakartı yerine oturtun"
+],
+[
+12.96,
+"Termal pedleri kontrol edin"
+],
+[
+15.96,
+"Soğutucuyu yerine koyun"
+],
+[
+20.96,
+"Ön sensör modülünü takıp vidalayın"
+]
+],
+"k11": [
+[
+0,
+"Anteni bağlayıp üst kapağı oturtun"
+],
+[
+5,
+"Kapağı kenarlarından bastırın"
+],
+[
+10,
+"Alt kapağı yerine takın"
+],
+[
+14,
+"Gimbalın arkasındaki vidaları sıkın"
+],
+[
+16.6,
+"Batarya yuvasındaki vidaları sıkın"
+],
+[
+20.12,
+"Drone açıldı, kol ışıkları yanıyor"
+]
+],
+"ys01": [
+[
+0,
+"Bataryayı tutup yuvasından çekin"
+],
+[
+2.2,
+"Yuva boşalınca vidalar görünür"
+]
+],
+"ys02": [
+[
+0,
+"Görüntü modülünü drone’dan ayırın"
+],
+[
+5,
+"Modülün vidasını gevşetin"
+],
+[
+9,
+"Kapağı kenarından aletle açın"
+],
+[
+13,
+"İçindeki küçük kart görünür"
+],
+[
+16.52,
+"Kartı tutan vidaları sökün"
+],
+[
+20.04,
+"Kartı yalnız gerekiyorsa çıkarın"
+]
+],
+"ys03": [
+[
+0,
+"Korumanın kancasını aletle açın"
+],
+[
+4,
+"Diğer kancaları da sırayla açın"
+],
+[
+9,
+"Korumayı parmağınızla yavaşça ayırın"
+],
+[
+13,
+"Pervane vidalarını sökün"
+],
+[
+18,
+"Dört pervaneyi de çıkarın"
+]
+],
+"ys04": [
+[
+0,
+"Alt taraftaki vidaları sökün"
+],
+[
+5,
+"Gimbal yanındaki vidayı da sökün"
+],
+[
+8,
+"Batarya yuvasındaki vidaları kontrol edin"
+],
+[
+13,
+"İki yandaki vidaları sökün"
+]
+],
+"ys05": [
+[
+0,
+"Kapağı kenarlarından yavaşça ayırın"
+],
+[
+3.52,
+"Kapağı aralayın, hemen çekmeyin"
+],
+[
+7.52,
+"Alttaki kabloyu görün"
+],
+[
+12.52,
+"Yapıştırıcıyı ılık havayla yumuşatın"
+],
+[
+16.52,
+"Kabloyu cımbızla ayırıp kapağı alın"
+]
+],
+"ys06": [
+[
+0,
+"Kapağın içindeki sensör vidalarını sökün"
+],
+[
+3,
+"Küçük kapağı kaldırın"
+],
+[
+6.52,
+"Balık gözü kamera ve kızılötesi sensör çıkar"
+],
+[
+11.52,
+"Mavi termal macunu kirletmeyin"
+]
+],
+"ys07": [
+[
+0,
+"Yapıştırıcıyı ılık havayla yumuşatın"
+],
+[
+5,
+"Soketleri cımbızla ayırın"
+],
+[
+9,
+"Kenardaki kabloları kaldırın"
+],
+[
+13,
+"Anakartı yavaşça kaldırın, altı yapışıktır"
+],
+[
+18,
+"Bakır folyonun altında işlemci var"
+]
+],
+"ys08": [
+[
+0,
+"ESC kartının soğutucusunu çıkarın"
+],
+[
+4,
+"Yapıştırıcıyı ısıtıp temizleyin"
+],
+[
+8,
+"Motor kablolarının lehimini açın"
+],
+[
+13,
+"Vidaları söküp ESC kartını alın"
+],
+[
+17,
+"ESC kartı, yakından"
+]
+],
+"ys09": [
+[
+0,
+"Yapışkanı düşük ısıyla yumuşatın"
+],
+[
+3.52,
+"Arka karttaki vidaları sökün"
+],
+[
+7.52,
+"İnce kabloyu yavaşça kaldırın"
+],
+[
+10.92,
+"Kablo dardır, kolay kopar"
+],
+[
+14.32,
+"Type-C girişi ve pusula aynı parçadadır"
+]
+],
+"ys10": [
+[
+0,
+"Gimbalı tutan küçük parçayı sökün"
+],
+[
+5,
+"Ön taraftaki sönümleyicileri itin"
+],
+[
+10,
+"Gimbalı yuvasından kaldırın"
+],
+[
+15,
+"Gimbal kablosuyla birlikte çıkar"
+]
+],
+"ys11": [
+[
+0,
+"IMU kablosunu ayırın"
+],
+[
+3,
+"Modülün vidasını sökün"
+],
+[
+6,
+"Beyaz kare GPS antenidir"
+],
+[
+9,
+"IMU ve GPS aynı modüldedir"
+]
+],
+"ys12": [
+[
+0,
+"Ön camı kenarından yavaşça ayırın"
+],
+[
+3.52,
+"Camın altında LiDAR kartı görünür"
+],
+[
+7.04,
+"Kartın kilit vidalarını sökün"
+],
+[
+12.04,
+"Karşı taraftaki ekrana geçin"
+],
+[
+16.52,
+"Ekranı yapışkanından yavaşça ayırın"
+]
+],
+"ys13": [
+[
+0,
+"Gimbalın kablosunu serbest bırakın"
+],
+[
+5,
+"Arkadaki tutucunun vidalarını sökün"
+],
+[
+10,
+"Tutucuyu gimbaldan ayırın"
+],
+[
+13.52,
+"Kameranın arka kapağını açın"
+],
+[
+17.52,
+"Kamera lensi, yakından"
+],
+[
+20.12,
+"Motorun ortasındaki vidayı sökün"
+],
+[
+23.12,
+"Şerit kablo çok incedir, bükmeyin"
+]
+],
+"yu02": [
+[
+0,
+"Bataryayı tık sesine kadar itin"
+]
+],
+"yp02": [
+[
+0,
+"Korumanın kancasını aletle açın"
+],
+[
+4,
+"Kenardaki kancaları sırayla açın"
+],
+[
+9,
+"Korumayı yavaşça ayırın"
+]
+],
+"yp03": [
+[
+0,
+"Pervaneyi tutun, ortadaki vidayı sökün"
+],
+[
+5,
+"Eski pervaneyi kaldırın"
+]
+],
+"ym01": [
+[
+0,
+"Motoru gimbal koluna oturtun"
+],
+[
+3,
+"Ortadaki vidayı sıkın"
+],
+[
+5.6,
+"Şerit kabloyu cımbızla yoluna yerleştirin"
+],
+[
+9.2,
+"Kamera kartını yuvasına koyun"
+],
+[
+12.8,
+"Kamera kapağının vidalarını sıkın"
+],
+[
+15.4,
+"Dış taraftaki kabloyu düzgün yatırın"
+],
+[
+18.8,
+"Arka tutucuyu gimbala takın"
+],
+[
+22,
+"Tutucunun vidalarını sıkın"
+]
+],
+"ym02": [
+[
+0,
+"LiDAR kartının yerinde olduğunu görün"
+],
+[
+2.4,
+"Ön camı hizalayıp bastırın"
+],
+[
+4.8,
+"Diğer taraftaki camı da bastırın"
+]
+],
+"ym03": [
+[
+0,
+"GPS modülünü elinize alın, kablosu bağlı"
+],
+[
+3.2,
+"Modülü yuvasına koyun"
+],
+[
+4.96,
+"Kablosunu cımbızla takın"
+]
+],
+"ym04": [
+[
+0,
+"Gimbalı ön yuvaya yaklaştırın"
+],
+[
+3.2,
+"Gimbal kablosunu soketine bastırın"
+],
+[
+7.2,
+"Kablonun oturduğunu kontrol edin"
+],
+[
+9.8,
+"Öndeki sönümleyicileri yerine çekin"
+],
+[
+13.8,
+"Gimbal rahat oynuyor mu bakın"
+]
+],
+"ym05": [
+[
+0,
+"ESC kartını yuvasına oturtun"
+],
+[
+2.32,
+"Motor kablolarını tek tek lehimleyin"
+],
+[
+6.32,
+"Lehim sıvısı kullanın"
+],
+[
+9.92,
+"Karşı tarafın kablolarını da lehimleyin"
+],
+[
+13.92,
+"Lehimler birbirine değmesin"
+],
+[
+15.92,
+"Soğutucuyu kartın üstüne bastırın"
+],
+[
+18.28,
+"Soğutucu tam oturmalı"
+]
+],
+"ym06": [
+[
+0,
+"Kamerayı ve sensörü alt kapağa yerleştirin"
+],
+[
+2.92,
+"Vidalarını sıkın"
+],
+[
+4.48,
+"Kabloyu kanalına yatırın"
+]
+],
+"ym07": [
+[
+0,
+"Type-C kartını arkadaki yuvasına koyun"
+],
+[
+3.8,
+"Vidalarını sıkın"
+],
+[
+5.36,
+"İnce kabloyu cımbızla yatırın"
+],
+[
+7.76,
+"Beyaz anten kablosunu da yerleştirin"
+]
+],
+"ym08": [
+[
+0,
+"Anakartı yerine indirin"
+],
+[
+3,
+"Altında kablo kalmadığını kontrol edin"
+],
+[
+5.52,
+"Yandaki soketleri düz bastırın"
+],
+[
+8.52,
+"Üst kenardaki kabloyu takın"
+],
+[
+10.56,
+"Siyah anten kablosunu takın"
+],
+[
+13.16,
+"Beyaz anten kablosunu da takın"
+]
+],
+"ym09": [
+[
+0,
+"Kapağın kablosunu bağlayıp kapağı kapatın"
+],
+[
+3,
+"Bataryayı takın"
+],
+[
+5.2,
+"Görüntü modülünü takın"
+],
+[
+8.6,
+"Pervaneler takılı değil"
+],
+[
+10.36,
+"Drone’u açın ve uygulamaya bağlayın"
+]
+],
+"ym10": [
+[
+0,
+"Bataryayı çıkarın, içine son kez bakın"
+],
+[
+3.6,
+"Kapağı yerine oturtun"
+],
+[
+5.4,
+"Tırnakları kenarlardan bastırın"
+],
+[
+8.6,
+"Alttaki vidaları sıkın"
+],
+[
+12.6,
+"Yan vidaları da unutmayın"
+]
+],
+"ym11": [
+[
+0,
+"Pervaneyi doğru motora koyun"
+],
+[
+2,
+"Pervane vidalarını sıkın"
+],
+[
+6,
+"Korumayı hizalayıp yerleştirin"
+],
+[
+10,
+"Bütün kancalar kapanmalı"
+],
+[
+13.8,
+"Bataryayı ve görüntü modülünü takın"
+]
+],
+"yp05": [
+[
+0,
+"Yeni pervaneyi motora oturtun"
+],
+[
+2.12,
+"Yeni vidaları sıkın"
+]
+],
+"yp06": [
+[
+0,
+"Çatlak veya eğri kanat arayın"
+]
+],
+"yp07": [
+[
+0,
+"Korumayı hizalayıp yerleştirin"
+],
+[
+4,
+"Bütün kancalar kapanmalı"
+]
+],
+"yu04": [
+[
+0,
+"Güç düğmesi bataryanın üstündedir"
+]
+],
+"yt01": [
+[
+0,
+"Pervaneler takılı değil"
+],
+[
+1.76,
+"Güç düğmesine basıp drone’u açın"
+]
+],
+"yt03": [
+[
+0,
+"Drone’u düz yüzeye koyun, kıpırdatmayın"
+]
+],
+"yt06": [
+[
+0,
+"İnsanlardan uzakta, düz zeminden kalkın"
+],
+[
+2.8,
+"Sabit duruyor mu bakın, sonra indirin"
+]
+],
+"xk01": [
+[
+0,
+"Arka sol kol gövdeye bağlandığı yerden kırılmış"
+],
+[
+3,
+"Kırık kol üstten böyle görünüyor"
+],
+[
+5.6,
+"Pervaneleri sökün"
+],
+[
+8.32,
+"Soldaki yeni kol, kablolarıyla hazır"
+]
+],
+"xk02": [
+[
+0,
+"Alttaki vidaları T5 ile sökün"
+],
+[
+2.6,
+"Vidayı örten yapıştırıcıyı cımbızla alın"
+],
+[
+5.36,
+"Alt sensör kapağını yavaşça kaldırın"
+],
+[
+9.36,
+"Kablo braketinin vidalarını sökün"
+],
+[
+13.84,
+"Braketi alın, soketi ayırın"
+]
+],
+"xk03": [
+[
+0,
+"Dış kabuğun vidalarını sökün"
+],
+[
+4.48,
+"Çevreyi dolaşıp kalan vidaları bulun"
+],
+[
+8.48,
+"Küçük plastik parçaları çıkarın"
+],
+[
+13.48,
+"Kameranın yanındaki gizli vidayı sökün"
+]
+],
+"xk04": [
+[
+0,
+"Arkadaki siyah kapağı bulun"
+],
+[
+4.48,
+"Dronu çevirip gizli vidaları sökün"
+],
+[
+9.48,
+"Siyah kapağı çekip çıkarın"
+],
+[
+14.48,
+"Kabuğun arka vidalarını sökün"
+]
+],
+"xk05": [
+[
+0,
+"Ön kapağı açma aletiyle kaldırın"
+],
+[
+2.32,
+"Ön kolların altındaki gizli vidaları bulun"
+],
+[
+6.8,
+"Tornavidayı delikten eğik tutarak sökün"
+],
+[
+11.12,
+"Dış kabuk çıktı"
+]
+],
+"xk06": [
+[
+0,
+"Arka sensör ve braket vidalarını sökün"
+],
+[
+4.48,
+"Fanı tutan vidaları sökün"
+],
+[
+8.96,
+"Fanı kaldırıp kenara alın"
+],
+[
+12.96,
+"Soğutucuyu plastik aletle kaldırın"
+],
+[
+16.56,
+"Soğutucu çıktı, macuna dokunmayın"
+]
+],
+"xk07": [
+[
+0,
+"Anten kablosunun yolunu takip edin"
+],
+[
+4,
+"Kabloyu gövdeden yavaşça geçirin"
+],
+[
+6.24,
+"Diğer kolun kablolarına dokunmayın"
+],
+[
+9.24,
+"Işık soketini ayırın"
+],
+[
+13.24,
+"Kabloyu dolandığı yerden açın"
+]
+],
+"xk08": [
+[
+0,
+"Havyaya az lehim ve flux alın"
+],
+[
+5,
+"Lehimin üstündeki koruyucu tabakayı ısıtın"
+],
+[
+10,
+"Lehim eriyince kabloyu çekin"
+],
+[
+15,
+"Diğer kabloları da sırayla ayırın"
+],
+[
+20,
+"Kablolar karttan ayrıldı"
+]
+],
+"xk09": [
+[
+0,
+"Kol ve kabloları gövdeden çıktı"
+],
+[
+4,
+"Batarya yuvasındaki iki vidayı sökün"
+],
+[
+9,
+"Arka plastiği aralayıp menteşeye ulaşın"
+],
+[
+14,
+"Menteşe braketini çıkarın"
+]
+],
+"xk10": [
+[
+0,
+"Yeni kolun kablolarını braketten geçirin"
+],
+[
+3.52,
+"Kabloları gövdenin içine çekin"
+],
+[
+8.52,
+"Kolu menteşe yuvasına oturtun"
+],
+[
+13.52,
+"Braketin vidalarını sıkın"
+],
+[
+18.52,
+"Kabloları eski kanalına yerleştirin"
+]
+],
+"xk11": [
+[
+0,
+"Lehim noktalarına flux sürün"
+],
+[
+3,
+"Kabloları eski yerlerine lehimleyin"
+],
+[
+7,
+"Pasta artığını fırçayla temizleyin"
+],
+[
+9.8,
+"Fazla lehimi bakır örgüyle alın"
+],
+[
+12.8,
+"Üstüne yalıtkan koruyucu sürün"
+]
+],
+"xk12": [
+[
+0,
+"Soğutucuyu takıp vidalayın"
+],
+[
+5,
+"Fanı yerine oturtun"
+],
+[
+9,
+"Anteni ve alt soketleri bağlayın"
+],
+[
+13.48,
+"Drone açıldı, kol ışığı yanıyor"
+],
+[
+18.48,
+"Kabuğun ve alt kapağın vidalarını takın"
+]
+]
+},
+"SPX": {
+"sokum": [
+[
+"Mbatdis",
+"Mkatli"
+],
+[
+"z-Mderin"
+],
+[
+"Markakapak2"
+],
+[
+"Monkapak",
+"z-Mon"
+],
+[
+"z-Marka"
+],
+[
+"Mustkabuk",
+"Mic"
+],
+[
+"Mfan",
+"Mfanalt"
+],
+[
+"Msogutucu",
+"Mfantam",
+"Mickart"
+],
+[
+"Mgps",
+"Mgpsarka"
+],
+[
+"Mickart"
+],
+[
+"Mcerceve"
+],
+[
+"Manakart",
+"Manakartarka"
+],
+[
+"Mgimbal",
+"Mgimkapak",
+"z-Mgimkablo"
+],
+[
+"Maltkapakic",
+"Maltsensor",
+"Mled",
+"Mkizilotesi"
+],
+[
+"z-Mesc",
+"Mgovde"
+]
+],
+"montaj": [
+[
+"Mled",
+"Mkizilotesi",
+"Maltsensor",
+"Maltkapakic"
+],
+[
+"Maltkapakic",
+"Mgovde"
+],
+[
+"Manakart",
+"Manakartarka"
+],
+[
+"Mcerceve",
+"Mickart"
+],
+[
+"Mgps",
+"Mgpsarka"
+],
+[
+"Msogutucu",
+"Mfantam"
+],
+[
+"Mfan",
+"Mfanalt",
+"z-Mfankablo"
+],
+[
+"Mustkabuk",
+"Markakapak2",
+"z-Marka"
+],
+[
+"Monkapak",
+"z-Mon",
+"z-Mderin"
+],
+[
+"Mgimbal",
+"z-Mgimkablo"
+],
+[
+"Mgimkapak",
+"Mbatdis",
+"z-Mguc",
+"z-Mkamera"
+]
+],
+"kurulum": [
+[
+"Mbatdis"
+],
+[
+"Mgimbal",
+"z-Mkamera"
+],
+[
+"Mkatli",
+"Marm"
+],
+[
+"z-Mhalka",
+"z-Mhalkasiz"
+],
+[
+"Mbatdis"
+],
+[],
+[],
+[
+"z-Mguc"
+]
+],
+"pervane": [
+[
+"Mbatdis"
+],
+[
+"Marm"
+],
+[
+"z-Mhalka",
+"z-Mhalkasiz"
+],
+[
+"Marm",
+"z-Mhalka"
+],
+[
+"Marm"
+]
+],
+"test": [
+[
+"z-Mguc"
+],
+[],
+[
+"Mkatli"
+],
+[
+"Mkatli"
+],
+[
+"Mgimbal",
+"z-Mkamera"
+],
+[],
+[
+"Mkatli"
+]
+],
+"kol": [
+[
+"z-Mkkirik",
+"z-Mkyeni"
+],
+[
+"z-Mkalt"
+],
+[],
+[],
+[
+"z-Mkfan"
+],
+[
+"z-Mkfan",
+"z-Mkmacun"
+],
+[
+"z-Mksoket"
+],
+[
+"z-Mklehim"
+],
+[
+"z-Mkeski",
+"z-Mkmentese"
+],
+[
+"z-Mkyeni",
+"z-Mkyuva"
+],
+[
+"z-Mklehim",
+"z-Mkkoruma"
+],
+[
+"z-Mkled"
+]
+]
+},
+"SPN": {
+"sokum": [
+[
+"Ndrone",
+"z-Nyuva"
+],
+[
+"Nmodul"
+],
+[
+"Npervane"
+],
+[
+"Nustkapak"
+],
+[
+"Nustkapak",
+"z-Nkapakic"
+],
+[
+"Nsensor",
+"z-Nkapakic"
+],
+[
+"Nanakart",
+"z-Nislemci"
+],
+[
+"Nesc",
+"z-Nesc2",
+"z-Nici"
+],
+[
+"Npusula"
+],
+[
+"z-Nyuva"
+],
+[
+"Ngps",
+"z-Ngps2"
+],
+[
+"z-Nlidar"
+],
+[
+"Nmotor",
+"z-Nlens2"
+]
+],
+"montaj": [
+[
+"Nmotor",
+"z-Nlens2"
+],
+[
+"z-Nlidar"
+],
+[
+"Ngps",
+"z-Ngps2"
+],
+[
+"z-Nyuva"
+],
+[
+"Nesc",
+"z-Nesc2",
+"z-Nescyer"
+],
+[
+"Nsensor",
+"z-Nkapakic"
+],
+[
+"Npusula"
+],
+[
+"Nanakart",
+"z-Nacik"
+],
+[
+"z-Npervanesiz",
+"z-Nkumanda"
+],
+[
+"Nustkapak"
+],
+[
+"Npervane",
+"z-Nmotorpv",
+"Ndrone"
+]
+],
+"kurulum": [
+[],
+[
+"z-Nyuva"
+],
+[
+"Nonkapak"
+],
+[
+"Ndrone"
+],
+[
+"z-Nkumanda"
+],
+[]
+],
+"pervane": [
+[
+"z-Nyuva"
+],
+[
+"Ndrone"
+],
+[
+"Npervane"
+],
+[
+"Npervane",
+"z-Nmotorpv"
+],
+[
+"Npervane"
+],
+[
+"Npervane"
+],
+[
+"Ndrone"
+]
+],
+"test": [
+[
+"z-Npervanesiz",
+"z-Nkumanda"
+],
+[],
+[
+"Ngps"
+],
+[
+"Npusula"
+],
+[
+"z-Nyuva"
+],
+[
+"Ndrone"
+]
+]
+},
+"PIX": {
+"kol": [
+"Marm",
+"z-Mkyeni",
+"z-Mklehim",
+"z-Mesc"
+],
+"gimbal": [
+"Mgimbal",
+"Mgimkapak",
+"z-Mgimkablo",
+"z-Mkamera"
+],
+"kart": [
+"Manakart",
+"Manakartarka",
+"Msogutucu",
+"Mfan",
+"Mgps",
+"z-Mesc"
+],
+"sensor": [
+"Mcerceve",
+"Maltsensor",
+"Mkizilotesi",
+"Mled"
+],
+"batarya": [
+"Mbatdis",
+"z-Mguc"
+],
+"pervane": [
+"Marm",
+"z-Mhalka",
+"z-Mhalkasiz"
+]
+},
+"PIN": {
+"kol": [
+"z-Nesc2",
+"Nesc"
+],
+"gimbal": [
+"Nonkapak",
+"z-Nlens2",
+"Nmotor",
+"z-Nyuva"
+],
+"kart": [
+"Nanakart",
+"z-Nislemci",
+"Nesc",
+"z-Nici"
+],
+"sensor": [
+"Nsensor",
+"z-Nlidar",
+"Npusula",
+"Ngps"
+],
+"batarya": [
+"z-Nyuva"
+],
+"pervane": [
+"Npervane",
+"Ndrone"
+]
+},
+"AIX": [
+[
+"Mbatdis",
+"z-Mguc"
+],
+[
+"z-Mhalka",
+"z-Mhalkasiz"
+],
+[
+"Marm"
+],
+[
+"Marm",
+"z-Mesc"
+],
+[
+"Mgimbal",
+"z-Mgimkablo"
+],
+[
+"Mgimbal"
+],
+[
+"Mgps",
+"Mickart"
+],
+[
+"z-Mguc",
+"Manakart"
+],
+[
+"Manakart",
+"Mbatdis"
+]
+],
+"AIN": [
+[
+"z-Nyuva"
+],
+[
+"Npervane"
+],
+[
+"Npervane",
+"Ngps"
+],
+[
+"Nesc"
+],
+[
+"z-Nlens2"
+],
+[
+"Nonkapak"
+],
+[
+"Ngps",
+"Npusula"
+],
+[
+"Nmodul"
+],
+[
+"Nanakart"
+]
+],
+"PR": {
+"kol": {
+"n": "Kol ve motor",
+"c": [
+"Motor sesi kumlu, sürtmeli veya farklı",
+"Kol çatlak, gevşek veya eğri"
+],
+"r": [
+"Bataryayı çıkarın, pervaneyi sökün ve motoru elle çevirin.",
+"Motor pürüzlüyse motoru, kol çatlaksa kolu değiştirin. Yapıştırılan kol uçuşta kırılabilir.",
+"Bağlantı soketli mi lehimli mi bakın. Lehimliyse kablo renklerini ve sırasını not edin.",
+"Lehimden sonra komşu uçların birbirine değmediğini ölçü aletiyle kontrol edin."
+],
+"p": "Motor kolu 72 – 96 USD"
+},
+"pervane": {
+"n": "Pervane",
+"c": [
+"Titreme veya ıslık sesi",
+"Kenarda çatlak ya da eğrilik"
+],
+"r": [
+"Hasarlı pervaneyi onarmayın, değiştirin.",
+"“Pervane” sekmesindeki adımları izleyin.",
+"Farklı pervane türlerini karıştırmayın."
+]
+},
+"gimbal": {
+"n": "Gimbal ve kamera",
+"c": [
+"Görüntü yok veya bozuk",
+"Kamera titriyor, yana yatık duruyor"
+],
+"r": [
+"Koruyucu, toz ve titreşim lastiklerini kontrol edin.",
+"Şerit kablo ve soketine bakın. Sorun yalnız kabloda olabilir.",
+"Kamera çalışıyorsa koruyun; yalnız bozuk motoru, kolu veya kabloyu değiştirin.",
+"Değişimden sonra kalibrasyon yapın."
+],
+"p": "Şerit kablo 60 – 96 USD, komple gimbal 240 – 336 USD",
+"w": "Mavic 3T: Yeni kamera anakartla eşleşmeyebilir. Kamera almadan önce servise danışın."
+},
+"sensor": {
+"n": "Sensörler",
+"c": [
+"Engel algılama uyarısı",
+"Drone sabit durmuyor"
+],
+"r": [
+"Camları yumuşak kuru bezle silin, alkol kullanmayın.",
+"Aydınlık bir yerde tekrar deneyin.",
+"Neo 2’de ön pervane korumasını yeniden oturtun.",
+"Uyarı sürerse sensör kablosunu ve braketini kontrol edin."
+]
+},
+"kart": {
+"n": "Anakart ve kablolar",
+"c": [
+"Drone açılmıyor veya yeniden başlıyor",
+"GPS, pusula veya bağlantı hatası"
+],
+"r": [
+"Önce batarya, temas uçları ve soketleri kontrol edin.",
+"Gevşek kabloyu dik bastırarak oturtun.",
+"Kart üzerindeki parça onarımını servise bırakın.",
+"Neo 2’de anakart almadan önce yeni drone fiyatıyla karşılaştırın."
+],
+"p": "Anakart onarımı 180 – 216 USD, değişimi 360 USD",
+"w": "Islanan drone’u çalıştırmayın. Bataryayı güvenliyse çıkarın ve kartı incelettirin."
+},
+"batarya": {
+"n": "Batarya",
+"c": [
+"Şarj olmuyor",
+"Drone uçuşta aniden kapanıyor"
+],
+"r": [
+"Temas uçlarını temiz, kuru bezle silin.",
+"Şarj cihazını çıkarıp yeniden takın. Batarya sıcaksa soğumasını bekleyin.",
+"Bataryayı taşırken %30 veya altına indirin.",
+"Sorun sürerse bataryayı değiştirin, içini açmayın."
+],
+"w": "Şişmiş veya hasarlı bataryayı takmayın, şarj etmeyin, delmeyin."
+}
+},
+"AR": [
+[
+"Drone açılmıyor",
+"batarya",
+[
+"Batarya dolu ve tam oturmuş mu?",
+"Güç düğmesine önce kısa, sonra uzun basın.",
+"Temas uçları temiz mi?",
+"Başka bir bataryayla deneyin."
+]
+],
+[
+"Kalkış yapmıyor",
+"pervane",
+[
+"Işığı kontrol edin: yavaş kırmızı kalkışın engellendiğini gösterir (Neo 2’de sabit kırmızı).",
+"Uygulamadaki uyarıyı okuyun.",
+"Pervaneler doğru motorda mı?"
+]
+],
+[
+"Havada titriyor veya kayıyor",
+"pervane",
+[
+"Pervanelerde çatlak arayın.",
+"Neo 2’de pervane vidalarını kontrol edin.",
+"IMU ve pusula kalibrasyonu yapın."
+]
+],
+[
+"Motor uyarısı veya farklı ses",
+"kol",
+[
+"Bataryayı çıkarıp motorları elle çevirin.",
+"Eğri kol, kum ve ip arayın.",
+"Uyarıdaki motor numarasını not edin."
+]
+],
+[
+"Görüntü yok",
+"gimbal",
+[
+"Kumanda bağlantısını kontrol edin.",
+"Gimbal kablosunu ve soketini kontrol edin.",
+"Hafıza kartına kayıt oluyor mu bakın."
+]
+],
+[
+"Gimbal titriyor",
+"gimbal",
+[
+"Koruyucu çıkmış mı?",
+"Drone düz zeminde mi?",
+"Titreşim lastiği kopmuş mu?"
+]
+],
+[
+"GPS veya pusula hatası",
+"kart",
+[
+"Açık gökyüzü altına geçin.",
+"Metal ve araçlardan uzaklaşın.",
+"Düşme sonrası başladıysa iç kablolara bakın."
+]
+],
+[
+"Kumanda bağlanmıyor",
+"kart",
+[
+"Yeniden eşleştirin.",
+"Drone ve kumandayı güncelleyin.",
+"İç anten soketlerini kontrol edin."
+]
+],
+[
+"Drone ıslandı",
+"kart",
+[
+"Açmayın ve şarja takmayın.",
+"Güvenliyse bataryayı çıkarın.",
+"Kartları servise incelettirin."
+]
+]
+],
+"AI": [
+[
+"batarya",
+"z-guc"
+],
+[
+"z-gri",
+"z-turuncu"
+],
+[
+"pervane",
+"imu2"
+],
+[
+"onkol",
+"z-motor"
+],
+[
+"gimbal",
+"z-soket"
+],
+[
+"gimbal",
+"kablo"
+],
+[
+"z-anten",
+"anakart2"
+],
+[
+"z-guc",
+"anakart2"
+],
+[
+"anakart2",
+"batarya"
+]
+],
+"LED": [
+[
+"three",
+"#e53935",
+"Kırmızı, sarı, yeşil sırayla",
+"Açılıyor, kendini kontrol ediyor"
+],
+[
+"slow",
+"#43a047",
+"Yavaş yeşil",
+"GNSS (uydu konumu) çalışıyor"
+],
+[
+"slow",
+"#fdd835",
+"Yavaş sarı",
+"GNSS ve görüş kapalı; drone kayabilir"
+],
+[
+"fast",
+"#fdd835",
+"Hızlı sarı",
+"Kumanda bağlantısı kesildi"
+],
+[
+"slow",
+"#e53935",
+"Yavaş kırmızı",
+"Kalkış engelli, örneğin düşük batarya"
+],
+[
+"fast",
+"#e53935",
+"Hızlı kırmızı",
+"Batarya kritik düzeyde düşük"
+],
+[
+"",
+"#e53935",
+"Sabit kırmızı",
+"Kritik hata; uçurmayın"
+],
+[
+"ry",
+"#e53935",
+"Kırmızı ve sarı dönüşümlü",
+"Pusula kalibrasyonu gerekli"
+]
+],
+"LN": [
+[
+"",
+"#e53935",
+"Sabit kırmızı",
+"Kalkış engelli veya takip edilen kişi kayboldu"
+],
+[
+"fast",
+"#e53935",
+"Hızlı kırmızı",
+"Batarya kritik veya GNSS ve görüş kapalı"
+],
+[
+"slow",
+"#1e88e5",
+"Yavaş mavi",
+"Avuç arıyor veya avuca iniyor"
+],
+[
+"",
+"#1e88e5",
+"Sabit mavi",
+"El hareketiyle kontrol"
+],
+[
+"slow",
+"#43a047",
+"Yanıp sönen yeşil",
+"Elle kontrol"
+],
+[
+"",
+"#fff",
+"Sabit beyaz",
+"Video kaydediyor"
+],
+[
+"slow",
+"#fdd835",
+"Yavaş sarı",
+"Otomatik eve dönüş"
+]
+],
+"SRC": {
+"mini": [
+"<li><a href=\"https://www.dji.com/my/mini-5-pro/downloads\">Türkçe ve Arapça kılavuz</a></li>",
+"<li><a href=\"https://www.youtube.com/watch?v=GEct7l3StX8\">Söküm ve montaj videosu</a></li>",
+"<li><a href=\"https://www.youtube.com/watch?v=EBtGNKQbq9A\">Kol değişimi videosu</a></li>",
+"<li><a href=\"https://www.youtube.com/watch?v=WL9B75aNIZg\">Gimbal tamiri</a></li>",
+"<li><a href=\"https://www.youtube.com/watch?v=iutIVvxF9qI\">IMU, pusula, gimbal ve kumanda kalibrasyonu</a></li>",
+"<li><a href=\"https://www.youtube.com/watch?v=0b6prAdoxqc\">Kurulum ve etkinleştirme</a></li>"
+],
+"mavic": [
+"<li><a href=\"https://enterprise.dji.com/mavic-3-enterprise/downloads\">Kullanım kılavuzu (Türkçesi bulunamadı)</a></li>",
+"<li><a href=\"https://www.youtube.com/watch?v=aabp8euq3oE\">Söküm videosu (standart Mavic 3)</a></li>",
+"<li><a href=\"https://www.youtube.com/watch?v=AfDm5nnfpvc\">Arka kol değişimi (Mavic 3 Enterprise)</a></li>",
+"<li><a href=\"https://www.youtube.com/watch?v=13ak62OpE7k\">İlk kullanım ve pervane takma</a></li>",
+"<li><a href=\"https://www.youtube.com/watch?v=A_r0Ex1dyXY\">Kurulum ve etkinleştirme (Mavic 3 Enterprise)</a></li>",
+"<li><a href=\"https://www.ifixit.com/Guide/DJI+Mavic+3+Gimbal+Replacement/152760\">Gimbal değişimi (standart Mavic 3)</a></li>",
+"<li><a href=\"https://djioemparts.com/products/gimbal-camera-parts-for-mavic-3\">Gimbal yedek parçaları</a></li>"
+],
+"neo": [
+"<li><a href=\"https://www.dji.com/my/downloads/products/neo-2\">Türkçe ve Arapça kılavuz</a></li>",
+"<li><a href=\"https://www.dji.com/my/neo-2/video\">Resmi pervane değişim videosu</a></li>",
+"<li><a href=\"https://www.youtube.com/watch?v=LUCMukPBjKM\">Söküm videosu (JANGYAO)</a></li>",
+"<li><a href=\"https://www.youtube.com/watch?v=RnAd5P9i1sQ\">Montaj videosu (JANGYAO)</a></li>",
+"<li><a href=\"https://www.youtube.com/watch?v=Q7hFPD1Sgqs\">Kumanda eşleştirme</a></li>",
+"<li><a href=\"https://www.maisondudrone.com/en/spare-parts-for-drones/dji-neo-2/\">Yedek parçalar</a></li>"
+]
+},
+"TOOL": {
+"mini": "Phillips #1, Torx T3 ve T5, plastik açma aleti, cımbız, ılık hava. Süre: 45 dk – 2 saat.",
+"mavic": "Torx T5, Phillips #1, uzun uçlu ince tornavida, açma aleti, cımbız. Süre: 2 – 3 saat (standart Mavic 3 için).",
+"neo": "T3 veya T4, plastik açma aleti, cımbız, sıcak hava, lehim aleti."
+},
+"KAL": [
+[
+"kol",
+"Kol ve motor",
+"M136.5 100L138 104L141.5 106.5L153 107.5L160.5 109.5L168 108.5L174.5 104L181 104L213 117.5L225 123.5L228 123L229 125L243.5 131L249 135L270.5 144L274.5 144.5L277 142L276 131L273 127L209 99.5L180 88.5L168.5 83L160.5 76.5L156.5 75L153.5 75L144.5 83.5ZM534 75L530.5 72.5L524 73.5L517.5 78L502 85.5L487 90L461 102L417 119.5L406 126.5L403.5 141L406 142L411 140.5L421 134.5L426.5 133.5L427 131.5L429.5 130L442 127L443.5 124.5L448.5 124.5L465 115.5L493.5 103L499 102.5L510.5 107.5L528 108L532 107L533.5 105.5L535 94ZM297.5 240.5L294.5 240.5L290.5 243L284 257L279 262.5L228.5 305.5L213 320.5L205.5 325.5L203.5 334.5L201.5 338L201 344L203.5 346L204.5 357L206.5 359.5L212.5 359.5L218 353L227.5 345.5L230 341.5L231 328L237.5 318L283 281.5L294 275.5L296.5 264L296.5 257L298.5 250.5ZM382.5 240.5L381.5 250.5L383.5 257L383.5 264L386 275.5L397 281.5L442.5 318L449 328L449 336.5L450 341.5L452.5 345.5L462 353L467.5 359.5L473.5 359.5L475.5 357L476.5 346L479 344L478.5 338L476.5 334.5L474.5 325.5L467 320.5L451.5 305.5L401 262.5L396 257L389.5 243L385.5 240.5Z"
+],
+[
+"pervane",
+"Pervane",
+"M48.5 56.5L48.5 63.5L61.5 75.5L84.5 90.5L96 96.5L107.5 100L134.5 101.5L142.5 107L150 107L161.5 109.5L168 108.5L172 105L174.5 100.5L175 91.5L177.5 88.5L168 83L160.5 76.5L153 74L142.5 63.5L124.5 49.5L88 27.5L78.5 24.5L76 22L69.5 26L68 31.5L77 43L103.5 67L103.5 69L96 69L75 59.5L57 53.5L50.5 54ZM533 79L533.5 90.5L531.5 106L555 116.5L568.5 120L587 120L626 113.5L631 111L632 109L632 102.5L628.5 98.5L628.5 95L631.5 93.5L632.5 86.5L629.5 83.5L623 83L611 79.5L573 74L542 74.5L535 76ZM106 353.5L110 356.5L129 358L129.5 359.5L197.5 359.5L198 358L200 358L200.5 359.5L201.5 358L212 359.5L217 353.5L222 350.5L228.5 343.5L230 332.5L228 326.5L225 323.5L217 320.5L211 321.5L205 325.5L202.5 325.5L176.5 318L156 318L129 324.5L108.5 333L106.5 335.5ZM450 332.5L451.5 343.5L458 350.5L463 353.5L468 359.5L473.5 359.5L474 358L478.5 358L479 359.5L480 358L482 358L482.5 359.5L550.5 359.5L551 358L570 356.5L574 353.5L573.5 335.5L571.5 333L551 324.5L524 318L503.5 318L477.5 325.5L475 325.5L469 321.5L463 320.5L455 323.5L452 326.5Z"
+],
+[
+"sensor",
+"Sensörler",
+"M400.5 85L389 75L378 73.5L372.5 75.5L368 79.5L365.5 79.5L365 77L361 90L356.5 94.5L328 95.5L322 92L319 86.5L318 81.5L312 76.5L311.5 78L305 77.5L301 74.5L290.5 75.5L281.5 86L278 95L278 139.5L282.5 153L286 157.5L393.5 157.5L397 154L400 147.5L403 124L404 98Z"
+],
+[
+"kart",
+"Anakart ve kablolar",
+"M367 160L346 160.5L343 163L342 166.5L343 168L346.5 168L346.5 170L340.5 170L338 171.5L334.5 170L320 169.5L306 173L304.5 176L305 178L307.5 178.5L308.5 180.5L306 182L305 215.5L303.5 223.5L304.5 226.5L309 228L308.5 260L311 263.5L310.5 275.5L308 279L304 281.5L303.5 284L305 285.5L307.5 285.5L309 284L329 289.5L335.5 288.5L352.5 289.5L361.5 287L363 285.5L368.5 285L371.5 282L371.5 279L369.5 279L367.5 282.5L367 280L365.5 280L365.5 283L360 283L358.5 276L368 265L377 264.5L378.5 259.5L377.5 252L369.5 249L366 249L365 247.5L365 231L362.5 216.5L368.5 213L369 195.5L367.5 191.5L368.5 190L368.5 178L374.5 175.5L374.5 172L370.5 170.5L370.5 164.5Z"
+],
+[
+"gimbal",
+"Gimbal ve kamera",
+"M358.5 56L349.5 55L317.5 56.5L315.5 57.5L312.5 65.5L312 76L318.5 81.5L319.5 86.5L323 92.5L328 95L347 95L356.5 94L360 91L364.5 79L365 71.5L363 62Z"
+],
+[
+"batarya",
+"Batarya",
+"M372.5 306.5L362.5 304L338.5 305.5L322 305L318 306.5L316 309L315.5 312.5L311 317L310 321L311 349.5L310 352L309.5 383.5L307.5 386L304 387.5L302 391L303 404L306 407.5L322.5 411.5L354.5 411.5L370 408.5L378.5 404.5L379.5 402.5L379.5 391L376.5 381L374 356.5L373.5 309Z"
+]
+],
+"KV": {
+"mini": [
+"40 14 600 408",
+"kalip.jpg",
+424,
+640,
+[
+[
+"kol",
+"Kol ve motor",
+"M136.5 100L138 104L141.5 106.5L153 107.5L160.5 109.5L168 108.5L174.5 104L181 104L213 117.5L225 123.5L228 123L229 125L243.5 131L249 135L270.5 144L274.5 144.5L277 142L276 131L273 127L209 99.5L180 88.5L168.5 83L160.5 76.5L156.5 75L153.5 75L144.5 83.5ZM534 75L530.5 72.5L524 73.5L517.5 78L502 85.5L487 90L461 102L417 119.5L406 126.5L403.5 141L406 142L411 140.5L421 134.5L426.5 133.5L427 131.5L429.5 130L442 127L443.5 124.5L448.5 124.5L465 115.5L493.5 103L499 102.5L510.5 107.5L528 108L532 107L533.5 105.5L535 94ZM297.5 240.5L294.5 240.5L290.5 243L284 257L279 262.5L228.5 305.5L213 320.5L205.5 325.5L203.5 334.5L201.5 338L201 344L203.5 346L204.5 357L206.5 359.5L212.5 359.5L218 353L227.5 345.5L230 341.5L231 328L237.5 318L283 281.5L294 275.5L296.5 264L296.5 257L298.5 250.5ZM382.5 240.5L381.5 250.5L383.5 257L383.5 264L386 275.5L397 281.5L442.5 318L449 328L449 336.5L450 341.5L452.5 345.5L462 353L467.5 359.5L473.5 359.5L475.5 357L476.5 346L479 344L478.5 338L476.5 334.5L474.5 325.5L467 320.5L451.5 305.5L401 262.5L396 257L389.5 243L385.5 240.5Z"
+],
+[
+"pervane",
+"Pervane",
+"M48.5 56.5L48.5 63.5L61.5 75.5L84.5 90.5L96 96.5L107.5 100L134.5 101.5L142.5 107L150 107L161.5 109.5L168 108.5L172 105L174.5 100.5L175 91.5L177.5 88.5L168 83L160.5 76.5L153 74L142.5 63.5L124.5 49.5L88 27.5L78.5 24.5L76 22L69.5 26L68 31.5L77 43L103.5 67L103.5 69L96 69L75 59.5L57 53.5L50.5 54ZM533 79L533.5 90.5L531.5 106L555 116.5L568.5 120L587 120L626 113.5L631 111L632 109L632 102.5L628.5 98.5L628.5 95L631.5 93.5L632.5 86.5L629.5 83.5L623 83L611 79.5L573 74L542 74.5L535 76ZM106 353.5L110 356.5L129 358L129.5 359.5L197.5 359.5L198 358L200 358L200.5 359.5L201.5 358L212 359.5L217 353.5L222 350.5L228.5 343.5L230 332.5L228 326.5L225 323.5L217 320.5L211 321.5L205 325.5L202.5 325.5L176.5 318L156 318L129 324.5L108.5 333L106.5 335.5ZM450 332.5L451.5 343.5L458 350.5L463 353.5L468 359.5L473.5 359.5L474 358L478.5 358L479 359.5L480 358L482 358L482.5 359.5L550.5 359.5L551 358L570 356.5L574 353.5L573.5 335.5L571.5 333L551 324.5L524 318L503.5 318L477.5 325.5L475 325.5L469 321.5L463 320.5L455 323.5L452 326.5Z"
+],
+[
+"sensor",
+"Sensörler",
+"M400.5 85L389 75L378 73.5L372.5 75.5L368 79.5L365.5 79.5L365 77L361 90L356.5 94.5L328 95.5L322 92L319 86.5L318 81.5L312 76.5L311.5 78L305 77.5L301 74.5L290.5 75.5L281.5 86L278 95L278 139.5L282.5 153L286 157.5L393.5 157.5L397 154L400 147.5L403 124L404 98Z"
+],
+[
+"kart",
+"Anakart ve kablolar",
+"M367 160L346 160.5L343 163L342 166.5L343 168L346.5 168L346.5 170L340.5 170L338 171.5L334.5 170L320 169.5L306 173L304.5 176L305 178L307.5 178.5L308.5 180.5L306 182L305 215.5L303.5 223.5L304.5 226.5L309 228L308.5 260L311 263.5L310.5 275.5L308 279L304 281.5L303.5 284L305 285.5L307.5 285.5L309 284L329 289.5L335.5 288.5L352.5 289.5L361.5 287L363 285.5L368.5 285L371.5 282L371.5 279L369.5 279L367.5 282.5L367 280L365.5 280L365.5 283L360 283L358.5 276L368 265L377 264.5L378.5 259.5L377.5 252L369.5 249L366 249L365 247.5L365 231L362.5 216.5L368.5 213L369 195.5L367.5 191.5L368.5 190L368.5 178L374.5 175.5L374.5 172L370.5 170.5L370.5 164.5Z"
+],
+[
+"gimbal",
+"Gimbal ve kamera",
+"M358.5 56L349.5 55L317.5 56.5L315.5 57.5L312.5 65.5L312 76L318.5 81.5L319.5 86.5L323 92.5L328 95L347 95L356.5 94L360 91L364.5 79L365 71.5L363 62Z"
+],
+[
+"batarya",
+"Batarya",
+"M372.5 306.5L362.5 304L338.5 305.5L322 305L318 306.5L316 309L315.5 312.5L311 317L310 321L311 349.5L310 352L309.5 383.5L307.5 386L304 387.5L302 391L303 404L306 407.5L322.5 411.5L354.5 411.5L370 408.5L378.5 404.5L379.5 402.5L379.5 391L376.5 381L374 356.5L373.5 309Z"
+]
+]
+],
+"mavic": [
+"24 0 620 575",
+"kalip-x.jpg",
+575,
+640,
+[
+[
+"kol",
+"Kol ve motor",
+"M276.5 360L273 360L267.5 362.5L259 369L256 374L246.5 382L210 419L177.5 454L169 462L166.5 462L165 463.5L161 472L157 477L157 482.5L161.5 486.5L163 492.5L170 492.5L172.5 483L178.5 473.5L205 448.5L259.5 393.5L271.5 386L274.5 382ZM356 361L358 381.5L361.5 387L369 391.5L373 396.5L396.5 417.5L455.5 476L458.5 480.5L463.5 494.5L480.5 494.5L481 493L487 493L487.5 494.5L496.5 494.5L497 493L498.5 493L501.5 484L501.5 480.5L498 476.5L493.5 476L492 474.5L490 469.5L489.5 463.5L488 462L486 462L484.5 466L481 466L477 464L471.5 464L461.5 458L457.5 454.5L452.5 446.5L448.5 445L441 436L439.5 436L432.5 429.5L430.5 426L427 424.5L416 414.5L369.5 367L360.5 361ZM74.5 126.5L74 132.5L75.5 141L78.5 141L79.5 135L82 134.5L84.5 138L84.5 141L88.5 143.5L93.5 151L98 153L105.5 160.5L115 166.5L124 170.5L131.5 170.5L143 173.5L186 190L233 206L253 215L256.5 214L257.5 200.5L256 196L234.5 189L171.5 165L109.5 144L102 139L96.5 133.5ZM524.5 141L523 139L518 139L501.5 144.5L486 151.5L425.5 174.5L418 178.5L376 194L374 196L374.5 213L381 212L413.5 197.5L491.5 166L499 164.5L514 158.5L522.5 157L529 157.5L529.5 154.5L528.5 151.5L525.5 148.5Z"
+],
+[
+"pervane",
+"Pervane",
+"M60.5 127.5L53 136.5L46 139L43.5 142.5L44 146L49 150.5L50 176L52 182L79 225L111.5 272L122 292L125.5 295L132.5 294.5L134 296L140 296L142 292.5L142 285L136.5 268.5L130.5 237.5L112 167.5L105 159L93.5 149.5L92.5 141L98.5 140L99 137.5L95 133L75 125.5L67 125ZM530 127.5L525 133.5L525 139L527.5 150L531 157L541.5 157.5L542.5 158.5L542.5 163L539 174L539.5 179L545.5 191.5L552 198.5L556 215L568.5 227L578 255L602.5 293.5L610.5 297.5L617.5 297.5L621.5 296L622.5 292L620.5 287L620.5 274.5L618 255L600.5 165.5L597.5 158L582.5 142.5L581 139.5L580.5 132L578.5 129.5L569 128.5L564.5 124L555.5 120L549 120.5L538.5 126ZM98.5 323L97.5 327L99.5 332L99.5 344.5L102 364L119.5 453.5L122.5 461L137.5 476.5L139 479.5L139.5 487L141.5 489.5L151 490.5L155.5 495L164.5 499L171 498.5L181.5 493L190 491.5L195 485.5L195 480L192.5 469L189 462L178.5 461.5L177.5 460.5L177.5 456L181 445L180.5 440L174.5 427.5L168 420.5L164 404L151.5 392L142 364L117.5 325.5L109.5 321.5L102.5 321.5ZM415 326L413 329.5L413 337L418.5 353.5L424.5 384.5L443 454.5L450 463L461.5 472.5L462.5 481L456.5 482L456 484.5L460 489L480 496.5L488 497L494.5 494.5L502 485.5L509 483L511.5 479.5L511 476L506 471.5L505 446L503 440L476 397L443.5 350L433 330L429.5 327L422.5 327.5L421 326Z"
+],
+[
+"sensor",
+"Sensörler",
+"M270 354.5L272.5 365.5L273 375L271 404L275.5 414L280.5 416L292 415L301.5 411L323 410L330.5 410.5L338.5 414.5L353.5 416L357.5 414L362 409L363.5 398.5L363 393.5L360 386L360 379.5L362 370.5L362 354.5ZM257.5 148.5L373.5 148.5L372 134L367.5 127L358 122.5L346 124L337 119L324 116L321.5 112L308 112L301 113.5L296.5 118L291 118.5L287.5 122L283 123.5L270.5 124.5L265 127L259 134.5Z"
+],
+[
+"kart",
+"Anakart ve kablolar",
+"M257 149L255.5 190.5L256 234.5L263.5 286.5L270 354L362 354L363 329.5L364 327L363.5 320L369.5 289.5L370.5 270L376.5 229.5L375 153L374 149.5Z"
+],
+[
+"gimbal",
+"Gimbal ve kamera",
+"M284 12L282 17.5L281.5 29.5L289 49L294 55.5L294.5 60L292.5 67.5L293 73.5L301.5 74L303 75.5L311.5 74.5L315 75.5L317 80.5L331.5 95L335.5 101.5L338.5 101.5L338.5 98L335.5 93L323.5 83L319.5 75.5L323.5 73L330.5 73L332.5 71.5L332.5 53L334.5 45L343.5 30L344.5 26L343.5 15L342 14L333.5 15L331.5 7L324.5 5L303 4L299 5L293.5 12.5Z"
+],
+[
+"batarya",
+"Batarya",
+"M342.5 432L341.5 432.5L342 438.5L340.5 439.5L334.5 438.5L304.5 439L301.5 437.5L294 438L292.5 439.5L293 526L290.5 533.5L290 542.5L286 554L286 558.5L294 566.5L298.5 567.5L332.5 567L336.5 565.5L339.5 561.5L339.5 542.5L342.5 542L343.5 539.5L343.5 521.5L345.5 518L345.5 482L344.5 478.5L345.5 475.5L345.5 449L344.5 447.5L345 441L343 438.5L344.5 434.5Z"
+]
+]
+],
+"neo": [
+"0 0 616 640",
+"kalip-y.jpg",
+640,
+616,
+[
+[
+"pervane",
+"Pervane ve koruma",
+"M145 78L127.7 79.67L112.3 84L97.33 91.33L82.33 102.7L68.67 118.7L60.67 133.3L55 151L53 170L54.67 187.3L59 202.7L66.33 217.7L77.67 232.7L93.67 246.3L108.3 254.3L126 260L145 262L162.3 260.3L177.7 256L192.7 248.7L207.7 237.3L221.3 221.3L229.3 206.7L235 189L237 170L235.3 152.7L231 137.3L223.7 122.3L212.3 107.3L196.3 93.67L181.7 85.67L164 80ZM145 298L127.7 299.7L112.3 304L97.33 311.3L82.33 322.7L68.67 338.7L60.67 353.3L55 371L53 390L54.67 407.3L59 422.7L66.33 437.7L77.67 452.7L93.67 466.3L108.3 474.3L126 480L145 482L162.3 480.3L177.7 476L192.7 468.7L207.7 457.3L221.3 441.3L229.3 426.7L235 409L237 390L235.3 372.7L231 357.3L223.7 342.3L212.3 327.3L196.3 313.7L181.7 305.7L164 300ZM471 78L453.7 79.67L438.3 84L423.3 91.33L408.3 102.7L394.7 118.7L386.7 133.3L381 151L379 170L380.7 187.3L385 202.7L392.3 217.7L403.7 232.7L419.7 246.3L434.3 254.3L452 260L471 262L488.3 260.3L503.7 256L518.7 248.7L533.7 237.3L547.3 221.3L555.3 206.7L561 189L563 170L561.3 152.7L557 137.3L549.7 122.3L538.3 107.3L522.3 93.67L507.7 85.67L490 80ZM471 298L453.7 299.7L438.3 304L423.3 311.3L408.3 322.7L394.7 338.7L386.7 353.3L381 371L379 390L380.7 407.3L385 422.7L392.3 437.7L403.7 452.7L419.7 466.3L434.3 474.3L452 480L471 482L488.3 480.3L503.7 476L518.7 468.7L533.7 457.3L547.3 441.3L555.3 426.7L561 409L563 390L561.3 372.7L557 357.3L549.7 342.3L538.3 327.3L522.3 313.7L507.7 305.7L490 300Z"
+],
+[
+"kol",
+"Motor",
+"M145 146L130 151.3L122.7 161.3L121 170L126.3 185L136.3 192.3L145 194L160 188.7L167.3 178.7L169 170L163.7 155L153.7 147.7ZM145 366L130 371.3L122.7 381.3L121 390L126.3 405L136.3 412.3L145 414L160 408.7L167.3 398.7L169 390L163.7 375L153.7 367.7ZM471 146L456 151.3L448.7 161.3L447 170L452.3 185L462.3 192.3L471 194L486 188.7L493.3 178.7L495 170L489.7 155L479.7 147.7ZM471 366L456 371.3L448.7 381.3L447 390L452.3 405L462.3 412.3L471 414L486 408.7L493.3 398.7L495 390L489.7 375L479.7 367.7Z"
+],
+[
+"batarya",
+"Batarya",
+"M250 200L250 445L258 453L360 453L368 445L368 200Z"
+],
+[
+"gimbal",
+"Gimbal ve kamera",
+"M256 20L246 105L285 110L331.3 110L370 105L360 20Z"
+],
+[
+"sensor",
+"Sensörler",
+"M310 460L301.7 461.7L295.7 465.3L289.7 473.7L288 482L289.7 490.3L293.3 496.3L301.7 502.3L310 504L318.3 502.3L324.3 498.7L330.3 490.3L332 482L330.3 473.7L326.7 467.7L318.3 461.7ZM242 56L200 58L200 80L242 80ZM374 56L374 80L416 80L416 58Z"
+],
+[
+"kart",
+"Anakart ve kablolar",
+"M221 546.3L219 562.3L216.3 562.7L216.3 620.7L224.3 623.3L262 625L262.3 627.7L301 627.7L301 625.3L314 625L314.3 627.7L390 627.7L393.7 619.3L396.3 604.3L399 604L399 569L396.7 569L393.3 563L384.7 555.7L375.3 553L356.7 553.7L350 551.3L340 551.3L310.7 544.3L272.7 542.7L272.3 540L225.7 540L225.7 542.3Z"
+]
+]
+]
+},
+"YP": [
+[
+"ykolos",
+"5.000",
+1,
+"kol",
+0
+],
+[
+"ykolon",
+"5.000",
+1,
+"kol",
+0
+],
+[
+"ykolasol",
+"5.000",
+1,
+"sokum",
+12
+],
+[
+"ykolas",
+"5.000",
+0,
+"sokum",
+12
+],
+[
+"ymentese",
+"800",
+1
+],
+[
+"yroll",
+"3.500",
+1,
+"sokum",
+6
+],
+[
+"yrollmotor",
+"3.000",
+1,
+"sokum",
+6
+],
+[
+"yptz",
+"1.900",
+1,
+"sokum",
+3
+],
+[
+"yklips",
+"600",
+1,
+"sokum",
+6
+],
+[
+"yrubber",
+"600",
+0,
+"sokum",
+6
+],
+[
+"ysunger",
+"350",
+0
+],
+[
+"ykoruyucu",
+"750",
+0,
+"kurulum",
+1
+],
+[
+"yanakart",
+"19.000",
+0,
+"sokum",
+8
+],
+[
+"yesc",
+"3.500",
+0,
+"sokum",
+14
+],
+[
+"yflex",
+"1.100",
+1,
+"sokum",
+14
+],
+[
+"yimu",
+"2.100",
+1,
+"sokum",
+9
+],
+[
+"yhoparlor",
+"1.250",
+1,
+"sokum",
+10
+],
+[
+"ysogutucu",
+"450",
+1,
+"sokum",
+8
+],
+[
+"yustkapak",
+"1.850",
+1,
+"sokum",
+2
+],
+[
+"yaltkasa",
+"1.050",
+0,
+"sokum",
+5
+],
+[
+"ykasa",
+"900",
+0,
+"sokum",
+8
+],
+[
+"ypervane",
+"1.000",
+0,
+"pervane",
+3
+],
+[
+"ybatplus",
+"3.299",
+0,
+"sokum",
+0
+],
+[
+"yhub",
+"3.000",
+0
+]
+],
+"TB": [
+[
+"parca",
+"Parçalar"
+],
+[
+"kurulum",
+"Kurulum"
+],
+[
+"pervane",
+"Pervane"
+],
+[
+"sokum",
+"Söküm"
+],
+[
+"montaj",
+"Montaj"
+],
+[
+"kol",
+"Kol değişimi"
+],
+[
+"gorsel",
+"Görseller"
+],
+[
+"yedek",
+"Yedek parça"
+],
+[
+"test",
+"Test"
+],
+[
+"ariza",
+"Arıza bul"
+],
+[
+"isik",
+"Işıklar"
+],
+[
+"bilgi",
+"Bilgi kartı"
+],
+[
+"kaynak",
+"Kaynaklar"
+]
+],
+"MD": {
+"mini": [
+[
+"Kol milleri ve kollar",
+"Ön mili 3 vidayla, kolu 2 vidayla takın. Arka mili kolu hafif katlayarak oturtun. Kolların rahat katlandığını kontrol edin.",
+"move",
+"Motor ve anten kabloları menteşeye sıkışmasın."
+],
+[
+"Alt sensör ve hoparlör",
+"Alt sensör kablosunu eski yolundan geçirin, 3 vidayı takın. Hoparlörü 2 vidayla sabitleyin.",
+"route",
+"Yan düğme ve ışık düz oturmazsa alt kapak kapanmaz."
+],
+[
+"IMU ve ön sensör",
+"IMU’yu 2 vidayla takın, ön sensörü yerine koyup ince IMU kablosunu bağlayın.",
+"press"
+],
+[
+"Anakart",
+"Kabloların yönünü kontrol edip kartı yavaşça indirin. Termal macunu kontrol edin, soğutucuyu takın, sonra kabloları tek tek bağlayın.",
+"press",
+"Altında kablo kalmasın; katlanma anahtarını eğmeyin."
+],
+[
+"Kabloları sabitleyin",
+"Soketleri elektronik tipi nötr silikonla sabitleyin. Videoda sıcak silikon tabancası kullanılıyor. Gimbal soketine az sürün.",
+"route",
+"Asitli (sirke kokulu) silikon kullanmayın; korozyon yapabilir."
+],
+[
+"Gimbal",
+"Kabloyu kılavuzundan geçirip gimbalı yerine koyun, sönümleyicileri oturtun. Gimbal serbest hareket etmeli.",
+"route",
+"Kablo bükülmesin, gerilmesin."
+],
+[
+"Kapaklar",
+"Alt kapağı takıp vidalayın, metal braketi vidalayın. Üst kapaktaki anteni bağlayıp kapağı bastırarak oturtun, 4 vidayı takın.",
+"long",
+"Kapak düz oturmuyorsa zorlamayın."
+],
+[
+"İlk açılış",
+"Bataryayı takıp açın. Gimbalın açılış testini, görüntüyü ve DJI Fly’daki kalibrasyon isteklerini kontrol edin.",
+"battin",
+"İlk açılışta pervaneleri takmayın.",
+"Videoda drone pervaneler takılıyken açılıyor. Siz bataryayı takmadan önce pervaneleri sökün."
+]
+],
+"mavic": [
+[
+"Alt kapağın sensörleri",
+"Işık kartını, mesafe sensörünü ve alt görüş sensörünü alt kapağın içine yerleştirip vidalayın.",
+"press",
+"Sensör camlarına parmağınızla dokunmayın.",
+"Yeni parçanın kodunu ve soketini eskisiyle karşılaştırın."
+],
+[
+"Alt kapağı takın",
+"Kapağın kablosunu bağlayın, kablo tutucuyu vidalayın. Kapağı kenarlarından bastırıp vidalarını sıkın.",
+"route",
+"Kablo kapağın kenarında sıkışmasın."
+],
+[
+"Anakartı yerleştirin",
+"Kabloları kenara çekin ve kartı arkadan yerine kaydırın. Soketleri düz bastırarak takın.",
+"press",
+"Kartın altında kablo kalmasın."
+],
+[
+"Sensör çerçevesini takın",
+"Anakartın vidalarını sıkın. Sensör çerçevesini oturtup kablolarını kanalına yerleştirin ve soketlerini takın.",
+"route",
+"Soketi eğri bastırmayın, uçları bükülür."
+],
+[
+"Anten kabloları ve GPS",
+"Anten kablolarını eski yoluna yatırıp uçlarını bastırın. GPS modülünü koyun, kablosunu bağlayın ve vidalayın.",
+"coax",
+0,
+"Söküm fotoğraflarınızla karşılaştırın."
+],
+[
+"Soğutucuyu takın",
+"Pedlerin yerinde olduğunu kontrol edin, soğutucuyu yerleştirip vidalayın.",
+"press",
+"Yırtık veya kirli ped ısınmaya yol açar, değiştirin.",
+"Vidaların boyunu takmadan önce karşılaştırın."
+],
+[
+"Fanı takın",
+"Fanı yuvasına oturtun, vidalarını sıkın ve kablosunu bağlayın.",
+"press",
+"Kablo fanın kanatlarına değmesin."
+],
+[
+"Üst kabuk ve arka kapak",
+"Üst kabuğu kenarlarından bastırın, arkadaki dört vidayı takın. Sonra arka kapağı yerine oturtun.",
+"long",
+"Kabuk kapanmıyorsa bastırmayın, sıkışan kablo arayın."
+],
+[
+"Dış vidaları sıkın",
+"Arka, alt ve ön vidaları takın. Derindeki vida için uzun uç kullanın. En son ön çerçeveyi yerine takın.",
+"long",
+"Uzun vida yanlış deliğe girerse içeriyi delebilir."
+],
+[
+"Gimbalı takın",
+"Drone’u ters çevirin. Gimbalın şerit kablosunu soketine takın, kablo tutucuyu ve gimbalı vidalayın.",
+"ribbon",
+"Kabloyu bükmeyin, soketin tam oturduğunu gözle kontrol edin."
+],
+[
+"Kapatın ve ilk açılış",
+"Gimbal kapağını vidalayın, bataryayı takın ve drone’u açın. Gimbalın kendini test etmesini bekleyin.",
+"bench",
+"Videoda pervaneler takılı. Siz ilk açılışı pervanesiz yapın.",
+"Koku, duman veya aşırı ısınma varsa hemen kapatın."
+]
+],
+"neo": [
+[
+"Gimbalı toplayın, söktüyseniz",
+"Motoru, kabloyu ve kamera kartını yerine koyun. Kapağı ve arka tutucuyu vidalayın.",
+"press",
+"Şerit kabloyu bükmeyin. Gimbalı komple değiştiriyorsanız bu adımı atlayın."
+],
+[
+"LiDAR ve ön camlar",
+"LiDAR kartının yerinde olduğunu kontrol edin. İki ön camı hizalayıp bastırın.",
+"press",
+"Camın iç yüzüne parmak izi bırakmayın."
+],
+[
+"GPS ve IMU modülü",
+"Modülü yuvasına koyun, kablosunu takın ve vidalayın.",
+"coax",
+0,
+"Kabloyu söküm fotoğrafındaki yola yatırın."
+],
+[
+"Gimbalı takın",
+"Gimbalı ön yuvaya koyun, kablosunu soketine bastırın. Sönümleyicileri ve küçük sabitleme parçasını yerine takın.",
+"ribbon",
+"Sönümleyici eksik kalırsa görüntü titrer."
+],
+[
+"ESC kartını lehimleyin",
+"Kartı oturtup vidalayın, motor kablolarını eski yerlerine lehimleyin. Sonra soğutucuyu takın.",
+"coax",
+"Lehim deneyimi ister. Komşu lehimler birbirine değerse kart yanabilir.",
+"Kablo renklerini söküm fotoğrafıyla karşılaştırın."
+],
+[
+"Alt kapağın sensörleri",
+"Balık gözü kamerayı ve kızılötesi sensörü alt kapağa yerleştirip vidalayın.",
+"press",
+"Kamera camına dokunmayın."
+],
+[
+"Type-C kartı ve pusula",
+"Kartı arka yuvasına koyup vidalayın. İnce kabloyu ve beyaz anten kablosunu yerine yatırın.",
+"route",
+"Bu kablo dardır, çekmeyin ve katlamayın."
+],
+[
+"Anakartı takın",
+"Anakartı yerine indirin. Yandaki soketleri ve anten kablolarını tek tek takın.",
+"press",
+"Kartın altında kablo kalmasın.",
+"Mavi termal macun yeterli değilse yenileyin."
+],
+[
+"Kapatmadan önce deneyin",
+"Kapağın kablosunu bağlayın, bataryayı ve görüntü modülünü takın. Drone’u pervanesiz açıp uygulamadaki uyarılara bakın.",
+"bench",
+"Koku, duman veya aşırı ısınma varsa hemen kapatın.",
+"Sorun varsa kapağı vidalamadan önce bulursunuz."
+],
+[
+"Kapağı kapatın ve vidalayın",
+"Drone’u kapatıp bataryayı çıkarın. Kapağı kenarlarından bastırın, alttaki ve yandaki vidaları takın.",
+"long",
+"Kapak kapanmıyorsa zorlamayın, sıkışan kablo arayın."
+],
+[
+"Pervaneler ve koruma",
+"Pervaneleri doğru motorlara takıp vidalayın. Korumayı yerleştirin ve bütün kancaları kapatın.",
+"guard",
+"İşaretli pervane işaretli motora gider.",
+"Uçmadan önce Test bölümündeki adımları yapın."
+]
+]
+},
+"VID": {
+"sokum": "s",
+"montaj": "m",
+"kurulum": "u",
+"pervane": "p",
+"test": "t",
+"kol": "k"
+},
+"PF": {
+"mini": "",
+"mavic": "x",
+"neo": "y"
+},
+"XV": {
+"p01": "s01",
+"xp01": "xs01",
+"xu04": "xp04",
+"yp01": "ys01"
+},
+"flow": {
+"mini": {
+"kurulum": [
+[
+"Bataryayı şarj edin",
+"Bataryayı DJI şarj cihazıyla tam doldurun. En uygun sıcaklık 22 – 28 °C’dir.",
+"charge",
+"Şişmiş, ezilmiş, ıslanmış veya yanık kokan bataryayı şarj etmeyin."
+],
+[
+"Koruyucuyu çıkarın",
+"Gimbal ve kamerayı saran koruyucuyu çıkarın. Takılıyken açarsanız drone’un kendini kontrol etmesi bozulabilir.",
+"cover"
+],
+[
+"Bataryayı uyandırın",
+"Güç düğmesine bir kez kısa basın. Batarya ışıkları yanar.",
+"power"
+],
+[
+"Kolları açın",
+"Kolları açın. Sağ arka kol açılınca drone kendiliğinden çalışır.",
+"arm1"
+],
+[
+"Kumandayı hazırlayın",
+"Çubukları takın. RC-N3 kullanıyorsanız telefonu kabloyla bağlayın.",
+"stick",
+0,
+"Android soru sorarsa “yalnızca şarj” seçeneğini seçin."
+],
+[
+"Etkinleştirin",
+"Kumandayı veya telefonu internete bağlayın. DJI Fly uygulamasındaki adımları izleyin ve çıkan güncellemeyi yükleyin.",
+"phone"
+],
+[
+"Kumandayı eşleştirin",
+"DJI Fly kamera ekranında Ayarlar > Kontrol > Yeniden eşleştir seçeneğine dokunun. Sonra drone’un güç düğmesini 4 saniyeden uzun basılı tutun.",
+"link",
+0,
+"İki bip sesi eşleştiğini gösterir."
+]
+],
+"pervane": [
+[
+"Drone’u kapatın, bataryayı çıkarın",
+"Drone tamamen kapansın. Batarya mandallarına basıp bataryayı düz çekin.",
+"batt",
+"Drone açıkken bataryayı çıkarmayın."
+],
+[
+"Renkleri eşleştirin",
+"Mini 5 Pro pervanelerinde gri veya turuncu ok bulunur. Gri işaretli pervane gri işaretli motora, turuncu işaretli pervane turuncu işaretli motora gider.",
+"match",
+"Ters takılan pervane drone’un düzgün uçmasını engeller."
+],
+[
+"Eski pervaneyi çıkarın",
+"Motoru sabit tutun, pervaneyi aşağı bastırıp çevirin. Gri işaretli saat yönünde, turuncu işaretli saat yönünün tersine çevrilince çıkar.",
+"twist",
+0,
+"Vida ve alet gerekmez."
+],
+[
+"Yeni pervaneyi kilitleyin",
+"Aynı renkteki motora oturtun, bastırıp ok yönünde kilitlenene kadar çevirin. Gri saat yönünün tersine, turuncu saat yönünde kilitlenir.",
+"twist",
+"Pervane yerinden oynuyorsa kilitlenmemiştir, yeniden takın.",
+"Yalnız Mini 5 Pro’nun orijinal pervanesini kullanın."
+],
+[
+"Elle çevirip kontrol edin",
+"Her pervane serbest dönmeli. Çatlak, kırık veya eğri pervaneyi değiştirin.",
+"spin"
+]
+],
+"sokum": [
+[
+"Bataryayı çıkarın",
+"Drone tamamen kapalı olsun, bataryayı çıkarın. Vidaları koymak için mıknatıslı mat hazırlayın.",
+"batt"
+],
+[
+"Üst kapağın 4 vidası",
+"İki vida etiketlerin altında, iki vida gimbalın arkasında.",
+"unscrew"
+],
+[
+"Üst kapağı açın",
+"Arkadan, şarj girişi tarafından plastik aletle başlayın.",
+"pry",
+"Kapakta anten kablosu var. Hızlı çekmeyin. UV yapıştırıcıyı ılık havayla yumuşatın; plastiği aşırı ısıtmayın."
+],
+[
+"Gimbal kablosunu ayırın",
+"Siyah koruyucu filmi ısıtıp sökün. Vidayı ve metal braketi çıkarın, gimbal sinyal kablosunu anakarttan ayırın. Gövdeye yapışık kısmı ısıtarak serbest bırakın.",
+"ribbon"
+],
+[
+"Ön üst sensörü gevşetin",
+"İki vidasını sökün ve modülü hafifçe kaldırın. Kabloları bağlı olduğu için tamamen çekmeyin.",
+"under",
+"Kablolardan biri çok incedir. Emin değilseniz önce onu ayırın."
+],
+[
+"Alt kapağı çıkarın",
+"Gimbalın üst bağlantısındaki 2 vidayı sökün. Drone’u çevirin, 2 vidayı daha söküp alt kapağı alın.",
+"unscrew"
+],
+[
+"Gimbalı çıkarın",
+"Lastik titreşim sönümleyicileri çıkarın, sonra gimbal ve kamera bütününü alın. Braket sıkışırsa yanından hafifçe bastırın.",
+"stop",
+0,
+"Gimbal değişimi profesyonel kalibrasyon isteyebilir."
+],
+[
+"Anakart kablolarını ayırın",
+"Soketleri tutan yapıştırıcıyı temizleyin ve bütün kabloları ayırın.",
+"ribbon"
+],
+[
+"Soğutucu ve anakart",
+"3 vidayı sökün, soğutucuyu alın. Kartın altındaki yapışkan tabakayı ısıtarak ayırın ve kartı kaldırın.",
+"under",
+"Sağ arka koldaki küçük katlanma anahtarını eğmeyin. Zarar görürse drone kolu kapalı sanır ve kalkmaz.",
+"Termal macunu kirletmeyin."
+],
+[
+"Ön sensör ve IMU",
+"Ön sensör modülünden IMU kablosunu ısıtarak ayırıp modülü çıkarın. Sonra IMU’nun 2 adet T3 vidasını sökün.",
+"coax",
+"IMU kablosu çok ince ve hassastır."
+],
+[
+"Hoparlör",
+"2 adet T3 vidayı söküp hoparlörü alın.",
+"unscrew"
+],
+[
+"Alt sensör modülü",
+"3 vidayı sökün. Yan düğme ve ışık bulunan kabloyu yapıştırıcıyı yumuşatarak gövdeden ayırın.",
+"under",
+"Kabloyu zorla çekmeyin."
+],
+[
+"Arka kol milleri",
+"Etiketi kaldırın, altındaki vidaları sökün. Mile arkadan bastırıp gövdeden çıkarın.",
+"unscrew"
+],
+[
+"Ön kol milleri",
+"Kolu mile bağlayan 2 vidayı sökün, kolu ayırın. Sonra mili gövdeye bağlayan 3 vidayı çıkarın.",
+"unscrew"
+],
+[
+"Kol, motor ve ESC",
+"Buradan sonrası lehim ister. Kablo yolunu ve renk sırasını fotoğraflayın.",
+"stop",
+"Lehim deneyiminiz yoksa servise bırakın."
+]
+],
+"montaj": [
+[
+"Kol milleri ve kollar",
+"Ön mili 3 vidayla, kolu 2 vidayla takın. Arka mili kolu hafif katlayarak oturtun. Kolların rahat katlandığını kontrol edin.",
+"move",
+"Motor ve anten kabloları menteşeye sıkışmasın."
+],
+[
+"Alt sensör ve hoparlör",
+"Alt sensör kablosunu eski yolundan geçirin, 3 vidayı takın. Hoparlörü 2 vidayla sabitleyin.",
+"route",
+"Yan düğme ve ışık düz oturmazsa alt kapak kapanmaz."
+],
+[
+"IMU ve ön sensör",
+"IMU’yu 2 vidayla takın, ön sensörü yerine koyup ince IMU kablosunu bağlayın.",
+"press"
+],
+[
+"Anakart",
+"Kabloların yönünü kontrol edip kartı yavaşça indirin. Termal macunu kontrol edin, soğutucuyu takın, sonra kabloları tek tek bağlayın.",
+"press",
+"Altında kablo kalmasın; katlanma anahtarını eğmeyin."
+],
+[
+"Kabloları sabitleyin",
+"Soketleri elektronik tipi nötr silikonla sabitleyin. Videoda sıcak silikon tabancası kullanılıyor. Gimbal soketine az sürün.",
+"route",
+"Asitli (sirke kokulu) silikon kullanmayın; korozyon yapabilir."
+],
+[
+"Gimbal",
+"Kabloyu kılavuzundan geçirip gimbalı yerine koyun, sönümleyicileri oturtun. Gimbal serbest hareket etmeli.",
+"route",
+"Kablo bükülmesin, gerilmesin."
+],
+[
+"Kapaklar",
+"Alt kapağı takıp vidalayın, metal braketi vidalayın. Üst kapaktaki anteni bağlayıp kapağı bastırarak oturtun, 4 vidayı takın.",
+"long",
+"Kapak düz oturmuyorsa zorlamayın."
+],
+[
+"İlk açılış",
+"Bataryayı takıp açın. Gimbalın açılış testini, görüntüyü ve DJI Fly’daki kalibrasyon isteklerini kontrol edin.",
+"battin",
+"İlk açılışta pervaneleri takmayın.",
+"Videoda drone pervaneler takılıyken açılıyor. Siz bataryayı takmadan önce pervaneleri sökün."
+]
+],
+"kol": [
+[
+"Hasarı kontrol edin",
+"Videoda ön kol gövde menteşesinden kırık. Kolu, motoru ve gimbalı inceleyip neyin değişeceğine karar verin.",
+"stop",
+"Bataryayı çıkarın.",
+"Yedek kol ve motor kablosunu önceden hazırlayın.",
+10
+],
+[
+"Vidalar ve üst kapak",
+"Batarya yuvasındaki ve gövdedeki vidaları sökün, mavi plastik açma aletiyle üst kapağı gevşetin.",
+"pry",
+"Üst kapakta GNSS anten kablosu bağlı. Kapağı hızlı çekmeyin.",
+0,
+70
+],
+[
+"İçini açın",
+"Kapağı yana yatırın, anten kablosunu koruyun. Yapışkanları sıcak havayla yumuşatın.",
+"under",
+"Plastiği aşırı ısıtmayın.",
+0,
+129
+],
+[
+"İç parçaları alın",
+"Orta gövdeye ulaşana kadar modülleri sökün. Her kablonun yolunu fotoğraflayın.",
+"ribbon",
+0,
+"Orta gövdede ince motor kabloları ve turuncu anten kablosu görülür.",
+263
+],
+[
+"Motor kablolarının lehimi",
+"Kartın üzerindeki motor kablolarını havya ve cımbızla ayırın.",
+"coax",
+"Kablo renklerini ve lehim noktalarını mutlaka önceden fotoğraflayın.",
+"Lehim deneyimi şart. Yoksa servise bırakın.",
+527
+],
+[
+"Kolu menteşeden sökün",
+"Menteşe vidasını sökün, kartı kaldırın ve kolu kablolarıyla birlikte çıkarın.",
+"unscrew",
+0,
+"Kabloları gövde içinden zorlamadan geçirin.",
+588
+],
+[
+"Koldaki parçaları ayırın",
+"Sıcak havayla yapışkanı yumuşatıp kol üzerindeki küçük parçaları ayırın.",
+"stop",
+"Kola ve motora uzun süre ısı vermeyin.",
+0,
+648
+],
+[
+"Kabloları yeni koldan geçirin",
+"İnce teli kılavuz olarak kolun içinden geçirin, motor kablolarını onunla çekin.",
+"route",
+"Kablo keskin kenara sürtmesin, bükülmesin.",
+0,
+790
+],
+[
+"Kartı yerine koyun ve sabitleyin",
+"Kolu takın, kabloları eski yoluna yerleştirin, lehimleyin. Kablo ve soketleri yapıştırıcıyla sabitleyin.",
+"press",
+"Lehim noktaları birbirine değmesin.",
+0,
+922
+],
+[
+"Vidalayın",
+"Modülleri ve vidaları sırayla takın. Termal pedleri yerinde bırakın.",
+"unscrew",
+0,
+"Kol açılıp kapanırken kabloları izleyin.",
+1054
+],
+[
+"Kapağı kapatın",
+"Üst kapağı hizalayıp kenarlardan bastırın, kalan vidaları takın.",
+"long",
+"Kapak kapanmıyorsa sıkışan kablo arayın.",
+"İlk açılışı pervanesiz yapın, sonra test bölümüne geçin.",
+1185
+]
+],
+"test": [
+[
+"Pervanesiz açın",
+"Drone’u masada açın. Dinleyin, koklayın, ısınmayı kontrol edin.",
+"bench",
+"Koku, duman veya aşırı ısınma varsa hemen kapatın."
+],
+[
+"Hataları okuyun",
+"Uygulamadaki uyarıları ve drone ışıklarını kontrol edin. Anlamları “Işıklar” sekmesinde.",
+"phone"
+],
+[
+"IMU kalibrasyonu",
+"Drone’u düz ve sabit yüzeye koyun. Uygulamadaki sensör kalibrasyonunu başlatın.",
+"level"
+],
+[
+"Pusula kalibrasyonu",
+"Açık alanda, uygulama ekranındaki yönlere göre drone’u çevirin.",
+"compass"
+],
+[
+"Gimbal kalibrasyonu",
+"Düz yüzeyde başlatın ve bitene kadar dokunmayın.",
+"gimbal",
+0,
+"Gimbal parçası değiştiyse uygulamadaki kalibrasyon yetmeyebilir; servis yazılımı gerekebilir."
+],
+[
+"1 metrede test edin",
+"Drone’u kapatıp pervaneleri takın. Açık alanda, insanlardan uzakta 30 saniye havada tutun.",
+"hover",
+"Kayma, titreme veya farklı motor sesi varsa hemen indirin."
+]
+]
+},
+"mavic": {
+"kurulum": [
+[
+"Bataryaları şarj edin",
+"Drone bataryası yaklaşık 1 saat 20 dakikada dolar. Kumandayı da USB-C ile şarja takarak uyandırın.",
+"charge",
+"Şişmiş, ezilmiş, ıslanmış veya yanık kokan bataryayı şarj etmeyin."
+],
+[
+"Koruyucuyu çıkarın",
+"Gimbal ve kamerayı saran koruyucuyu çıkarın. Takılıyken açarsanız drone’un kendini kontrol etmesi bozulabilir.",
+"cover"
+],
+[
+"Kolları sırayla açın",
+"Önce ön kolları (1), sonra arka kolları (2) açın.",
+"arms"
+],
+[
+"Pervaneleri takın",
+"İşaretli pervaneyi işaretli motora koyun. Bastırıp ok yönünde kilitlenene kadar çevirin.",
+"twist"
+],
+[
+"Bataryayı takın",
+"İki mandal da tık sesi verene kadar itin.",
+"battin",
+"Yerine oturmayan batarya uçuşta gevşeyebilir."
+],
+[
+"Kumanda çubuklarını takın",
+"Çubukları vidalayın, antenleri açın.",
+"stick"
+],
+[
+"Etkinleştirin",
+"Kumandayı veya telefonu internete bağlayın. DJI Pilot 2 uygulamasındaki adımları izleyin ve çıkan güncellemeyi yükleyin.",
+"phone"
+],
+[
+"Kumandayı eşleştirin",
+"DJI Pilot 2’de kumanda eşleştirmeye dokunun veya C1, C2 ve kayıt düğmesine birlikte basın. Sonra drone’un güç düğmesini 4 saniyeden uzun tutun.",
+"link"
+]
+],
+"pervane": [
+[
+"Drone’u kapatın, bataryayı çıkarın",
+"Drone tamamen kapansın. Batarya mandallarına basıp bataryayı düz çekin.",
+"batt",
+"Drone açıkken bataryayı çıkarmayın."
+],
+[
+"Eski pervaneyi çıkarın",
+"Pervaneye bastırın ve ok yönünün tersine çevirin. Yerinden çıkar.",
+"twist"
+],
+[
+"Doğru pervaneyi eşleştirin",
+"İşaretli pervane işaretli motora, işaretsiz pervane işaretsiz motora gider.",
+"match",
+"Ters takılan pervane drone’un düzgün uçmasını engeller."
+],
+[
+"Yeni pervaneyi kilitleyin",
+"Bastırıp ok yönünde kilitlenene kadar çevirin.",
+"twist",
+0,
+"Kılavuzdaki pervane modeli: 9453F."
+],
+[
+"Elle çevirip kontrol edin",
+"Her pervane serbest dönmeli. Çatlak, kırık veya eğri pervaneyi değiştirin.",
+"spin"
+]
+],
+"sokum": [
+[
+"Bataryayı çıkarın",
+"Drone’u kapatın. Arkadaki iki mandala basıp bataryayı düz çekin.",
+"batt",
+"Drone açıkken bataryayı çıkarmayın.",
+"Videodaki drone standart Mavic 3’tür. 3T’de kamera ve gimbal farklıdır."
+],
+[
+"Alttaki vidaları sökün",
+"Gimbal tarafındaki, yan kenardaki ve arka uçtaki vidaları sökün. Bir vida derindedir; uzun uçlu tornavida gerekir.",
+"unscrew",
+0,
+"Vidaları çıktıkları yere göre ayırın. Boyları farklıdır."
+],
+[
+"Arka kapağı çıkarın",
+"Arkada yandan görünen iki vidayı sökün. Açma aletini köşeye sokup tırnakları iki yandan sırayla açın.",
+"pry",
+"Kapak gelmiyorsa zorlamayın, kalan vida arayın."
+],
+[
+"Gimbal yanı ve ön çerçeve",
+"Gimbalın iki yanındaki vidaları sökün. Öndeki ince çerçeveyi aletle çıkarın, altındaki iki vidayı da sökün.",
+"unscrew",
+"Gimbalı sert çevirmeyin."
+],
+[
+"Arkadaki dört vida",
+"Arka kapağın altında kalan dört vidayı sökün.",
+"unscrew",
+0,
+"Vidalardan biri kalırsa üst kabuk açılmaz."
+],
+[
+"Üst kabuğu açın",
+"Aleti yan birleşim çizgisine sokun ve arkaya doğru ilerleyin. Karşı kenarı da açıp kabuğu kaldırın.",
+"pry",
+"Aleti derine sokmayın, içeride kablolar var."
+],
+[
+"Fanı çıkarın",
+"Fanın vidalarını sökün ve fanı yavaşça kaldırın.",
+"under",
+"Fan kablosu bağlı olabilir, hızlı çekmeyin.",
+"Pembe termal pedleri kirletmeyin. Toplarken yeniden kullanılır."
+],
+[
+"Soğutucuyu çıkarın",
+"Arkadaki ve yanlardaki vidaları sökün. Soğutucuya bağlı kabloyu ayırın, sonra soğutucuyu arka ucundan kaldırın.",
+"under",
+"Yapışık kalırsa zorlamayın, kalan vida arayın.",
+"Pedlerin yerini fotoğraflayın."
+],
+[
+"GPS modülünü çıkarın",
+"Köşelerdeki vidaları sökün. Modülü iki elle düz kaldırın ve kablosunu ayırın.",
+"ribbon",
+"Kablo bağlıyken modülü çekmeyin."
+],
+[
+"Anten kablolarını ayırın",
+"Yapıştırıcıyı temizleyin. Anten uçlarını cımbızla dik kaldırın, kabloyu kanalından çıkarın.",
+"coax",
+0,
+"Hangi kablonun nereye gittiğini fotoğraflayın."
+],
+[
+"Görüş sensörlerini çıkarın",
+"İki kenardaki soketleri ayırın. Ön ve arka görüş sensörleri tek çerçeve halinde çıkar.",
+"coax",
+"Çerçeve incedir, bükmeyin."
+],
+[
+"Anakartı çıkarın",
+"Vidaları sökün, soketleri ayırın. Kartı hafif kaldırıp alttaki gimbal şerit kablosunu ayırın, sonra kartı alın.",
+"ribbon",
+"Şerit kablo ayrılmadan kartı çekmeyin, kablo kopar.",
+"Anakart değişirse kalibrasyon gerekir. Gimbal kalibrasyonu servis yazılımı isteyebilir."
+],
+[
+"Gimbalı çıkarın",
+"Drone’u ters çevirin. Üstteki küçük kapağı alın, yan vidaları ve kablo tutucuyu sökün. Gimbalı kablolarıyla birlikte çıkarın.",
+"stop",
+"3T’nin gimbalı ve kablosu farklı olabilir. Videodaki parçayı almayın."
+],
+[
+"Alt kapak ve alt sensörler",
+"Alt kapağın vidalarını sökün, kapağı yana yatırıp kablosunu ayırın. İçindeki görüş sensörünü ve ışık kartını çıkarın.",
+"under",
+"Kapağı hızlı kaldırmayın, kablosu bağlıdır."
+],
+[
+"ESC kartı",
+"Kart gövdenin ortasındadır. Değiştirmek için motor kablolarının lehimini sökmek gerekir.",
+"stop",
+"Lehim deneyiminiz yoksa servise bırakın. Lehimden önce batarya mutlaka çıkmış olmalı.",
+"Kablo renklerini ve yerlerini önceden fotoğraflayın."
+]
+],
+"montaj": [
+[
+"Alt kapağın sensörleri",
+"Işık kartını, mesafe sensörünü ve alt görüş sensörünü alt kapağın içine yerleştirip vidalayın.",
+"press",
+"Sensör camlarına parmağınızla dokunmayın.",
+"Yeni parçanın kodunu ve soketini eskisiyle karşılaştırın."
+],
+[
+"Alt kapağı takın",
+"Kapağın kablosunu bağlayın, kablo tutucuyu vidalayın. Kapağı kenarlarından bastırıp vidalarını sıkın.",
+"route",
+"Kablo kapağın kenarında sıkışmasın."
+],
+[
+"Anakartı yerleştirin",
+"Kabloları kenara çekin ve kartı arkadan yerine kaydırın. Soketleri düz bastırarak takın.",
+"press",
+"Kartın altında kablo kalmasın."
+],
+[
+"Sensör çerçevesini takın",
+"Anakartın vidalarını sıkın. Sensör çerçevesini oturtup kablolarını kanalına yerleştirin ve soketlerini takın.",
+"route",
+"Soketi eğri bastırmayın, uçları bükülür."
+],
+[
+"Anten kabloları ve GPS",
+"Anten kablolarını eski yoluna yatırıp uçlarını bastırın. GPS modülünü koyun, kablosunu bağlayın ve vidalayın.",
+"coax",
+0,
+"Söküm fotoğraflarınızla karşılaştırın."
+],
+[
+"Soğutucuyu takın",
+"Pedlerin yerinde olduğunu kontrol edin, soğutucuyu yerleştirip vidalayın.",
+"press",
+"Yırtık veya kirli ped ısınmaya yol açar, değiştirin.",
+"Vidaların boyunu takmadan önce karşılaştırın."
+],
+[
+"Fanı takın",
+"Fanı yuvasına oturtun, vidalarını sıkın ve kablosunu bağlayın.",
+"press",
+"Kablo fanın kanatlarına değmesin."
+],
+[
+"Üst kabuk ve arka kapak",
+"Üst kabuğu kenarlarından bastırın, arkadaki dört vidayı takın. Sonra arka kapağı yerine oturtun.",
+"long",
+"Kabuk kapanmıyorsa bastırmayın, sıkışan kablo arayın."
+],
+[
+"Dış vidaları sıkın",
+"Arka, alt ve ön vidaları takın. Derindeki vida için uzun uç kullanın. En son ön çerçeveyi yerine takın.",
+"long",
+"Uzun vida yanlış deliğe girerse içeriyi delebilir."
+],
+[
+"Gimbalı takın",
+"Drone’u ters çevirin. Gimbalın şerit kablosunu soketine takın, kablo tutucuyu ve gimbalı vidalayın.",
+"ribbon",
+"Kabloyu bükmeyin, soketin tam oturduğunu gözle kontrol edin."
+],
+[
+"Kapatın ve ilk açılış",
+"Gimbal kapağını vidalayın, bataryayı takın ve drone’u açın. Gimbalın kendini test etmesini bekleyin.",
+"bench",
+"Videoda pervaneler takılı. Siz ilk açılışı pervanesiz yapın.",
+"Koku, duman veya aşırı ısınma varsa hemen kapatın."
+]
+],
+"kol": [
+[
+"Hasarı görün, aletleri hazırlayın",
+"Videoda Mavic 3 Enterprise’ın arka sol kolu değişiyor. Sizdeki kolu inceleyin, aynı tarafın yedek kolunu alın.",
+"stop",
+"Bataryayı ve pervaneleri çıkarın.",
+"Gerekenler: havya, T5 ve PH000 tornavida, cımbız, plastik açma aleti. Usta bu işin 3 ile 6 saat sürdüğünü söylüyor.",
+14
+],
+[
+"Alt sensör kapağını açın",
+"Alt vidaları T5 ile sökün. Kapağı kaldırın, içerideki kablo braketini PH000 ile söküp soketi ayırın.",
+"under",
+"Kapak kabloyla bağlıdır. Hızlı çekmeyin.",
+"Bir vidanın üstünde yapıştırıcı var; önce onu cımbızla alın.",
+49
+],
+[
+"Dış kabuğun vidalarını sökün",
+"Kabuğu tutan vidaları T5 ile sırayla sökün. Küçük plastik parçaları da çıkarın.",
+"unscrew",
+"Kameranın yanındaki gizli vidayı sökerken kameranın kendi vidalarına dokunmayın.",
+"Vidaları söktüğünüz sırayla bölmeli kutuya dizin.",
+93
+],
+[
+"Arkadaki siyah kapağı çıkarın",
+"Dronu çevirin. Batarya yuvası tarafındaki gizli vidaları sökün, sonra siyah kapağı çıkarın.",
+"pry",
+"Kapak gelmiyorsa zorlamayın. Altta sökülmemiş vida vardır.",
+0,
+133
+],
+[
+"Dış kabuğu kaldırın",
+"Ön kapağı açma aletiyle kaldırıp altındaki iki vidayı sökün. Ön kolların altındaki iki gizli vidayı da alın, kabuğu kaldırın.",
+"pry",
+"Metal alet plastiği ezebilir. Plastik açma aleti kullanın.",
+"Kolları kapatınca gizli vidalara ulaşmak kolaylaşır.",
+184
+],
+[
+"Fanı ve soğutucuyu alın",
+"Braket, arka sensör ve fan vidalarını PH000 ile sökün. Fanı alın, soğutucuyu plastik aletle kaldırın.",
+"unscrew",
+"Termal macunu silmeyin. Soğutucu bir yerden takılıyorsa vida arayın.",
+0,
+260
+],
+[
+"Anten ve ışık kablosunu ayırın",
+"Anten kablosunu gövdenin içinden yavaşça çekin. Kolun ışık soketini ayırıp kabloyu açın.",
+"ribbon",
+"Diğer kolun kablolarını koparmayın.",
+"Işık kablosu kırmızı, sarı ve siyahtır. Yolunu önceden fotoğraflayın.",
+360
+],
+[
+"Motor kablolarının lehimini sökün",
+"Lehimin üstündeki koruyucu tabakayı havyayla yumuşatın. Kabloları tek tek ısıtıp ayırın.",
+"coax",
+"Kabloların yerini önceden fotoğraflayın. Isıyı uzun süre tutmayın.",
+"Lehim deneyiminiz yoksa bu adımı servise bırakın.",
+401
+],
+[
+"Kolu ve menteşe braketini çıkarın",
+"Kabloları gövdeden geçirip kolu alın. Batarya yuvasındaki iki vidayı PH000 ile sökün, menteşe braketini çıkarın.",
+"unscrew",
+0,
+"Arka plastiği yalnızca kablolar geçecek kadar aralayın.",
+466
+],
+[
+"Yeni kolu takın",
+"Kabloları önce braketten, sonra gövdeden geçirin. Kolu yuvasına oturtup braketi vidalayın.",
+"route",
+"Kablo braketin altında ezilmesin.",
+"Vidaları sıkmadan önce kolun rahat açılıp kapandığını deneyin.",
+506
+],
+[
+"Kabloları lehimleyin",
+"Lehim noktalarına lehim pastası sürün. Her kabloyu fotoğraftaki eski yerine lehimleyin, sonra temizleyin.",
+"coax",
+"Lehimler birbirine değmesin. Değerse bakır örgüyle alıp yeniden yapın.",
+"En son lehimlerin üstüne yalıtkan koruyucu sürün.",
+694
+],
+[
+"Toplayın ve deneyin",
+"Soğutucuyu, fanı, anteni ve soketleri takın. Son vidalardan önce dronu bir kez açıp kol ışığını kontrol edin.",
+"long",
+"İlk açılışı pervanesiz yapın.",
+"Ardından Test bölümündeki adımları uygulayın.",
+787
+]
+],
+"test": [
+[
+"Pervanesiz açın",
+"Drone’u masada açın. Dinleyin, koklayın, ısınmayı kontrol edin.",
+"bench",
+"Koku, duman veya aşırı ısınma varsa hemen kapatın."
+],
+[
+"Hataları okuyun",
+"Uygulamadaki uyarıları ve drone ışıklarını kontrol edin. Anlamları “Işıklar” sekmesinde.",
+"phone"
+],
+[
+"IMU kalibrasyonu",
+"Drone’u düz ve sabit yüzeye koyun. Uygulamadaki sensör kalibrasyonunu başlatın.",
+"level"
+],
+[
+"Pusula kalibrasyonu",
+"Açık alanda, uygulama ekranındaki yönlere göre drone’u çevirin.",
+"compass"
+],
+[
+"Gimbal kalibrasyonu",
+"Düz yüzeyde başlatın ve bitene kadar dokunmayın.",
+"gimbal",
+0,
+"Gimbal parçası değiştiyse uygulamadaki kalibrasyon yetmeyebilir; servis yazılımı gerekebilir."
+],
+[
+"Termal kamera kalibrasyonu",
+"DJI Pilot 2’de FFC veya NUC kalibrasyonunu çalıştırın. İşlem bitene kadar drone’u oynatmayın.",
+"thermal"
+],
+[
+"1 metrede test edin",
+"Drone’u kapatıp pervaneleri takın. Açık alanda, insanlardan uzakta 30 saniye havada tutun.",
+"hover",
+"Kayma, titreme veya farklı motor sesi varsa hemen indirin."
+]
+]
+},
+"neo": {
+"kurulum": [
+[
+"Bataryayı şarj edin",
+"Bataryayı DJI şarj cihazıyla tam doldurun. En uygun sıcaklık 22 – 28 °C’dir.",
+"charge",
+"Şişmiş, ezilmiş, ıslanmış veya yanık kokan bataryayı şarj etmeyin."
+],
+[
+"Bataryayı takın",
+"Bataryayı tık sesi gelene kadar yerine itin.",
+"battin"
+],
+[
+"Koruyucuyu çıkarın",
+"Gimbal ve kamerayı saran koruyucuyu çıkarın. Takılıyken açarsanız drone’un kendini kontrol etmesi bozulabilir.",
+"cover"
+],
+[
+"Drone’u açın",
+"Güç düğmesine bir kez kısa basın, sonra basılı tutun.",
+"power"
+],
+[
+"Telefonu bağlayın",
+"Bluetooth, Wi-Fi ve konumu açın. DJI Fly’daki bağlantı rehberini izleyin.",
+"phone"
+],
+[
+"Etkinleştirin",
+"Kumandayı veya telefonu internete bağlayın. DJI Fly uygulamasındaki adımları izleyin ve çıkan güncellemeyi yükleyin.",
+"phone"
+]
+],
+"pervane": [
+[
+"Drone’u kapatın, bataryayı çıkarın",
+"Drone tamamen kapansın. Batarya mandallarına basıp bataryayı düz çekin.",
+"batt",
+"Drone açıkken bataryayı çıkarmayın."
+],
+[
+"Korumayı ayırın",
+"Drone’u ters çevirin. Korumanın ortasına basın, ön çıkıntıyı kaldırın, sonra kenar tokalarını açın.",
+"guard",
+"Korumayı yana zorlamayın, kırılabilir."
+],
+[
+"Eski vidayı sökün",
+"Kutudaki tornavidayla ortadaki vidayı çıkarın ve pervaneyi kaldırın. Eski vidayı atın.",
+"unscrew"
+],
+[
+"Doğru pervaneyi eşleştirin",
+"İşaretli pervane işaretli motora, işaretsiz pervane işaretsiz motora gider.",
+"match",
+"Ters takılan pervane drone’un düzgün uçmasını engeller."
+],
+[
+"Yeni vidayı sıkın",
+"Yeni pervaneyle gelen vidayı kullanın. Tornavidayı dik tutun, vida başı düz oturunca durun.",
+"screw",
+"Aşırı sıkmayın."
+],
+[
+"Elle çevirip kontrol edin",
+"Her pervane serbest dönmeli. Çatlak, kırık veya eğri pervaneyi değiştirin.",
+"spin"
+],
+[
+"Korumayı geri takın",
+"Önce ön çıkıntıyı hizalayın, sonra bütün tokaları kapatın.",
+"guard",
+"Gevşek koruma ön LiDAR’ı engelleyebilir.",
+"Vidaları her 30 uçuş saatinde kontrol edin."
+]
+],
+"sokum": [
+[
+"Bataryayı çıkarın",
+"Drone’u kapatın. Bataryayı tutup yuvasından çekin.",
+"batt",
+"Drone açıkken bataryayı çıkarmayın.",
+"Vidaları çıktıkları yere göre ayırın."
+],
+[
+"Görüntü aktarım modülü",
+"Drone’da takılıysa önce bu modülü çıkarın. Vidası yuvasından düşmeyen tiptedir; gevşettikten sonra kapağı açın.",
+"pry",
+0,
+"Modülde arıza yoksa içini açmayın."
+],
+[
+"Koruma ve pervaneler",
+"Korumaları kancalarından ayırın, sonra pervaneleri sökün.",
+"guard",
+"Korumayı yana zorlamayın, kırılabilir.",
+"Pervane vidalarını diğer vidalarla karıştırmayın."
+],
+[
+"Gövde vidaları",
+"Alttaki görünen vidaları ve iki yandaki vidaları sökün.",
+"unscrew",
+"Etiket altında vida olup olmadığına bakın."
+],
+[
+"Kapağı yavaşça açın",
+"Kapağı aralayın ve alttaki kabloyu görün. Yapıştırıcıyı ılık havayla yumuşatıp kabloyu ayırın.",
+"under",
+"Hızlı çekmeyin, kablo kopar."
+],
+[
+"Sensörler ve soğutucu",
+"Kapağın içindeki balık gözü kamerayı ve küçük kızılötesi sensörü çıkarın.",
+"stop",
+0,
+"Mavi termal macun yeniden kullanılmayacaksa yenisini hazırlayın."
+],
+[
+"Anakart",
+"Yapıştırıcıyı temizleyin, soketleri ve antenleri ayırın. Kart yapışıktır, yavaşça kaldırın.",
+"ribbon",
+"Kart kalkmıyorsa bağlı kablo arayın, zorlamayın."
+],
+[
+"ESC kartı",
+"ESC kartı anakarttan ayrıdır. Yapıştırıcıyı ve motor kablolarının lehimini açın, iki vidayı sökün.",
+"coax",
+"Lehim ve sıcak hava deneyimi ister. Batarya mutlaka çıkmış olmalı.",
+"Kablo renklerini önceden fotoğraflayın."
+],
+[
+"Üst sensör ve pusula",
+"İnce kabloyu düşük ısıyla yavaşça kaldırın, altındaki vidaları sökün.",
+"under",
+"Pusula ve şarj girişi bu parçadadır. Kablo dardır, kolay kopar.",
+"Plastik ısıyla çabuk şekil değiştirir, ısıyı düşük tutun."
+],
+[
+"Gimbal ve hoparlör",
+"Titreşim sönümleyicilerini ve onları tutan küçük parçayı çıkarın, gimbalı alın. Hoparlör de aynı bölgededir.",
+"stop",
+"Gimbalı kablosundan çekmeyin.",
+"Küçük sabitleme parçasını kaybetmeyin."
+],
+[
+"IMU ve GPS",
+"IMU kablosunu ayırın. Vidasını söküp GPS ile birlikte olan modülü alın.",
+"coax",
+0,
+"Bu modül değişirse sensör kalibrasyonu yapın."
+],
+[
+"LiDAR ve küçük ekran",
+"Ön camı ve ekranı yapışkanından yavaşça ayırın, LiDAR kartının vidalarını sökün.",
+"pry",
+"Ekranı bükmeyin, kırılır."
+],
+[
+"Gimbalın içi, gerekirse",
+"Arkadaki tutucuyu sökün, sonra kameranın kapağını açın.",
+"stop",
+"Şerit kablo çok incedir, değiştirmesi zordur. Emin değilseniz gimbalı komple değiştirin."
+]
+],
+"montaj": [
+[
+"Gimbalı toplayın, söktüyseniz",
+"Motoru, kabloyu ve kamera kartını yerine koyun. Kapağı ve arka tutucuyu vidalayın.",
+"press",
+"Şerit kabloyu bükmeyin. Gimbalı komple değiştiriyorsanız bu adımı atlayın."
+],
+[
+"LiDAR ve ön camlar",
+"LiDAR kartının yerinde olduğunu kontrol edin. İki ön camı hizalayıp bastırın.",
+"press",
+"Camın iç yüzüne parmak izi bırakmayın."
+],
+[
+"GPS ve IMU modülü",
+"Modülü yuvasına koyun, kablosunu takın ve vidalayın.",
+"coax",
+0,
+"Kabloyu söküm fotoğrafındaki yola yatırın."
+],
+[
+"Gimbalı takın",
+"Gimbalı ön yuvaya koyun, kablosunu soketine bastırın. Sönümleyicileri ve küçük sabitleme parçasını yerine takın.",
+"ribbon",
+"Sönümleyici eksik kalırsa görüntü titrer."
+],
+[
+"ESC kartını lehimleyin",
+"Kartı oturtup vidalayın, motor kablolarını eski yerlerine lehimleyin. Sonra soğutucuyu takın.",
+"coax",
+"Lehim deneyimi ister. Komşu lehimler birbirine değerse kart yanabilir.",
+"Kablo renklerini söküm fotoğrafıyla karşılaştırın."
+],
+[
+"Alt kapağın sensörleri",
+"Balık gözü kamerayı ve kızılötesi sensörü alt kapağa yerleştirip vidalayın.",
+"press",
+"Kamera camına dokunmayın."
+],
+[
+"Type-C kartı ve pusula",
+"Kartı arka yuvasına koyup vidalayın. İnce kabloyu ve beyaz anten kablosunu yerine yatırın.",
+"route",
+"Bu kablo dardır, çekmeyin ve katlamayın."
+],
+[
+"Anakartı takın",
+"Anakartı yerine indirin. Yandaki soketleri ve anten kablolarını tek tek takın.",
+"press",
+"Kartın altında kablo kalmasın.",
+"Mavi termal macun yeterli değilse yenileyin."
+],
+[
+"Kapatmadan önce deneyin",
+"Kapağın kablosunu bağlayın, bataryayı ve görüntü modülünü takın. Drone’u pervanesiz açıp uygulamadaki uyarılara bakın.",
+"bench",
+"Koku, duman veya aşırı ısınma varsa hemen kapatın.",
+"Sorun varsa kapağı vidalamadan önce bulursunuz."
+],
+[
+"Kapağı kapatın ve vidalayın",
+"Drone’u kapatıp bataryayı çıkarın. Kapağı kenarlarından bastırın, alttaki ve yandaki vidaları takın.",
+"long",
+"Kapak kapanmıyorsa zorlamayın, sıkışan kablo arayın."
+],
+[
+"Pervaneler ve koruma",
+"Pervaneleri doğru motorlara takıp vidalayın. Korumayı yerleştirin ve bütün kancaları kapatın.",
+"guard",
+"İşaretli pervane işaretli motora gider.",
+"Uçmadan önce Test bölümündeki adımları yapın."
+]
+],
+"test": [
+[
+"Pervanesiz açın",
+"Drone’u masada açın. Dinleyin, koklayın, ısınmayı kontrol edin.",
+"bench",
+"Koku, duman veya aşırı ısınma varsa hemen kapatın."
+],
+[
+"Hataları okuyun",
+"Uygulamadaki uyarıları ve drone ışıklarını kontrol edin. Anlamları “Işıklar” sekmesinde.",
+"phone"
+],
+[
+"IMU kalibrasyonu",
+"Drone’u düz ve sabit yüzeye koyun. Uygulamadaki sensör kalibrasyonunu başlatın.",
+"level"
+],
+[
+"Pusula kalibrasyonu",
+"Açık alanda, uygulama ekranındaki yönlere göre drone’u çevirin.",
+"compass"
+],
+[
+"Gimbal kalibrasyonu",
+"Düz yüzeyde başlatın ve bitene kadar dokunmayın.",
+"gimbal",
+0,
+"Gimbal parçası değiştiyse uygulamadaki kalibrasyon yetmeyebilir; servis yazılımı gerekebilir."
+],
+[
+"1 metrede test edin",
+"Drone’u kapatıp pervaneleri takın. Açık alanda, insanlardan uzakta 30 saniye havada tutun.",
+"hover",
+"Kayma, titreme veya farklı motor sesi varsa hemen indirin."
+]
+]
+}
+}
+}

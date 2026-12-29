@@ -1,0 +1,35 @@
+package com.dronetamir.kalibrasyon;
+import android.accessibilityservice.*;import android.graphics.*;import android.graphics.drawable.GradientDrawable;import android.os.*;import android.speech.tts.TextToSpeech;import android.view.*;import android.view.accessibility.*;import android.widget.*;import java.util.*;
+/** Erişilebilirlik hizmeti: DJI ekranındaki yazıyı bulur, basar, üstte küçük bir panel gösterir. */
+public class Yardimci extends AccessibilityService implements Akis.Ekran {
+  static Yardimci acik; static Runnable degisti; static String rapor="";
+  final Handler h=new Handler(Looper.getMainLooper()); TextToSpeech ses; boolean sesVar; String bekleyen,paket; Akis akis; ArrayDeque<Integer> sira=new ArrayDeque<>(); View panel; TextView pb,pm; Button pd;
+  @Override protected void onServiceConnected(){acik=this;ses=new TextToSpeech(this,s->{if(s!=TextToSpeech.SUCCESS||ses==null)return;int r=ses.setLanguage(new Locale("tr","TR"));sesVar=r>=0;if(sesVar&&bekleyen!=null)konus(bekleyen);});if(degisti!=null)degisti.run();}
+  @Override public void onAccessibilityEvent(AccessibilityEvent e){} @Override public void onInterrupt(){}
+  @Override public boolean onUnbind(android.content.Intent i){durdur();acik=null;if(ses!=null)ses.shutdown();return super.onUnbind(i);}
+  void basla(String paket,int... turler){durdur();this.paket=paket;AccessibilityServiceInfo b=getServiceInfo();b.packageNames=new String[]{paket};setServiceInfo(b);for(int t:turler)sira.add(t);panelAc();sonraki();}
+  void sonraki(){Integer t=sira.poll();if(t==null){durdur();return;}pd.setText("Durdur");pd.setOnClickListener(v->durdur());akis=new Akis(this,t);h.removeCallbacks(vur);h.postDelayed(vur,700);goster(Akis.AD[t]+" kalibrasyonu","DJI ekranını bekliyorum.",false);}
+  final Runnable vur=new Runnable(){public void run(){if(akis==null||akis.bittiMi())return;try{akis.vur(SystemClock.uptimeMillis());}catch(RuntimeException e){goster("Bir şey ters gitti","Durdurup yeniden başlatın.",true);return;}h.postDelayed(this,500);}};
+  void durdur(){h.removeCallbacksAndMessages(null);akis=null;sira.clear();if(panel!=null){try{((WindowManager)getSystemService(WINDOW_SERVICE)).removeView(panel);}catch(RuntimeException ignored){}panel=null;}if(ses!=null)ses.stop();}
+  void konus(String s){if(sesVar)ses.speak(s,TextToSpeech.QUEUE_FLUSH,null,"k");else bekleyen=s;}
+  @Override public void goster(String b,String m,boolean sesli){if(panel!=null){pb.setText(b);pm.setText(m);}if(sesli)konus(b+". "+m);}
+  @Override public void bitti(boolean iyi){if(pd==null)return;boolean var=!sira.isEmpty();pd.setText(var?"Sıradakine geç: "+Akis.AD[sira.peek()]:"Kapat");pd.setOnClickListener(v->{if(var)sonraki();else durdur();});}
+  int dp(int n){return Math.round(n*getResources().getDisplayMetrics().density);}
+  void panelAc(){LinearLayout l=new LinearLayout(this);l.setOrientation(LinearLayout.VERTICAL);l.setPadding(dp(16),dp(12),dp(16),dp(12));GradientDrawable z=new GradientDrawable();z.setColor(0xF2061D20);z.setCornerRadius(dp(16));l.setBackground(z);
+    pb=new TextView(this);pb.setTextColor(Color.WHITE);pb.setTextSize(18);pb.setTypeface(Typeface.DEFAULT_BOLD);pm=new TextView(this);pm.setTextColor(0xFFE3F3F0);pm.setTextSize(16);pd=new Button(this);pd.setAllCaps(false);pd.setTextSize(16);pd.setTextColor(0xFF061D20);GradientDrawable g=new GradientDrawable();g.setColor(0xFFFF8A3D);g.setCornerRadius(dp(24));pd.setBackground(g);
+    l.addView(pb);l.addView(pm);LinearLayout.LayoutParams q=new LinearLayout.LayoutParams(-1,dp(48));q.topMargin=dp(10);l.addView(pd,q);
+    WindowManager.LayoutParams p=new WindowManager.LayoutParams(dp(290),-2,WindowManager.LayoutParams.TYPE_ACCESSIBILITY_OVERLAY,WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE|WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN,PixelFormat.TRANSLUCENT);p.gravity=Gravity.BOTTOM|Gravity.START;p.x=dp(12);p.y=dp(12);
+    l.setOnTouchListener(new View.OnTouchListener(){float x,y;int a,b;public boolean onTouch(View v,MotionEvent e){if(e.getAction()==MotionEvent.ACTION_DOWN){x=e.getRawX();y=e.getRawY();a=p.x;b=p.y;}else if(e.getAction()==MotionEvent.ACTION_MOVE){p.x=a+(int)(e.getRawX()-x);p.y=b-(int)(e.getRawY()-y);((WindowManager)getSystemService(WINDOW_SERVICE)).updateViewLayout(l,p);}return true;}});
+    ((WindowManager)getSystemService(WINDOW_SERVICE)).addView(l,p);panel=l;}
+  AccessibilityNodeInfo djiKok(){for(AccessibilityWindowInfo w:pencereler()){AccessibilityNodeInfo r=w.getRoot();if(r!=null&&paket.contentEquals(r.getPackageName()==null?"":r.getPackageName()))return r;}AccessibilityNodeInfo r=getRootInActiveWindow();return r!=null&&r.getPackageName()!=null&&paket.contentEquals(r.getPackageName())?r:null;}
+  List<AccessibilityWindowInfo> pencereler(){try{return getWindows();}catch(RuntimeException e){return new ArrayList<>();}}
+  @Override public Akis.Dugum kok(){AccessibilityNodeInfo r=djiKok();return r==null?null:new D(r);}
+  /** Deneme: DJI ekranındaki yazılar görülebiliyor mu? Beş saniye boyunca bakar. */
+  void dene(String paket){durdur();this.paket=paket;AccessibilityServiceInfo b=getServiceInfo();b.packageNames=new String[]{paket};setServiceInfo(b);panelAc();pd.setText("Kapat");pd.setOnClickListener(v->durdur());goster("Uyum denemesi","DJI’da uçuş ekranını ve üç nokta menüsünü açın. On saniye sonra bakacağım.",true);
+    h.postDelayed(()->{Akis.Dugum k=kok();Set<String> y=new LinkedHashSet<>();if(k!=null)Akis.yazilar(k,y,0);boolean m=k!=null&&(Akis.bul(k,Akis.GUV.e)!=null||Akis.bul(k,Akis.AKIS[2][0].e)!=null);rapor="Paket: "+paket+"\nAndroid: "+Build.VERSION.RELEASE+"\nGörülen yazı: "+y.size()+"\nMenü bulundu: "+(m?"evet":"hayır")+"\n"+String.join(" | ",y);
+      goster(m?"Uyumlu görünüyor":k==null?"DJI ekranı açık değildi":y.size()<4?"DJI ekranı okunamıyor":"Menüyü göremedim",m?"Düğmeleri görebiliyorum. Kapatıp kalibrasyonu başlatabilirsiniz.":k==null?"DJI uygulamasını açıp yeniden deneyin.":y.size()<4?"Bu sürümde düğmelere ben basamam, ama sesle anlatırım.":"Üç nokta menüsü açıkken yeniden deneyin.",true);},10000);}
+  final class D implements Akis.Dugum{final AccessibilityNodeInfo n;D(AccessibilityNodeInfo n){this.n=n;}
+    public String yazi(){return n.getText()==null?"":n.getText().toString();}public String tarif(){return n.getContentDescription()==null?"":n.getContentDescription().toString();}public boolean gorunur(){return n.isVisibleToUser();}public boolean kayar(){return n.isScrollable();}public boolean kaydir(){return n.performAction(AccessibilityNodeInfo.ACTION_SCROLL_FORWARD);}
+    public List<Akis.Dugum> cocuklar(){List<Akis.Dugum> o=new ArrayList<>();for(int i=0;i<n.getChildCount();i++){AccessibilityNodeInfo c=n.getChild(i);if(c!=null)o.add(new D(c));}return o;}
+    public boolean tik(){AccessibilityNodeInfo p=n;for(int i=0;i<4&&p!=null;i++,p=p.getParent())if(p.isClickable()&&p.isEnabled())return p.performAction(AccessibilityNodeInfo.ACTION_CLICK);Rect r=new Rect();n.getBoundsInScreen(r);if(r.isEmpty())return false;Path y=new Path();y.moveTo(r.exactCenterX(),r.exactCenterY());return dispatchGesture(new GestureDescription.Builder().addStroke(new GestureDescription.StrokeDescription(y,0,60)).build(),null,null);}}
+}
