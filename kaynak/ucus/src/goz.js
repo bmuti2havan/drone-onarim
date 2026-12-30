@@ -3,11 +3,11 @@ import * as T from 'three';
 export class Goz{
  constructor(R,orn=7){this.R=R;const o={type:T.HalfFloatType,samples:4};try{this.rt=new T.WebGLRenderTarget(8,8,o)}catch{this.rt=new T.WebGLRenderTarget(8,8)}
   this.rt.depthTexture=new T.DepthTexture(8,8,T.UnsignedIntType);this.ep=new T.Matrix4;this.vp=new T.Matrix4;this.ilk=1;
-  this.u={der:{value:this.rt.depthTexture},ge:{value:new T.Matrix4},bul:{value:.5},gun:{value:new T.Vector3(0,0,0)},ks:{value:new T.Vector2(1,1)},s:{value:this.rt.texture},o:{value:null},mod:{value:0},z:{value:0},sy:{value:1},th:{value:0},src:{value:new T.Vector2(1,1)},ar:{value:1.78},yan:{value:0},boz:{value:0},po:{value:1},px:{value:new T.Vector2(1,1)},hiz:{value:0},pal:{value:0}};
+  this.u={der:{value:this.rt.depthTexture},ge:{value:new T.Matrix4},bul:{value:.5},gun:{value:new T.Vector3(0,0,0)},ks:{value:new T.Vector2(1,1)},s:{value:this.rt.texture},o:{value:null},mod:{value:0},z:{value:0},sy:{value:1},th:{value:0},src:{value:new T.Vector2(1,1)},ar:{value:1.78},yan:{value:0},boz:{value:0},po:{value:1},px:{value:new T.Vector2(1,1)},hiz:{value:0},pal:{value:0},duz:{value:1}};
   this.m=new T.ShaderMaterial({uniforms:this.u,defines:{ORN:orn},depthTest:false,depthWrite:false,vertexShader:'varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:`
-  varying vec2 v;uniform sampler2D s,o,der;uniform mat4 ge;uniform float bul;uniform vec3 gun;uniform vec2 ks;uniform float mod,z,th,ar,yan,boz,po,hiz,pal;uniform float sy;uniform vec2 src,px;
+  varying vec2 v;uniform sampler2D s,o,der;uniform mat4 ge;uniform float bul;uniform vec3 gun;uniform vec2 ks;uniform float mod,z,th,ar,yan,boz,po,hiz,pal;uniform float sy,duz;uniform vec2 src,px;
   float h(vec2 p){vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
-  vec3 ton(vec3 x){x*=po;const mat3 a=mat3(.59719,.076,.0284,.35458,.90834,.13383,.04823,.01566,.83777),b=mat3(1.60475,-.10208,-.00327,-.53108,1.10813,-.07276,-.07367,-.00605,1.07602);x=a*x;x=(x*(x+.0245786)-.000090537)/(x*(.983729*x+.4329510)+.238081);x=clamp(b*x,0.,1.);return mix(x*12.92,1.055*pow(max(x,1e-4),vec3(1./2.4))-.055,step(.0031308,x));}
+  vec3 ton(vec3 x){x*=po;if(duz>.5){x=clamp(x,0.,1.);return mix(x*12.92,1.055*pow(max(x,vec3(1e-4)),vec3(1./2.4))-.055,step(.0031308,x));}const mat3 a=mat3(.59719,.076,.0284,.35458,.90834,.13383,.04823,.01566,.83777),b=mat3(1.60475,-.10208,-.00327,-.53108,1.10813,-.07276,-.07367,-.00605,1.07602);x=a*x;x=(x*(x+.0245786)-.000090537)/(x*(.983729*x+.4329510)+.238081);x=clamp(b*x,0.,1.);return mix(x*12.92,1.055*pow(max(x,1e-4),vec3(1./2.4))-.055,step(.0031308,x));}
   vec2 mercek(vec2 q){if(th<=0.)return q;vec2 p=(q-.5)*2.;p.y/=ar;float r=length(p);if(r<1e-4)return q;float t=tan(r*th)/r;vec2 w=p*t/src;return w*.5+.5;}
   vec3 al(vec2 q){return ton(texture2D(s,mercek(q)).rgb);}
   vec3 ham(vec2 q){return min(texture2D(s,q).rgb,vec3(6.));}

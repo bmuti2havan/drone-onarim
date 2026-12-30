@@ -1,0 +1,6 @@
+import open3d as o3d,numpy as np,time,sys;t=time.time()
+pc=o3d.io.read_point_cloud('nok.ply');P=np.asarray(pc.points)
+K=dict(ic=((-39,-37,-5,45,28,60),11),dis=((-84,-79,-6,84,79,30),10))
+n=sys.argv[1];(a,dp)=K[n];m=(P[:,0]>a[0])&(P[:,1]>a[1])&(P[:,2]>a[2])&(P[:,0]<a[3])&(P[:,1]<a[4])&(P[:,2]<a[5]);pc=pc.select_by_index(np.where(m)[0]);del P;print(n,len(pc.points),flush=True)
+m,d=o3d.geometry.TriangleMesh.create_from_point_cloud_poisson(pc,depth=dp,linear_fit=True,n_threads=2);d=np.asarray(d);print(m,time.time()-t,np.percentile(d,[1,5,20,50]),flush=True)
+o3d.io.write_triangle_mesh(n+'.ply',m);np.save(n+'_d.npy',d)

@@ -19,7 +19,9 @@ Ekranlar `src/86-fpv.js`, karşılama ekranı `src/39-karsilama.js`, derleme `FP
 
 ## Uçuş simülasyonu
 
-`ucus/` klasöründedir, kaynağı `kaynak/ucus/`, derleme `bash kur.sh`. Adres: `ucus/?d=mini|mavic|neo|fpv|fpv6`, yer için `&y=blok|pripyat|tekirova|bozcaada|batum`.
+`ucus/` klasöründedir, kaynağı `kaynak/ucus/`, derleme `bash kur.sh`. Adres: `ucus/?d=mini|mavic|neo|fpv|fpv6`.
 
-Kullanılan açık kaynaklar: three.js (MIT), EZ-Tree ağaçları ve dokuları (MIT, Daniel Greenheck), OpenAerialMap dron çekimleri (CC BY 4.0, çekenlerin adı ekranda yazar), OpenStreetMap ve OpenMapTiles verisi (ODbL, OpenFreeMap sunucusu), Terrain Tiles yükseklik verisi (Mapzen, AWS Open Data).
-Şehir ve ilçe listesi: GeoNames (CC BY 4.0)
+Uçuş yeri, terk edilmiş Früen Değirmeni’dir (Minneapolis). Üç boyutlu ağ, kaplama ve ufuk, Matthew Guertin’in 1.882 dron fotoğrafından bu proje için üretildi: “Abandoned Graffiti Mill (Früen Mill, Minneapolis)”, 2026, CC BY 4.0, https://github.com/Matt1Up/abandoned-graffiti-mill-photogrammetry-dataset . Değişiklik: fotoğraflar üç boyutlu yüzeye kaplandı, parlaklıkları eşitlendi. Duvarlardaki grafitiler çizenlerine aittir, bu lisansa dahil değildir. Üretim betikleri `kaynak/degirmen/` klasöründedir.
+
+Kullanılan açık kaynaklar: three.js (MIT), three-mesh-bvh (MIT), meshoptimizer (MIT), Basis Universal (Apache 2.0).
+

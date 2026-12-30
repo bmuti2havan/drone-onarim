@@ -1,8 +1,20 @@
-<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><title>Uçuş alanı, drone simülasyonu</title><meta name="theme-color" content="#a9dad4"><link rel="stylesheet" href="ucus.css"></head><body class="menude">
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><title>Uçuş simülasyonu</title><meta name="theme-color" content="#0b1113"><link rel="stylesheet" href="ucus.css"></head><body class="menude">
 <canvas id="c" aria-label="Drone kamerasının görüntüsü"></canvas>
-<div id="ekran"><div class="ust"><span class="cip" data-h="mod"></span><span class="cip">Sinyal <b data-h="cb"></b></span><span class="cip"><b data-h="pil"></b> <span data-h="sure"></span></span></div><div class="eng" data-h="eng" hidden></div><div class="alt"><canvas id="rad" width="132" height="132"></canvas><dl><div><dt>Yükseklik</dt><dd data-h="yuk"></dd></div><div><dt>Uzaklık</dt><dd data-h="uz"></dd></div><div><dt>Hız</dt><dd data-h="hy"></dd></div><div><dt>Dikey</dt><dd data-h="hd"></dd></div></dl></div><div class="nis" data-h="kim" hidden></div><div id="ok" hidden><svg viewBox="0 0 24 24"><path d="M12 3l8 14-8-4-8 4z"/></svg><span></span></div></div>
-<div id="gorev" role="status" hidden></div><div id="not" role="status"></div>
-<div id="kum"><div class="bolge sol"><div class="cub" id="csol"><i></i></div></div><div class="orta"><button class="b ik" data-a="dur" aria-label="Duraklat"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button><div id="alet"></div></div><div class="bolge sag"><div class="cub" id="csag"><i></i></div></div><label id="gim"><span>Kamera</span><input id="gimc" type="range" min="-90" max="35" step="1" value="-8" aria-label="Kamera eğimi"></label></div>
+<div id="ekran">
+<div class="ust"><button class="ik2" data-a="menu" aria-label="Uçuştan çık"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><span class="drm" data-h="mod"></span><span class="bos"></span>
+<span class="og" aria-label="Uydu"><svg viewBox="0 0 24 24"><path d="M8.500 8.500l-4-4 2.500-2.500 4 4zM15.500 15.500l4 4 2.500-2.500-4-4zM8 11l3-3 5 5-3 3zM4 15a6 6 0 005 5M4 11.500"/></svg><b data-h="uydu">18</b></span>
+<span class="og" aria-label="Kumanda sinyali"><svg viewBox="0 0 24 24"><path d="M4 10h16v8a2 2 0 01-2 2H6a2 2 0 01-2-2zM8 10V4M16 10V4"/></svg><i class="cz" data-h="cb1"><s></s><s></s><s></s><s></s></i></span>
+<span class="og" aria-label="Görüntü sinyali"><em>HD</em><i class="cz" data-h="cb"><s></s><s></s><s></s><s></s></i></span>
+<span class="og pl"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="14"/><circle data-h="pilh" cx="18" cy="18" r="14" pathLength="100"/></svg><b data-h="pil"></b><span data-h="sure"></span></span>
+<button class="ik2" data-a="dur" aria-label="Duraklat"><svg viewBox="0 0 24 24"><path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="4"/></svg></button></div>
+<div class="eng" data-h="eng" hidden></div>
+<div class="alt"><canvas id="rad" width="176" height="176"></canvas><dl><div><dt>Y</dt><dd data-h="yuk"></dd><dt class="k">dikey</dt><dd class="k" data-h="hd"></dd></div><div><dt>U</dt><dd data-h="uz"></dd><dt class="k">hız</dt><dd class="k" data-h="hy"></dd></div></dl></div>
+<div class="yan"><button class="zm" data-a="zum">1x</button><button class="dek" data-a="cek" aria-label="Fotoğraf çek"><i></i></button><button class="kr" data-a="resim" aria-label="Son fotoğrafı indir" hidden></button></div>
+<div class="solb"><button class="kalk" data-a="kalk"></button><button class="kalk ev" data-a="eve" aria-label="Eve dön"><svg viewBox="0 0 24 24"><path d="M3 11.500L12 4l9 7.500M6 10v9h12v-9"/></svg><span>Eve dön</span></button></div>
+<div id="ok" hidden><svg viewBox="0 0 24 24"><path d="M12 3l8 14-8-4-8 4z"/></svg><span></span></div></div>
+<div id="flas"></div><div id="gorev" role="status" hidden></div><div id="not" role="status"></div>
+<div id="kum"><div class="bolge sol"><div class="cub" id="csol"><canvas width="420" height="420"></canvas></div></div><div class="bolge sag"><div class="cub" id="csag"><canvas width="420" height="420"></canvas></div></div>
+<div class="tepe"><div id="alet"></div></div><div id="gim" aria-label="Kamera eğimi" role="slider" tabindex="0"><i></i><b></b></div></div>
 <main id="menu"></main><div id="kart" role="dialog" aria-modal="true"></div>
-<div id="yukle"><h1>Uçuş alanı hazırlanıyor</h1><i></i></div>
+<div id="yukle"><h1>Uçuş yeri hazırlanıyor</h1><i></i><p>Binanın her yüzeyi gerçek dron fotoğrafı. İlk açılışta yaklaşık 45 MB iner, sonra telefonda kalır.</p></div>
 <script type="module" src="ucus.js"></script></body></html>

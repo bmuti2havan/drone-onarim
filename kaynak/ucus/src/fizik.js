@@ -17,7 +17,7 @@ export class Ucak{
  adim(g,env){const dt=DT;this.t+=dt;
   // rüzgâr ve esinti
   this.gun-=dt;if(this.gun<0){this.gun=.25+Math.random()*.5;const s=env.ruzgar.length();this.hamle=(this.hamle||new V3).set((Math.random()-.5),(Math.random()-.5)*.4,(Math.random()-.5)).multiplyScalar(s*.7)}
-  const zem=env.yer(this.p.x,this.p.z),yuk=this.p.y-zem;this.yuk=yuk;
+  const zem=env.yer(this.p.x,this.p.z,this.p.y+.25),yuk=this.p.y-zem;this.yuk=yuk;
   t1.copy(env.ruzgar);if(this.hamle)t1.add(this.hamle);t1.multiplyScalar(cl(yuk/8,.15,1));this.ruzgar.lerp(t1,dt*2.5);
   if(this.kirik)this.kirikAdim(dt,env);else this.c.tip==='fpv'?this.fpv(g,env,dt):this.dji(g,env,dt);
   this.p.addScaledVector(this.v,dt);
@@ -50,7 +50,7 @@ export class Ucak{
   this.akim=this.arm?.6+c.tepe*Math.pow(this.m,2.7):.3;this.mah+=this.akim*1000/3600*dt;this.pil=cl(1-this.mah/c.mah,0,1);
   const d=this.pil,hc=d>.9?4.05+(d-.9)*1.5:d>.15?3.62+(d-.15)*.573:3.1+d*3.47;this.volt+=(c.h*(hc-this.akim*.0042)-this.volt)*dt*8;if(this.pil<=0)this.arm=false}
  dji(g,env,dt){const c=this.c,H=c.hiz[g.mod]||c.hiz.N,yon=this.yon();
-  let ix=g.yan,iz=g.ileri,iy=g.gaz,ir=g.don;const top=Math.hypot(ix,iz);if(top>1){ix/=top;iz/=top}
+  const ex=(x,k)=>x*(1-k)+x*x*x*k;let ix=ex(g.yan,.42),iz=ex(g.ileri,.42),iy=ex(g.gaz,.3),ir=ex(g.don,.5);const top=Math.hypot(ix,iz);if(top>1){ix/=top;iz/=top}
   if(this.durum==='yerde'){this.m+=(0-this.m)*dt*4;this.mot.fill(this.m);this.arm=this.m>.05;this.w.multiplyScalar(1-dt*8);if(!this.yerde)this.kuvvet(0,.02,.05,.05,dt);else this.v.multiplyScalar(1-dt*10);this.kilit=null;this.tiltDrain(dt,0);return}
   this.arm=true;let vx=ix*H[0],vz=iz*H[0],vy=iy>0?iy*H[1]:iy*H[2],yr=-ir*c.don[g.mod]*RD;
   if(this.durum==='kalkis'){vx=vz=0;yr=0;vy=this.p.y<this.ev.y+1.25?1.1:0;if(this.p.y>=this.ev.y+1.2){this.durum='ucus';this.kilit=null}if(this.m<.6){this.m+=dt*.55;this.mot.fill(this.m);this.tiltDrain(dt,.2);if(this.m<.55){this.v.set(0,0,0);return}}}
@@ -62,23 +62,23 @@ export class Ucak{
   else if(this.durum==='ucus'&&vy<0)vy=Math.max(vy,-(.38+Math.max(0,this.yuk-.5)*.85));
   // engel algılama: Spor modunda kapalı
   this.engel=99;if(g.mod!=='S'&&env.isin&&(this.durum==='ucus'||this.durum==='rth')){t1.set(this.v.x,0,this.v.z);const s=t1.length();t2.set(vx*Math.cos(yon)-vz*Math.sin(yon)*1,0,-(vx*Math.sin(yon))-vz*Math.cos(yon));const d2=t2.length();const yn=s>.6?t1.multiplyScalar(1/s):d2>.2?t1.copy(t2).multiplyScalar(1/d2):null;
-   if(yn){if(!this.isT||this.t-this.isT>.05){this.isT=this.t;this.isD=env.isin(this.p,yn,18)}this.engel=this.isD;const iz2=Math.sqrt(Math.max(0,2*4.2*(this.isD-1.6-c.r)));if(d2>iz2&&t2.dot(yn)>0){const k=iz2/d2;vx*=k;vz*=k}}}
+   if(yn){if(!this.isT||this.t-this.isT>.05){this.isT=this.t;this.isD=env.isin(this.p,yn,18)}this.engel=this.isD;const iz2=Math.sqrt(Math.max(0,2*3.6*(this.isD-1.2-c.r)));if(d2>iz2&&t2.dot(yn)>0){const k=iz2/d2;vx*=k;vz*=k}}}
   const cs=Math.cos(yon),sn=Math.sin(yon);t1.set(vx*cs-vz*sn,vy,-vx*sn-vz*cs);
   // çubuk yumuşatma ve konum kilidi
-  const bos=vx===0&&vz===0;this.vT.x+=cl(t1.x-this.vT.x,-9*dt,9*dt);this.vT.z+=cl(t1.z-this.vT.z,-9*dt,9*dt);this.vT.y+=cl(t1.y-this.vT.y,-9*dt,9*dt);
-  t2.copy(this.vT);if(bos&&Math.hypot(this.v.x,this.v.z)<.35){if(!this.kilit)this.kilit=this.p.clone();t2.x=cl((this.kilit.x-this.p.x)*1.4,-1,1);t2.z=cl((this.kilit.z-this.p.z)*1.4,-1,1)}else this.kilit=null;
-  if(vy===0&&Math.abs(this.v.y)<.3){if(this.kY===undefined)this.kY=this.p.y;t2.y=cl((this.kY-this.p.y)*2,-1,1)}else this.kY=undefined;
-  const at=G*Math.tan(c.egim*RD),k=.0055*c.kg;t3.copy(this.v).sub(this.ruzgar);
-  let ax=(t2.x-this.v.x)*2.6+t3.x*(Math.abs(t3.x)*k+.12*c.kg)/c.kg,az=(t2.z-this.v.z)*2.6+t3.z*(Math.abs(t3.z)*k+.12*c.kg)/c.kg,ay=cl((t2.y-this.v.y)*5,-6,8);const ah=Math.hypot(ax,az);if(ah>at){ax*=at/ah;az*=at/ah}
+  const bos=vx===0&&vz===0,oto=this.durum!=='ucus',hz=Math.hypot(this.vT.x,this.vT.z),artan=Math.hypot(t1.x,t1.z)>hz,iv=(oto?3:artan?{C:2,N:4,S:7.2}[g.mod]:{C:3.2,N:5,S:6.2}[g.mod])*dt,ddx=t1.x-this.vT.x,ddz=t1.z-this.vT.z,dm=Math.hypot(ddx,ddz),kk=dm>iv?iv/dm:1;this.vT.x+=ddx*kk;this.vT.z+=ddz*kk;this.vT.y+=cl(t1.y-this.vT.y,-5*dt,4*dt);
+  t2.copy(this.vT);if(bos&&Math.hypot(this.v.x,this.v.z)<.35){if(!this.kilit)this.kilit=this.p.clone();const gz=this.t*.31;t2.x=cl((this.kilit.x+Math.sin(gz)*.09+Math.sin(gz*2.7)*.04-this.p.x)*1.2,-1,1);t2.z=cl((this.kilit.z+Math.cos(gz*.83)*.09-this.p.z)*1.2,-1,1)}else this.kilit=null;
+  if(vy===0&&Math.abs(this.v.y)<.3){if(this.kY===undefined)this.kY=this.p.y;t2.y=cl((this.kY+Math.sin(this.t*.47)*.05-this.p.y)*2,-1,1)}else this.kY=undefined;
+  const at=G*Math.tan((oto?28:{C:16,N:28,S:c.egim}[g.mod])*RD),k=.0055*c.kg;t3.copy(this.v).sub(this.ruzgar);
+  let ax=(t2.x-this.v.x)*2.1+t3.x*(Math.abs(t3.x)*k+.12*c.kg)/c.kg,az=(t2.z-this.v.z)*2.1+t3.z*(Math.abs(t3.z)*k+.12*c.kg)/c.kg,ay=cl((t2.y-this.v.y)*5,-6,8);const ah=Math.hypot(ax,az);if(ah>at){ax*=at/ah;az*=at/ah}
   // istenen itki yönü -> yönelim
-  t1.set(ax,G+ay,az);const Tn=t1.length();t1.normalize();this.yT+=(yr-this.yT)*dt*6;q1.setFromAxisAngle(Y,yon);q2.setFromUnitVectors(Y,t3.copy(t1).applyQuaternion(q3.copy(q1).invert()));q1.multiply(q2);
+  t1.set(ax,G+ay,az);const Tn=t1.length();t1.normalize();this.yT+=(yr-this.yT)*dt*4;q1.setFromAxisAngle(Y,yon);q2.setFromUnitVectors(Y,t3.copy(t1).applyQuaternion(q3.copy(q1).invert()));q1.multiply(q2);
   const w=this.hedefe(q1,7.5,t4);w.y=0;t3.set(0,this.yT,0).applyQuaternion(q2.copy(this.q).invert());w.add(t3);const wx=w.x,wy=w.y,wz=w.z;this.w.x+=(wx-this.w.x)*dt*22;this.w.y+=(wy-this.w.y)*dt*22;this.w.z+=(wz-this.w.z)*dt*22;
   this.T=(this.T||Tn*c.kg)+(Tn*c.kg-(this.T||0))*dt*18;this.m=.6*Math.sqrt(this.T/(c.kg*G));const mm=[[1,1],[-1,1],[1,-1],[-1,-1]];for(let i=0;i<4;i++)this.mot[i]=this.m*(1+(-(wx-this.w.x)*mm[i][1]+(wz-this.w.z)*mm[i][0])*.02);
   this.kuvvetD(this.T,k,.12*c.kg,dt);this.tiltDrain(dt,Tn/G)}
  kuvvetD(T,k,lin,dt){t1.copy(this.v).sub(this.ruzgar);t3.set(0,T,0).applyQuaternion(this.q);t3.x-=t1.x*(Math.abs(t1.x)*k+lin);t3.z-=t1.z*(Math.abs(t1.z)*k+lin);t3.y-=t1.y*(Math.abs(t1.y)*k*.6);t3.multiplyScalar(1/this.c.kg);t3.y-=G;this.ivme.lerp(t3,dt*40);this.v.addScaledVector(t3,dt)}
  tiltDrain(dt,g){const v=Math.hypot(this.v.x,this.v.z);this.pil=cl(this.pil-dt/this.c.sure*(g?Math.pow(g,1.5)*(1+Math.pow(v/22,2)*.7):.04),0,1);if(this.pil<.06&&this.durum==='ucus')this.durum='inis'}
  kirikAdim(dt,env){this.arm=false;this.m*=1-dt*6;for(let i=0;i<4;i++)this.mot[i]*=1-dt*5;this.kuvvet(0,.02,.04,.05,dt);if(this.yerde)this.w.multiplyScalar(1-dt*5)}
- temas(env){const c=this.c,ay=c.tip==='fpv'?.05:.06,zem=env.yer(this.p.x,this.p.z);this.yerde=false;
+ temas(env){const c=this.c,ay=c.tip==='fpv'?.05:.06,zem=env.yer(this.p.x,this.p.z,this.p.y+.25);this.yerde=false;
   let n=null,der=0,tur='';const a=this.p.y-ay-zem;if(a<0){n=env.yerN(this.p.x,this.p.z,NV);der=-a*n.y;tur='zemin'}
   const sy=env.su?env.su(this.p.x,this.p.z):-1e9;if(this.p.y<sy){this.olay={tur:'su',hiz:this.v.length()};this.kirik=true;this.arm=false;this.v.multiplyScalar(1-dt0*3);if(this.p.y<sy-.4)this.v.y=0;return}
   const h=env.carp(this.p,c.r);if(h&&h.der>der){n=NV.copy(h.n);der=h.der;tur=h.tur}

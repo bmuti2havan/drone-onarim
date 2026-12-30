@@ -1,0 +1,2 @@
+set -e
+python3 oy.py|tail -1; python3 oy2.py; python3 kapla.py|tail -1; python3 sec.py|tail -1; python3 birlestir.py|tail -1; python3 atlas.py 62|tail -2; python3 ton.py|tail -2; python3 pano.py|tail -1; python3 pano2.py; python3 disa.py; rm -rf yeni; mkdir yeni; node /home/claude/arac/glb.mjs yeni/yer.glb; cp carp.bin gok.webp yeni/; sed 's#yayin/#yeni/#g' doku.sh > doku2.sh; bash doku2.sh; echo SON

@@ -15,14 +15,18 @@ def yon(route):
             q=io.BytesIO();web='.webp' in u;(Image.fromarray(A) if web else o.convert('RGB')).save(q,'WEBP' if web else 'JPEG');return route.fulfill(body=q.getvalue(),headers={'access-control-allow-origin':'*','content-type':'image/webp' if web else 'image/jpeg'})
         if 'terrarium' in u:
             z,x,y=map(int,re.search(r'(\d+)/(\d+)/(\d+)\.png',u).groups());n=2**z;xs=(x+np.arange(256)/256)/n*360-180;ys=np.degrees(np.arctan(np.sinh(np.pi*(1-2*(y+np.arange(256)/256)/n))));X=(xs-30.53795)*111320*.8038;Y=-(ys-36.50655)*111132;X,Z=np.meshgrid(X,Y);d=-(X+.75*Z-60)/1.25
-            e=np.where(d<0,0,2+d*.02+np.clip(d-500,0,None)*.28*(1+.6*np.sin(X/700)*np.cos(Z/900)));v=e+32768;A=np.stack([v//256,v%256,(v*256)%256],-1).astype('u1');q=io.BytesIO();Image.fromarray(A).save(q,'PNG');return route.fulfill(body=q.getvalue(),headers={'access-control-allow-origin':'*','content-type':'image/png'})
+            e=(X*0+115+3*np.sin(X/300)) if abs(xs[0]-30.05)<.5 and ys[0]>50 else np.where(d<0,0,2+d*.02+np.clip(d-500,0,None)*.28*(1+.6*np.sin(X/700)*np.cos(Z/900)));v=e+32768;A=np.stack([v//256,v%256,(v*256)%256],-1).astype('u1');q=io.BytesIO();Image.fromarray(A).save(q,'PNG');return route.fulfill(body=q.getvalue(),headers={'access-control-allow-origin':'*','content-type':'image/png'})
         if u.endswith('/planet'):return route.fulfill(json={'tiles':['https://tiles.openfreemap.org/planet/x/{z}/{x}/{y}.pbf']},headers={'access-control-allow-origin':'*'})
         if u.endswith('.pbf'):
             a=u.split('/');return route.fulfill(body=open(f"/tmp/vt/{a[-2]}_{a[-1]}",'rb').read(),headers={'access-control-allow-origin':'*'})
     except Exception as e:print('YOL',u[:90],e)
     route.abort()
-F=[f for f in glob.glob(D+'*e5ea63fd.jpg')]
-yon.B=Image.open(F[0]).convert('RGB').crop((0,150,600,750)).resize((2400,2400),Image.LANCZOS) if F else Image.new('RGB',(8,8))
+from PIL import ImageDraw
+yon.B=Image.new('RGB',(2400,2400),(150,140,110));_d=ImageDraw.Draw(yon.B);_K=(math.cos(math.radians(36.50655))*111320);_x=lambda x:((30.53795+x/_K)-30.5312)/.0156*2400
+_z=lambda z:(36.5137-(36.50655-z/111132))/.0134*2400
+for i in range(-700,700,50):
+    _d.line([_x(i),0,_x(i),2400],fill=(90,90,90),width=2);_d.line([0,_z(i),2400,_z(i)],fill=(90,90,90),width=2)
+_d.rectangle([_x(-20),_z(-120),_x(20),_z(-100)],fill=(230,30,30));_d.rectangle([_x(100),_z(-10),_x(120),_z(10)],fill=(30,60,230))
 with sync_playwright() as p:
     b=p.chromium.launch(args=['--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader'])
     for a in sys.argv[2:]:
