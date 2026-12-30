@@ -4,8 +4,9 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelecto
 const kac=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const duz=t=>String(t??'').replace(/\{\d+\|([^}]*)\}/g,'$1');
 const oz=t=>kac(t).replace(/\{(\d+)\|([^}]*)\}/g,'<button type="button" class="soz" data-e="soz|$1">$2</button>');
-const M={mini:'Mini 5 Pro',mavic:'Mavic 3T',neo:'Neo 2',...(FPV_VAR?{fpv:'FPV drone'}:{})},UYG={mini:'DJI Fly',mavic:'DJI Pilot 2',neo:'DJI Fly',fpv:'Betaflight'},MR={mini:'drone',mavic:'Mkatli',neo:'Ndrone',fpv:'fdrone'};
-const MAD=m=>m==='fpv'?'FPV drone':'DJI '+M[m];
+const M={mini:'Mini 5 Pro',mavic:'Mavic 3T',neo:'Neo 2',...(FPV_VAR?{fpv:'FPV 4S analog',fpv6:'FPV 6S dijital'}:{})},UYG={mini:'DJI Fly',mavic:'DJI Pilot 2',neo:'DJI Fly',fpv:'Betaflight',fpv6:'Betaflight'},MR={mini:'drone',mavic:'Mkatli',neo:'Ndrone',fpv:'fdrone',fpv6:'gdrone'};
+const FPM=m=>m==='fpv'||m==='fpv6',FPL=m=>m==='fpv-l'||m==='fpv6-l';
+const MAD=m=>FPM(m)?M[m]:'DJI '+M[m];
 let V=null;
 
 // ---- kayıtlı durum ----
@@ -37,8 +38,8 @@ const gorunum=()=>{const h=document.documentElement;h.dataset.yazi=D.ayar.yazi;i
 const A=k=>V.A[k],is=(m,j)=>V.J[m][j];
 const klip=k=>{const a=A(k),c=a.kl||V.X[k]||k;return V.C[c]?c:''};
 const ekrAralik=k=>{const a=A(k),c=klip(k);if(!c)return null;const C=V.C[c],n=C.length;let s=0,e=n-1;if(a.ar)[s,e]=a.ar;return {bas:C[s][0],son:e+1<n?C[e+1][0]:null}};
-const evre=k=>{const r=k.replace(/^[xyz]/,''),n=+r.slice(1,3);if(r[0]==='k')return n<=(k[0]==='x'?9:7)?'Söküm':'Toplama';if(k[0]==='z')return {h:'Hazırlık',l:'Lehim',m:'Montaj',t:'Kontrol',b:'Betaflight',p:'Uçuş',s:'Söküm'}[r[0]];return {u:'Kurulum',p:'Pervane',s:'Söküm',m:'Toplama',t:'Test',w:'Kurtarma',g:'Onarım',h:'Hazırlık',l:'Lehim',b:'Betaflight'}[r[0]]};
-const testMi=k=>/^[xyz]?t\d/.test(k);
+const evre=k=>{const r=k.replace(/^[wxyz]/,''),n=+r.slice(1,3);if(k[0]==='z'||k[0]==='w')return {g:'Gövde',k:'Yerleştirme',h:'Hazırlık',l:'Lehim',m:'Montaj',t:'Kontrol',b:'Betaflight',p:'Uçuş',s:'Söküm'}[r[0]];if(r[0]==='k')return n<=(k[0]==='x'?9:7)?'Söküm':'Toplama';return {u:'Kurulum',p:'Pervane',s:'Söküm',m:'Toplama',t:'Test',w:'Kurtarma',g:'Onarım',h:'Hazırlık',l:'Lehim',b:'Betaflight'}[r[0]]};
+const testMi=k=>/^[wxyz]?t\d/.test(k);
 const gozler=(m,j)=>is(m,j).a.filter(k=>A(k).v).map((k,i)=>({k,n:i+1,v:A(k).v}));
 const toplamDk=L=>L.reduce((t,k)=>t+A(k).dk,0);
 const saatYaz=dk=>{if(dk<55)return `${Math.max(5,Math.round(dk/5)*5)} dakika`;const h=Math.round(dk/30)/2;return `${String(h).replace('.',',')} saat`};
@@ -66,7 +67,7 @@ const kok=$('#kok');let cikis=null;
 function ciz(ayni){
  if(!V)return;icerik();if(cikis){try{cikis()}catch{}cikis=null}
  $$('dialog[open]').forEach(d=>d.close());
- if(!D.m){document.body.className='tam';kok.innerHTML=ekrModel(true);$('#alt').innerHTML='';return}
+ if(!D.m){document.body.className='tam';kok.innerHTML=ekrModel(true);karsSonra();$('#alt').innerHTML='';return}
  const [ad,...p]=yol(),E=EKR[ad]||EKR.ariza;let h;
  try{h=E.ciz(...p)}catch(e){console.error(e);h=`<div class="ekran"><div class="kap bos"><b>Bu sayfa açılamadı</b><p>Adres eski ya da eksik olabilir.</p><div class="dizi"><button class="dug ana" data-e="git|ariza">Başa dön</button></div></div></div>`}
  document.body.className=(E.tam?'tam ':'')+D.m;kok.innerHTML=h;altCiz(E.sekme||UST[ad]);
@@ -78,7 +79,7 @@ addEventListener('hashchange',()=>{iz.push(location.hash||'#ariza');if(iz.length
 const UST={film:'tamir',bul:'ariza',dusme:'ariza',mesaj:'ariza',ara:'',plan:'tamir',bitis:'defter',kayit:'defter',parca:'parcalar',isik:'bilgi',aksi:'bilgi',aletler:'bilgi',guven:'bilgi',bakim:'bilgi',sozluk:'bilgi',kaynak:'bilgi',ayar:'bilgi',nasil:'bilgi',hareket:'bilgi'};
 const SEKM=[['ariza','Arıza','ariza'],['tamir','Tamir','tamir'],['defter','Defter','defter'],['parcalar','Parçalar','parca'],['bilgi','Bilgi','kitap']];
 function altCiz(s){const E=$('#alt');if(document.body.classList.contains('tam')){E.innerHTML='';document.documentElement.style.setProperty('--alt','1rem');return}
- const y=yol(),SEK=D.m==='fpv'?FSEK:SEKM;let r=suren();if(r&&(y[0]==='plan'&&y[1]===r.m&&y[2]===r.is||y[0]==='kayit'&&y[1]===r.id))r=null;document.documentElement.style.setProperty('--alt',r?'3.9rem':'0px');
+ const y=yol(),SEK=FPM(D.m)?FSEK:SEKM;let r=suren();if(r&&(y[0]==='plan'&&y[1]===r.m&&y[2]===r.is||y[0]==='kayit'&&y[1]===r.id))r=null;document.documentElement.style.setProperty('--alt',r?'3.9rem':'0px');
  E.innerHTML=`<div class="altc">${r?devamSerit(r):''}<nav aria-label="Bölümler">${SEK.map(([h,a,i])=>`<a href="#${h}"${s===h?` aria-current="${yol()[0]===h?'page':'true'}"`:''}><i>${si(i)}</i><span>${a}</span></a>`).join('')}</nav></div>`}
 const devamSerit=r=>{const L=is(r.m,r.is).a,n=Object.keys(r.tam).filter(k=>L.includes(k)).length;return `<div class="devam"><span><b>${kac(is(r.m,r.is).ad)}</b><small>${r.m!==D.m?M[r.m]+', ':''}${n?`${n} / ${L.length} adım bitti`:'başladı'}</small></span><button class="dug ana kc" data-e="devam|${r.id}">Devam et</button></div>`};
 

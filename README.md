@@ -10,4 +10,9 @@ Söküm videoları ve fotoğrafları HOW-FIXIT.COM ile diğer video sahiplerine 
 
 ## FPV drone: sıfırdan kurulum
 
-Ana sayfada “FPV drone” seçilince açılır. İçerik `kaynak/uygulama/data/fpv.py`, ekranlar `src/86-fpv.js`, derleme `FPV=1 python3 kur.py`. Görüntüler Drone Mesh kanalının montaj videosundan alınmıştır.
+Karşılama ekranında iki yol vardır:
+
+- **FPV 4S analog**: içerik `kaynak/uygulama/data/fpv.py`. Görüntüler Drone Mesh kanalının montaj videosundan.
+- **FPV 6S dijital (DJI O3)**: içerik `kaynak/uygulama/data/fpv6.py`. Görüntüler FPV Geek kanalının montaj videosundan.
+
+Ekranlar `src/86-fpv.js`, karşılama ekranı `src/39-karsilama.js`, derleme `FPV=1 python3 kur.py`. Doğrudan bağlantılar: `?fpv`, `?fpv6`.
