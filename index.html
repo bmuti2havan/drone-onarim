@@ -523,7 +523,7 @@ dialog:not(.foto){margin:auto;border-radius:1.2rem}
 .klk ol{list-style:decimal}
 .klo{display:grid;gap:.6rem;max-width:20rem;margin:1rem 0 1.4rem;padding:1.1rem;background:var(--mat,#bfe3dc);border-radius:1.2rem}.klo span{text-align:center;padding:.75rem;border-radius:2rem;background:#fff;border:2px solid #061d20;color:#061d20;font-weight:700}.klo span:first-child{background:#e8590c;border-color:#e8590c;color:#fff}.kln{list-style:decimal;padding-left:1.3rem;margin:.6rem 0 1rem}.kln li{margin:.4rem 0}
 
-</style>
+.modeller>a{display:block;text-decoration:none;padding:1rem;border-radius:14px;background:var(--mat3);color:var(--maty)}.modeller>a>span{display:flex;flex-direction:column}.modeller>a b{font-family:Baslik,Govde,sans-serif;font-size:1.3rem}</style>
 </head>
 <body>
 <div id="kok"><div class="yuk"><div><b>Tamir matı açılıyor</b><span>Birkaç saniye sürer.</span></div></div></div>
@@ -1029,7 +1029,7 @@ function sahneKur(kutu,k,m,o={}){
   kapat:()=>{kapandi=true;cancelAnimationFrame(raf);clearTimeout(bekT);clearTimeout(hT);document.body.style.overflow='';document.removeEventListener('keydown',esc);v.pause();v.removeAttribute('src');v.load();kutu.innerHTML='';kutu.classList.remove('buyuk');kutu.parentNode?.classList.remove('ustte')}}}
 
 // ================= ARIZA: başlangıç, soru soru bulma, sonuç, düşme kontrolü, ekran uyarıları =================
-const ekrModel=ilk=>`<div class="mat" style="min-height:100dvh"><div class="cetvel-ust"></div>${ilk?'':`<header class="ust">${`<button class="geri" data-e="geri|ariza">${si('geri')}<span>Geri</span></button>`}</header>`}<div class="bas" style="padding-top:${ilk?'1.4rem':'.4rem'}"><h1>${ilk?'Hangi drone’u tamir edeceğiz?':'Drone’u değiştirin'}</h1><p>${ilk?'Adı çoğu zaman kolun ya da gövdenin üstünde yazar. Sonra değiştirebilirsiniz.':'Notlarınız ve tamirleriniz yerinde kalır.'}</p></div><div class="modeller">${Object.entries(M).map(([k,a])=>`<button data-e="modelSec|${k}" aria-pressed="${D.m===k}">${gor(MR[k],'','')}<span><b>${a}</b><span>${{mini:'Küçük, dört kolu katlanır, batarya arkada',mavic:'Büyük, termal kameralı, batarya arkada',neo:'Kanatların çevresi kapalı, batarya üstte'}[k]}</span></span></button>`).join('')}</div></div>`;
+const ekrModel=ilk=>`<div class="mat" style="min-height:100dvh"><div class="cetvel-ust"></div>${ilk?'':`<header class="ust">${`<button class="geri" data-e="geri|ariza">${si('geri')}<span>Geri</span></button>`}</header>`}<div class="bas" style="padding-top:${ilk?'1.4rem':'.4rem'}"><h1>${ilk?'Hangi drone’u tamir edeceğiz?':'Drone’u değiştirin'}</h1><p>${ilk?'Adı çoğu zaman kolun ya da gövdenin üstünde yazar. Sonra değiştirebilirsiniz.':'Notlarınız ve tamirleriniz yerinde kalır.'}</p></div><div class="modeller">${Object.entries(M).map(([k,a])=>`<button data-e="modelSec|${k}" aria-pressed="${D.m===k}">${gor(MR[k],'','')}<span><b>${a}</b><span>${{mini:'Küçük, dört kolu katlanır, batarya arkada',mavic:'Büyük, termal kameralı, batarya arkada',neo:'Kanatların çevresi kapalı, batarya üstte'}[k]}</span></span></button>`).join('')}<a href="fpv/"><span><b>Sıfırdan FPV drone toplama</b><span>Parçalardan drone yapımı, videolu ve sesli</span></span></a></div></div>`;
 EKR.model={tam:1,ciz:()=>ekrModel(false)};
 EY.model=()=>git('model');
 EY.modelSec=m=>{const ilk=!D.m;D.m=m;D.tani=null;D.ayarG=Date.now();esleKirli('ayar');kaydet();if(ilk){if(yol()[0]==='model')location.replace('#ariza');ciz()}else{iz.length=0;location.replace('#ariza')}};

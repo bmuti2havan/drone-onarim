@@ -7,3 +7,7 @@ DJI Mini 5 Pro, Mavic 3T ve Neo 2 için Türkçe tamir ve kalibrasyon rehberi. D
 - `kaynak/`: kaynak kodlar.
 
 Söküm videoları ve fotoğrafları HOW-FIXIT.COM ile diğer video sahiplerine aittir, bu deponun sahibine ait değildir.
+
+## Sıfırdan FPV drone toplama
+
+`fpv/` klasörü. Görüntüler Drone Mesh kanalının montaj videosundan alınmıştır. Ana sayfadaki bağlantı `index.html` içine elle eklendi.
