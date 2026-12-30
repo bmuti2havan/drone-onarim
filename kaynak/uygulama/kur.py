@@ -2,7 +2,8 @@
 import sys,json,re,os,shutil,glob,importlib.util,subprocess
 sys.path[:0]=['/home/claude/app3/data','/home/claude/app3']
 import adim_mini,adim_mavic,adim_neo,ek_adim,isler,ariza,hata,isik,aksilik,alet,sozluk,dusme,bilgi,parca,ek_is,hareket,soket,aci,emin,odak,kat
-O='/home/claude/app4/';old=json.load(open('/home/claude/app3/data/old.json'));CP,RP=old['CP'],old['RP']
+FPV=os.environ.get('FPV')=='1';O='/home/claude/app4/'  # FPV=1: GitHub sitesi (FPV bölümü dahil) /home/claude/drone-onarim'e yazılır
+old=json.load(open('/home/claude/app3/data/old.json'));CP,RP=old['CP'],old['RP']
 A={**adim_mini.A,**adim_mavic.A,**adim_neo.A,**ek_adim.A}
 SZ=[(i,re.compile(r)) for i,(a,r,t) in enumerate(sozluk.S)];SZ.sort(key=lambda x:-len(sozluk.S[x[0]][0]))
 def isaret(t,g):
@@ -90,13 +91,17 @@ def nokta_(m,b,d):
     E=orta(d);e=E[NOK[(m,b)]] if (m,b) in NOK else max(E);return [round(e[1]),round(e[2])]
 KV={m:dict(vb=v[0],w=v[3],h=v[2],b=[[r[0],r[1],r[2],nokta_(m,r[0],r[2])] for r in v[4]]) for m,v in old['KV'].items()}
 V=dict(A=Q,J=J,B=ariza.B,Q=QQ,R=R,IS=ariza.IS,H=hata.H,L=isik.L,K=K,T=alet.T,S=[[a,t] for a,r,t in sozluk.S],D=[list(d[:5]) for d in dusme.D],G=bilgi.G,BK=bilgi.B,SR=bilgi.S,P=P,C=C,SV=SV,X=X,I=I,Y=Y,KV=KV,VB=VB,BO=ek_is.BO,AK=ek_is.AK,E={i:{**hareket.E[i],'v':{m:list(v) for m,v in hareket.E[i]['v'].items()}} for i in hareket.SIRA},SH=soket.SH,AC=aci.kur(Q,X,C),OD=odak.kur(C),KT=kat.kur(I,Q,P,O),NR=nr)
+if FPV:
+    import fpv_ekle;O=fpv_ekle.ekle(V,isaret,hareket)
 s=json.dumps(V,ensure_ascii=False,separators=(',',':'));open(O+'veri.json','w',encoding='utf8').write(s)
 F='/home/claude/app3/fonts/'
 for a,b in(('x-fontsource-variable-atkinson-hyperlegible-next-5.3.1/package/files/atkinson-hyperlegible-next-latin-wght-normal','yazi-a'),('x-fontsource-variable-atkinson-hyperlegible-next-5.3.1/package/files/atkinson-hyperlegible-next-latin-ext-wght-normal','yazi-ax'),('x-fontsource-variable-sofia-sans-condensed-5.3.1/package/files/sofia-sans-condensed-latin-wght-normal','yazi-s'),('x-fontsource-variable-sofia-sans-condensed-5.3.1/package/files/sofia-sans-condensed-latin-ext-wght-normal','yazi-sx')):shutil.copy(F+a+'.woff2',O+b+'.woff2')
-for f in glob.glob('/home/claude/app2/d-*'):
+for f in ([] if FPV else glob.glob('/home/claude/app2/d-*')):
     if not os.path.exists(O+os.path.basename(f)):shutil.copy(f,O)
-for f in glob.glob('/home/claude/app2/v-*.mp4'):
+for f in ([] if FPV else glob.glob('/home/claude/app2/v-*.mp4')):
     if not os.path.exists(O+os.path.basename(f)):os.link(f,O+os.path.basename(f))
 js='\n'.join(open(f,encoding='utf8').read() for f in sorted(glob.glob('/home/claude/app3/src/*.js')));css=open('/home/claude/app3/src/style.css',encoding='utf8').read();h=open('/home/claude/app3/src/sayfa.html',encoding='utf8').read()
+js='const FPV_VAR='+('true' if FPV else 'false')+';\n'+js
+if FPV:h,js=fpv_ekle.site(h,js)
 h=h.replace('/*CSS*/',css).replace('/*JS*/',js);open(O+'index.html','w',encoding='utf8').write(h);open('/tmp/app4.js','w',encoding='utf8').write(js)
-t=sum(os.path.getsize(O+f) for f in os.listdir(O));print('veri',len(s)//1024,'KB, sayfa',len(h)//1024,'KB, dosya',len(os.listdir(O)),'toplam',round(t/1e6,1),'MB (sınır 268,4)')
+t=sum(os.path.getsize(O+f) for f in os.listdir(O) if os.path.isfile(O+f));print('veri',len(s)//1024,'KB, sayfa',len(h)//1024,'KB, dosya',len(os.listdir(O)),'toplam',round(t/1e6,1),'MB (sınır 268,4)')

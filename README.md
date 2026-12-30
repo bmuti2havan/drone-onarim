@@ -8,6 +8,6 @@ DJI Mini 5 Pro, Mavic 3T ve Neo 2 için Türkçe tamir ve kalibrasyon rehberi. D
 
 Söküm videoları ve fotoğrafları HOW-FIXIT.COM ile diğer video sahiplerine aittir, bu deponun sahibine ait değildir.
 
-## Sıfırdan FPV drone toplama
+## FPV drone: sıfırdan kurulum
 
-`fpv/` klasörü. Görüntüler Drone Mesh kanalının montaj videosundan alınmıştır. Ana sayfadaki bağlantı `index.html` içine elle eklendi.
+Ana sayfada “FPV drone” seçilince açılır. İçerik `kaynak/uygulama/data/fpv.py`, ekranlar `src/86-fpv.js`, derleme `FPV=1 python3 kur.py`. Görüntüler Drone Mesh kanalının montaj videosundan alınmıştır.

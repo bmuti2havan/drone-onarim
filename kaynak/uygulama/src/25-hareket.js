@@ -55,7 +55,7 @@ return {vida,tirnak,isi,soket,serit,anten,ped,silikon,lehim,tel,bas}})();
 const harKucuk=i=>HC[i].replace('viewBox="0 0 640 330"','viewBox="0 6 320 280" preserveAspectRatio="xMidYMid slice"').replace(/role="img" aria-label="[^"]*"/,'aria-hidden="true"');
 const harSes=h=>['a',...h.y.map((_,i)=>'y'+i),'ok','h'];
 const biliyor=i=>!!D.har?.[i];
-EY.har=i=>{const h=V.E[i];if(!h)return;let s=null;TM?.dur();const [k,n]=h.v[D.m],bm=k[0]==='y'?'neo':k[0]==='x'?'mavic':'mini';
+EY.har=i=>{const h=V.E[i];if(!h)return;let s=null;TM?.dur();const [k,n]=(h.v[D.m]||h.v.mini),bm=k[0]==='y'?'neo':k[0]==='x'?'mavic':'mini';
  pencere(h.ad,`<div class="hcz">${HC[i]}${i==='vida'?HC.bas:''}</div><p style="margin-top:.9rem">${kac(h.k)}</p>
  <div class="dizi" style="margin-top:.7rem"><button class="dug kc" data-hs>${si('ses')}<span>Dinle</span></button></div>
  <ol class="liste no har-l" style="margin-top:.6rem">${h.y.map((y,q)=>`<li data-t="y${q}">${kac(y)}</li>`).join('')}</ol>
