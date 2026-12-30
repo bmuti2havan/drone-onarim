@@ -6,6 +6,7 @@ I=[]
 import hashlib,os,subprocess
 os.makedirs('/tmp/hk',exist_ok=True)
 def hel(r):
+    if os.environ.get("KES"):return r.abort()
     u=r.request.url;f='/tmp/hk/'+hashlib.md5(u.encode()).hexdigest()
     if not os.path.exists(f):(subprocess.run(['curl','-s','--retry','3','-o',f+str(os.getpid()),u]),os.replace(f+str(os.getpid()),f))
     r.fulfill(body=open(f,'rb').read(),headers={'access-control-allow-origin':'*','content-type':'application/json' if u.endswith('json') else 'application/octet-stream'})
