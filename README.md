@@ -16,3 +16,9 @@ Karşılama ekranında iki yol vardır:
 - **FPV 6S dijital (DJI O3)**: içerik `kaynak/uygulama/data/fpv6.py`. Görüntüler FPV Geek kanalının montaj videosundan.
 
 Ekranlar `src/86-fpv.js`, karşılama ekranı `src/39-karsilama.js`, derleme `FPV=1 python3 kur.py`. Doğrudan bağlantılar: `?fpv`, `?fpv6`.
+
+## Uçuş simülasyonu
+
+`ucus/` klasöründedir, kaynağı `kaynak/ucus/`, derleme `bash kur.sh`. Adres: `ucus/?d=mini|mavic|neo|fpv|fpv6`, yer için `&y=blok|pripyat|tekirova|bozcaada|batum|ios`.
+
+Kullanılan açık kaynaklar: three.js (MIT), EZ-Tree ağaçları ve dokuları (MIT, Daniel Greenheck), OpenAerialMap dron çekimleri (CC BY 4.0, çekenlerin adı ekranda yazar), OpenStreetMap ve OpenMapTiles verisi (ODbL, OpenFreeMap sunucusu), Terrain Tiles yükseklik verisi (Mapzen, AWS Open Data).

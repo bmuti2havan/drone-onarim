@@ -11,7 +11,7 @@ EKR.ariza={sekme:'ariza',ciz:()=>{if(FPM(D.m))return fpvEv();const ONC=['bilmiyo
  <div class="kap"><section class="bol" style="padding-top:1.1rem"><button class="ara-kutu" style="width:100%" data-e="git|mesaj">${si('ara')}<span style="color:var(--yazi2);text-align:left">Ekranda uyarı mı var? Yazın</span></button></section>
  ${!D.ilk&&!kayitlar().length?`<div class="not" id="ilk">${si('bilgi')}<p><b>İlk kez mi?</b>Uygulama size her seferinde tek bir iş gösterir. <a href="#nasil" data-e="ilk|1">Nasıl kullanılır, bakın</a> ya da <button class="soz" data-e="ilk|0">kapatın</button>.</p></div>`:''}
  <section class="bol" style="padding-top:.8rem"><div class="liste-iki">${acil.map(satirBel).join('')}${ger.map(satirBel).join('')}</div></section>
- <section class="bol"><h2>Sorunun adını biliyor musunuz?</h2><p class="acik">Doğrudan tamir planını açın.</p>${Object.keys(V.J[D.m]).filter(j=>is(D.m,j).g==='tamir').slice(0,4).map(j=>satirIs(D.m,j)).join('')}<div class="dizi"><a class="dug" href="#tamir">Bütün tamir planları</a></div></section></div></div>`}};
+ <section class="bol"><h2>Sorunun adını biliyor musunuz?</h2><p class="acik">Doğrudan tamir planını açın.</p>${Object.keys(V.J[D.m]).filter(j=>is(D.m,j).g==='tamir').slice(0,4).map(j=>satirIs(D.m,j)).join('')}<div class="dizi"><a class="dug" href="#tamir">Bütün tamir planları</a></div></section>${ucSat()?`<section class="bol"><h2>Tamirden sonra</h2>${ucSat()}</section>`:''}</div></div>`}};
 
 EY.ilk=g=>{D.ilk=1;kaydet();if(+g)git('nasil');else $('#ilk')?.remove()};
 EY.bolge=(b,el)=>{const svg=el.closest('svg');$$('g.sec',svg).forEach(x=>x.classList.remove('sec'));el.classList.add('sec');const ad=V.KV[D.m].b.find(x=>x[0]===b)[1],PL=V.P[D.m].filter(p=>p.h===b),B=V.BO[b].map(i=>V.B.find(x=>x.i===i));

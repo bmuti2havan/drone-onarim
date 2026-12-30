@@ -1,0 +1,23 @@
+{
+  "name": "sim",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@dgreenheck/ez-tree": "^1.1.0",
+    "@mapbox/vector-tile": "^3.0.0",
+    "@pmndrs/assets": "^1.7.0",
+    "esbuild": "^0.28.2",
+    "geojson-vt": "^5.0.4",
+    "pbf": "^5.2.1",
+    "three": "^0.188.0",
+    "vt-pbf": "^3.1.3"
+  }
+}

@@ -1,0 +1,2 @@
+import {DERS} from '../src/ders.js';import fs from 'fs';const m=fs.readFileSync('src/main.js','utf8');const L=new Set;for(const t of Object.values(DERS))for(const d of t)for(const a of d.ad_||[])a.s&&L.add(a.s);
+for(const x of['Süre ilk kapıda başlar. Kapıların ortasından geçin.','Kalkın ve turuncu kapının ortasından geçin.','Ambarın içinden geçin.','Sıradaki kapıya dönün.']){if(!m.includes(x))throw x;L.add(x)}fs.writeFileSync('/tmp/sim_cumle.json',JSON.stringify([...L]));console.log(L.size)

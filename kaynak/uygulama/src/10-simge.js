@@ -1,5 +1,5 @@
 // ================= SİMGELER VE ÇİZİMLER =================
-const SI={
+const SI={cubuk:'<path d="M4 15h16v5H4zM12 15V8.4"/><circle cx="12" cy="5.6" r="2.8"/>',
 geri:'<path d="M15 5l-7 7 7 7"/>',ileri:'<path d="M9 5l7 7-7 7"/>',asagi:'<path d="M6 9l6 6 6-6"/>',kapat:'<path d="M6 6l12 12M18 6L6 18"/>',tik:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',arti:'<path d="M12 5v14M5 12h14"/>',eksi:'<path d="M5 12h14"/>',
 ara:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/>',
 menu:'<path d="M4 7h16M4 12h16M4 17h16"/>',oynat:'<path d="M8 5l11 7-11 7z" fill="currentColor"/>',durdur:'<path d="M8.500 5v14M15.500 5v14" stroke-width="3.200"/>',
