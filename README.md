@@ -23,5 +23,7 @@ Ekranlar `src/86-fpv.js`, karşılama ekranı `src/39-karsilama.js`, derleme `FP
 
 Uçuş yeri, terk edilmiş Früen Değirmeni’dir (Minneapolis). Üç boyutlu ağ, kaplama ve ufuk, Matthew Guertin’in 1.882 dron fotoğrafından bu proje için üretildi: “Abandoned Graffiti Mill (Früen Mill, Minneapolis)”, 2026, CC BY 4.0, https://github.com/Matt1Up/abandoned-graffiti-mill-photogrammetry-dataset . Değişiklik: fotoğraflar üç boyutlu yüzeye kaplandı, parlaklıkları eşitlendi. Duvarlardaki grafitiler çizenlerine aittir, bu lisansa dahil değildir. Üretim betikleri `kaynak/degirmen/` klasöründedir.
 
-Kullanılan açık kaynaklar: three.js (MIT), three-mesh-bvh (MIT), meshoptimizer (MIT), Basis Universal (Apache 2.0).
+Şehir yerleri (`&y=katedral|santral|kale`): Helsinki 3D Mesh 2024, City of Helsinki, CC BY 4.0. Karolar uçuş sırasında kartta.hel.fi adresinden yüklenir, depoda kopyası yoktur.
+
+Kullanılan açık kaynaklar: 3DTilesRendererJS (Apache 2.0), Draco (Apache 2.0), three.js (MIT), three-mesh-bvh (MIT), meshoptimizer (MIT), Basis Universal (Apache 2.0).
 

@@ -4,13 +4,14 @@ import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';import {KTX2
 import {MeshBVH} from 'three-mesh-bvh';
 const V=(x=0,y=0,z=0)=>new T.Vector3(x,y,z),K='degirmen/';
 export const GUNES=V(-.55,.42,.72).normalize();
+let DIS=null;export const disari=x=>{DIS=x};
 let bvh=null;const ray=new T.Ray,h={point:V(),distance:0,faceIndex:0},cn=V(),A=V(),B=V(),C=V(),N=V(),S={n:N,der:0,tur:''},yn=V(0,1,0);let geo=null;
-export const isin=(p,yon,en)=>{if(!bvh)return 99;ray.origin.copy(p);ray.direction.copy(yon);const r=bvh.raycastFirst(ray,T.DoubleSide,0,en);return r&&r.distance<en?r.distance:99};
+export const isin=(p,yon,en)=>{if(DIS)return DIS.isin(p,yon,en);if(!bvh)return 99;ray.origin.copy(p);ray.direction.copy(yon);const r=bvh.raycastFirst(ray,T.DoubleSide,0,en);return r&&r.distance<en?r.distance:99};
 // altındaki ilk yüzey: içeride döşeme, dışarıda toprak ya da çatı
 const AS=V(0,-1,0),yo=V();let ys={x:1e9,y:0,z:0,s:0};
-export const yer=(x,z,y=90)=>{if(!bvh)return 0;if(Math.abs(x-ys.x)<.03&&Math.abs(z-ys.z)<.03&&Math.abs(y-ys.y)<.03)return ys.s;ray.origin.copy(yo.set(x,y,z));ray.direction.copy(AS);const r=bvh.raycastFirst(ray,T.DoubleSide,0,200);ys.x=x;ys.y=y;ys.z=z;if(r){yn.copy(r.face.normal);if(yn.y<0)yn.negate();return ys.s=y-r.distance}yn.set(0,1,0);return ys.s=-12};
-export const yerN=(x,z,o)=>o.copy(yn);
-export const carp=(p,r)=>{if(!bvh)return null;const q=bvh.closestPointToPoint(p,h,0,r);if(!q||q.distance>=r)return null;N.copy(p).sub(q.point);const d=N.length();if(d<1e-5)N.set(0,1,0);else N.multiplyScalar(1/d);S.der=r-d;S.tur=N.y>.7?'zemin':'duvar';return S};
+export const yer=(x,z,y)=>{if(DIS)return DIS.yer(x,z,y);y??=90;if(!bvh)return 0;if(Math.abs(x-ys.x)<.03&&Math.abs(z-ys.z)<.03&&Math.abs(y-ys.y)<.03)return ys.s;ray.origin.copy(yo.set(x,y,z));ray.direction.copy(AS);const r=bvh.raycastFirst(ray,T.DoubleSide,0,200);ys.x=x;ys.y=y;ys.z=z;if(r){yn.copy(r.face.normal);if(yn.y<0)yn.negate();return ys.s=y-r.distance}yn.set(0,1,0);return ys.s=-12};
+export const yerN=(x,z,o)=>DIS?DIS.yerN(x,z,o):o.copy(yn);
+export const carp=(p,r)=>{if(DIS)return DIS.carp(p,r);if(!bvh)return null;const q=bvh.closestPointToPoint(p,h,0,r);if(!q||q.distance>=r)return null;N.copy(p).sub(q.point);const d=N.length();if(d<1e-5)N.set(0,1,0);else N.multiplyScalar(1/d);S.der=r-d;S.tur=N.y>.7?'zemin':'duvar';return S};
 const indir=async(u,ilerle)=>{const r=await fetch(u);if(!r.ok)throw new Error(u+' '+r.status);const top=+r.headers.get('content-length')||0;if(!r.body||!top){const b=await r.arrayBuffer();ilerle(1);return b}const o=r.body.getReader(),L=[];let n=0;for(;;){const {done,value}=await o.read();if(done)break;L.push(value);n+=value.length;ilerle(Math.min(1,n/top))}const b=new Uint8Array(n);let i=0;for(const x of L){b.set(x,i);i+=x.length}return b.buffer};
 export async function saha(R,{az,sayfa,surum=''},ilerle){
  const sah=new T.Scene,P={},pay={yer:.42,carp:.12,doku:.4,gok:.02},say=()=>ilerle(Object.entries(pay).reduce((s,[k,w])=>s+w*(P[k]||0),0));const kt=new KTX2Loader().setTranscoderPath('basis/').detectSupport(R);

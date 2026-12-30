@@ -53,3 +53,6 @@ h('Kalkın. Tam karşıda, paslı kirişlerin altında geçit var.',-33,5.2,3.4,
   {s:'Bir de ileri takla atın. Sağ çubuğu sonuna kadar ileri itin.',takla:2},
   {s:'Harika. Ufku yeniden düzeltin.',...dur(1.2,o=>o.u.egim()<.5&&o.u.v.y>-2&&yuk(o)>2)}]}
 ]};
+
+// Şehir dersleri: aynı temel adımlar, kalkış yerine göre
+export const sehirDers=(tip,TUR)=>{const L=DERS[tip].filter(d=>['serbest','kalk','takla'].includes(d.id)).map(d=>({...d,bas:undefined,a:d.id==='serbest'?'Bütün şehir açık, istediğiniz yere uçun':d.a}));if(TUR)L.splice(2,0,{id:'tur-'+TUR.id,ad:TUR.ad,a:TUR.a,iyi:tip==='fpv'?90:170,hava:tip==='fpv'?0:10,ad_:TUR.h.map(([x,y,z],i)=>h(i===0?TUR.s:'',x,y,z,TUR.r||5))});if(tip==='dji'){const e=DERS.dji.find(d=>d.id==='eve');L.push({...e,bas:undefined,ad_:[{s:'Otuz metreye yükselin, sonra uzağa uçun.',b:o=>yuk(o)>28&&Math.hypot(o.u.p.x-o.u.ev.x,o.u.p.z-o.u.ev.z)>60},...e.ad_.slice(1)]})}return L};

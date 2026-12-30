@@ -3,6 +3,12 @@ import sys,time,io
 from playwright.sync_api import sync_playwright
 from PIL import Image
 I=[]
+import hashlib,os,subprocess
+os.makedirs('/tmp/hk',exist_ok=True)
+def hel(r):
+    u=r.request.url;f='/tmp/hk/'+hashlib.md5(u.encode()).hexdigest()
+    if not os.path.exists(f):(subprocess.run(['curl','-s','--retry','3','-o',f+str(os.getpid()),u]),os.replace(f+str(os.getpid()),f))
+    r.fulfill(body=open(f,'rb').read(),headers={'access-control-allow-origin':'*','content-type':'application/json' if u.endswith('json') else 'application/octet-stream'})
 import glob,re,math,numpy as np
 D='/tmp/claude-tool-results/b0cd78bb-f84e-5d40-9f42-2f27117f6189/'
 def yon(route):
@@ -31,9 +37,9 @@ with sync_playwright() as p:
     b=p.chromium.launch(args=['--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader'])
     for a in sys.argv[2:]:
         d,q,j=a.split('|',2);w,h=map(int,d.split('x'));g=b.new_page(viewport={'width':w,'height':h},is_mobile=w<h or h<450,has_touch=w<h or h<450) if False else b.new_context(viewport={'width':w,'height':h},has_touch=w<h or h<450,is_mobile=w<h or h<450).new_page();g.set_default_timeout(300000)
-        g.route(re.compile('titiler|terrarium|openfreemap|openaerial'),yon)
+        g.route('**/kartta.hel.fi/**',hel);g.route(re.compile('titiler|terrarium|openfreemap|openaerial'),yon)
         g.on('pageerror',lambda e:print('HATA',str(e)[:700]));g.on('console',lambda m:(m.type=='error' or 'shader' in m.text.lower()) and print('K',m.text[:900]))
-        g.add_init_script("window.requestAnimationFrame=(f=>c=>window.DURDU?0:f(c))(window.requestAnimationFrame.bind(window));localStorage.setItem('ucus',JSON.stringify({gor:window.name||(location.search.includes('q=1')?'yuksek':'dusuk')}))")
+        g.add_init_script("window.requestAnimationFrame=(f=>c=>window.DURDU&&window.__s&&c===__s.kare?0:f(c))(window.requestAnimationFrame.bind(window));localStorage.setItem('ucus',JSON.stringify({gor:window.name||(location.search.includes('q=1')?'yuksek':'dusuk')}))")
         t=time.time();g.goto('http://localhost:8140/ucus/'+q);g.wait_for_function('window.__s',timeout=300000);g.evaluate("window.DURDU=1;0")
         g.evaluate("window.ILER=(s,f)=>{const e=__s.R.render;const G=__s;const gz=G.ciz;for(let i=0;i<s*30;i++){f&&f(G.u(),i/30);__s.R.render=()=>{};G.tik(1/30)}__s.R.render=e;G.tik(1/60)}")
         for k in j.split(';;'):
