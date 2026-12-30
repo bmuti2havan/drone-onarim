@@ -19,6 +19,6 @@ Ekranlar `src/86-fpv.js`, karşılama ekranı `src/39-karsilama.js`, derleme `FP
 
 ## Uçuş simülasyonu
 
-`ucus/` klasöründedir, kaynağı `kaynak/ucus/`, derleme `bash kur.sh`. Adres: `ucus/?d=mini|mavic|neo|fpv|fpv6`, yer için `&y=blok|pripyat|tekirova|bozcaada|batum|ios`.
+`ucus/` klasöründedir, kaynağı `kaynak/ucus/`, derleme `bash kur.sh`. Adres: `ucus/?d=mini|mavic|neo|fpv|fpv6`, yer için `&y=blok|pripyat|tekirova|bozcaada|batum`.
 
 Kullanılan açık kaynaklar: three.js (MIT), EZ-Tree ağaçları ve dokuları (MIT, Daniel Greenheck), OpenAerialMap dron çekimleri (CC BY 4.0, çekenlerin adı ekranda yazar), OpenStreetMap ve OpenMapTiles verisi (ODbL, OpenFreeMap sunucusu), Terrain Tiles yükseklik verisi (Mapzen, AWS Open Data).
