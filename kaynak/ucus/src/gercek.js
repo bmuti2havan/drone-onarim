@@ -41,4 +41,8 @@ export async function gercekYukle(y,ilerle,iyi){
 export async function yerAra(q){const m=q.match(/^\s*(-?\d{1,2}[.,]\d+)\s*[,; ]\s*(-?\d{1,3}[.,]\d+)\s*$/);if(m)return [{ad:'Seçilen nokta',a:q,lat:+m[1].replace(',','.'),lon:+m[2].replace(',','.')}];const e=encodeURIComponent(q);
  const A=async()=>{const j=await bek(fetch('https://nominatim.openstreetmap.org/search?format=jsonv2&limit=6&accept-language=tr&q='+e).then(r=>r.json()),7000);return j.map(r=>({ad:r.name||r.display_name.split(',')[0],a:r.display_name.split(',').slice(1).join(',').trim(),lat:+r.lat,lon:+r.lon}))},
  B=async()=>{const j=await bek(fetch('https://photon.komoot.io/api/?limit=6&q='+e).then(r=>r.json()),9000);return j.features.map(f=>{const p=f.properties;return {ad:p.name||q,a:[p.district,p.county,p.state,p.country].filter(Boolean).join(', '),lat:f.geometry.coordinates[1],lon:f.geometry.coordinates[0]}})};
- try{const r=await A();if(r.length)return r}catch{}return B()}
+ const sd=t=>t.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i').replace(/[^\p{L}\d ]/gu,' ').trim(),
+ C=async()=>{SEH=SEH||await fetch('sehir.json').then(r=>r.json());const k=sd(q),w=k.split(/ +/),r=SEH.filter(v=>{const t=(v.t=v.t||sd(v[0]+' '+v[1]));return w.every(x=>t.split(' ').some(y=>y.startsWith(x)))});r.sort((a,b)=>(sd(b[0])===k||sd(b[0])===w[0])-(sd(a[0])===k||sd(a[0])===w[0]));return r.slice(0,6).map(v=>({ad:v[0],a:v[1],lat:v[2],lon:v[3]}))};
+ for(const f of [A,B])try{const r=await f();if(r.length)return r}catch{}return C()}
+let SEH;
+
