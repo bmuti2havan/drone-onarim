@@ -43,7 +43,7 @@ export const DERS={dji:[
  {id:'donus',ad:'Yatarak dönüş',a:'Sağ ve sol çubuk birlikte',iyi:45,ad_:[
   hal('Kalkın ve ilk halkadan geçin.',0,4,-20,2.6),hal('Aynı anda iki çubuğu da sağa itin. Drone yatarak döner.',17,4,-36,2.6),hal('Şimdi ikisini de sola.',0,4,-52,2.6),hal('Yine sağa.',16,4,-68,2.6),hal('Geniş bir dönüşle geri gelin.',34,5,-50,3),hal('',24,4,-24,3)]},
  {id:'kapi',ad:'Üç kapı',a:'Kapının ortasından geçin',iyi:32,kapi:3},
- {id:'yaris',ad:'Yarış turu',a:'Yedi kapı, süre tutulur',iyi:42,kapi:7},
+ {id:'yaris',ad:'Yarış turu',a:'Kapılar ve ambar, süre tutulur',iyi:45,kapi:8},
  {id:'insaat',ad:'İnşaatın içinden',a:'Dar yer, yavaş gaz',iyi:70,bas:[72,-50,0],ad_:[
   hal('Kalkın ve binaya yaklaşın.',72,2.4,-72,2.2),{s:'Alt kattaki açıklıktan içeri girin.',b2:[1.5,1.6,2.5]},{s:'Arka taraftan çıkın.',b2:[-3,1.7,-10]},hal('Binanın üstünden aşarak geri dönün.',70,16,-92,4),hal('',72,5,-60,3)]},
  {id:'takla',ad:'İlk takla',a:'ACRO ister',iyi:40,acro:1,hava:0,ad_:[
