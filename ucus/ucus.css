@@ -61,3 +61,4 @@ html.cevir #kart.acik{align-items:center}html.cevir #kart>div{border-radius:1.4r
 @media(orientation:landscape) and (max-height:22rem){.alt canvas{width:4.2rem;height:4.2rem}.alt dd{font-size:1.08rem}}
 @media(max-width:52rem){body:not(.fpv) .alt{left:55%;gap:.5rem}.alt canvas{width:4rem;height:4rem}.alt dd{min-width:3.6rem;font-size:1.05rem}.uc button{min-width:2.2rem;padding:0 .35rem;font-size:.82rem}}
 html.cevir .alt{left:50%}
+.hrt{font-size:.88rem;opacity:.9}
