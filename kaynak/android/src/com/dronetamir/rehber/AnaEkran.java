@@ -29,7 +29,7 @@ public class AnaEkran extends Activity {
   @Override protected void onPause(){super.onPause();if(w!=null)w.onPause();}
   @Override protected void onResume(){super.onResume();if(w!=null)w.onResume();}
   @Override protected void onDestroy(){if(w!=null){kok.removeAllViews();w.destroy();w=null;}super.onDestroy();}
-  class Kopru{
+  public class Kopru{
     @JavascriptInterface public String durum(){return depo.durum();}
     @JavascriptInterface public void indir(String g){depo.basla(g);runOnUiThread(AnaEkran.this::ekran);}
     @JavascriptInterface public void durdur(String g){depo.dur(g);}
