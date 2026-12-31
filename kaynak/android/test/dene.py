@@ -17,7 +17,7 @@ R='/home/claude/drone-onarim/'
 for y,h in(('index.html',{}),('v-s01.mp4',{'Range':'bytes=1000-1999'}),('ses-01.mp3',{'Range':'bytes=500-'}),('v-s01.mp4',{'Range':'bytes=-100'}),('v-s01.mp4',{'Range':'bytes=999999999-'}),('yok.txt',{}),('../anahtar',{}),('index.html',{'Host':'kotu.com'})):
     k,b,v=al(u.a+y,h);d=open(R+y,'rb').read() if os.path.exists(R+y) and k<300 else b'';r=h.get('Range','')
     es=d if not r else d[1000:2000] if '1999' in r else d[500:] if '500' in r else d[-100:];print(y,h,k,b.get('Content-Range'),'AYNI' if k<300 and es==v else '')
-print('indir',u.k('indir h1'),u.k('indir v1'));t=time.time()
+print('indir',u.k('indir h1'),u.k('indir v1'),u.k('indir dm'));t=time.time()
 while True:
     d=json.loads(u.k('durum'));g=d['g']
     if not any(x['is'] for x in g.values()):break

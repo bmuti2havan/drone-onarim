@@ -8,7 +8,7 @@ const karsIlk=kis=>{const h=location.hash;let yeni=true;try{yeni=!sessionStorage
 const ucPil=m=>FPV_VAR?`<li class="kr-u"><a href="ucus/?d=${m}">${si('cubuk')}Uçur</a></li>`:'';
 const ucSat=()=>FPV_VAR?`<a class="sat" href="ucus/?d=${D.m}"><span class="g alet-c">${si('cubuk')}</span><b>Uçuş simülasyonu</b><small>Önce burada çarpın, gerçeği kırılmasın</small>${si('ileri')}</a>`:'';
 // uygulamada indirilenler, sitede Android uygulaması
-const APKB='https://github.com/bmuti2havan/drone-onarim/releases/latest/download/Drone-Rehberi.apk';
+const APKB='https://bmuti2havan.github.io/drone-onarim/apk/Drone-Rehberi.apk';
 const uygBag=()=>!FPV_VAR?'':window.Cihaz?`<a class="kr-uyg" href="indir.html">${si('indir')}İndirilenler</a>`:/iPhone|iPad/.test(navigator.userAgent)?'':`<a class="kr-uyg" href="${APKB}">${si('indir')}Uygulamayı indir</a>`;
 const kGor=m=>gor(m==='fpv6'?'ghero':MR[m],'','');
 const kBilgi=m=>{const J=Object.values(V.J[m]),A=new Set(J.flatMap(o=>o.a)),r=kayitlar().find(x=>x.m===m&&(x.durum==='suruyor'||x.durum==='bekliyor')),o=r&&V.J[m][r.is],n=r?o.a.filter(k=>r.tam[k]).length:0;

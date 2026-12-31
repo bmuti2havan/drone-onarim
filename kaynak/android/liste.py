@@ -20,6 +20,7 @@ def grup(p):
     a=os.path.basename(p)
     if p.startswith('ucus/helsinki/') and a.endswith('.b3dm'):return ','.join(g for g,s in HH.items() if int(a[:-5]) in s) or '-'
     if p.startswith('ucus/degirmen/b'):return 'd'
+    if p.startswith('ucus/degirmen/') and a!='gok.webp':return 'dm'
     if a.startswith('v-') and a.endswith('.mp4'):return {'x':'v2','y':'v3','w':'v4','z':'v5'}.get(a[2],'v1')
     return 'c'
 L=[]

@@ -25,7 +25,7 @@ public class Sunucu {
     else if(in!=null&&par)atla(in,b0);
     long n=b1-b0+1;o.write(("HTTP/1.1 "+(par?"206 Partial Content":"200 OK")+"\r\nContent-Type: "+tur(y)+"\r\nAccept-Ranges: bytes\r\nCache-Control: no-cache\r\nX-Content-Type-Options: nosniff\r\n"+(par?"Content-Range: bytes "+b0+"-"+b1+"/"+boy+"\r\n":"")+"Content-Length: "+n+"\r\n\r\n").getBytes(StandardCharsets.US_ASCII));if(bas){if(in!=null)in.close();return true;}
     // siteden gelen küçük dosyayı bir sonraki sefere sakla
-    boolean sakla=c!=null&&!par&&boy<8_000_000L;File g=sakla?new File(depo.dos,d.h+".s"+depo.sayac.incrementAndGet()):null;OutputStream f=null;java.security.MessageDigest m=Depo.sha();if(sakla)try{f=new FileOutputStream(g);}catch(IOException e){f=null;}
+    boolean sakla=c!=null&&!par&&boy<60_000_000L;File g=sakla?new File(depo.dos,d.h+".s"+depo.sayac.incrementAndGet()):null;OutputStream f=null;java.security.MessageDigest m=Depo.sha();if(sakla)try{f=new FileOutputStream(g);}catch(IOException e){f=null;}
     long kal=n;byte[] t=new byte[65536];try{while(kal>0){int k=in.read(t,0,(int)Math.min(t.length,kal));if(k<0)break;if(f!=null){try{f.write(t,0,k);m.update(t,0,k);}catch(IOException e){f=null;}}o.write(t,0,k);kal-=k;}}finally{try{in.close();}catch(IOException e){}if(f!=null)f.close();if(g!=null&&(f==null||kal!=0||!Depo.ozet(m).equals(d.h)||!g.renameTo(depo.yer(d))))g.delete();}
     return kal==0;}
   static void atla(InputStream in,long n) throws IOException{while(n>0){long k=in.skip(n);if(k<=0){if(in.read()<0)throw new EOFException();k=1;}n-=k;}}

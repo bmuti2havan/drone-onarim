@@ -3,7 +3,7 @@
 DJI Mini 5 Pro, Mavic 3T ve Neo 2 için Türkçe tamir ve kalibrasyon rehberi. DJI ile bağlantısı yoktur.
 
 - `index.html`: uygulama. Kurulum gerekmez, bir web sunucusunda açılır.
-- **Android uygulaması**: [Drone-Rehberi.apk](https://github.com/bmuti2havan/drone-onarim/releases/latest/download/Drone-Rehberi.apk). Rehber ve değirmen içinde gelir; videolar, keskin görüntü ve Helsinki uygulamanın “İndirilenler” ekranından iner. Kaynağı `kaynak/android/`. Site her değiştiğinde `derle.sh` ya da `liste.py` çalıştırılıp `dosyalar.txt` yenilenmelidir.
+- **Android uygulaması**: [Drone-Rehberi.apk](https://bmuti2havan.github.io/drone-onarim/apk/Drone-Rehberi.apk). Rehber içinde gelir; videolar, değirmen ve Helsinki uygulamanın “İndirilenler” ekranından iner. Kaynağı `kaynak/android/`. Site her değiştiğinde `derle.sh` ya da `liste.py` çalıştırılıp `dosyalar.txt` yenilenmelidir.
 - `apk/Drone-Kalibrasyon.apk`: DJI Fly üzerinden kalibrasyona yardım eden Android uygulaması. İlk deneme sürümü, gerçek telefonda henüz sınanmadı.
 - `kaynak/`: kaynak kodlar.
 
