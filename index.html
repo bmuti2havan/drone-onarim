@@ -6,6 +6,7 @@
 <meta name="claude:search" content="DJI Mini 5 Pro, Mavic 3T ve Neo 2 için Türkçe tamir uygulaması. Arıza bulucu, 38 tamir planı, 160 adım, gerçek videolar, Türkçe sesli anlatım, temel el hareketleri dersleri, soket ve lehim haritası, vida kutusu, vida ölçer, servis defteri, parça haritası, ekran uyarıları, ışıkların anlamı, aletler ve güvenlik.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#a9dad4">
+<script src="cihaz.js"></script>
 <style>
 @font-face{font-family:Govde;src:url(yazi-a.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:Govde;src:url(yazi-ax.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
@@ -554,6 +555,9 @@ dialog:not(.foto){margin:auto;border-radius:1.2rem}
 @media(min-width:62rem){.kars{grid-template:auto auto 1fr auto/minmax(24rem,2fr) 3fr;grid-template-areas:"c c" "b o" "i o" "n o";column-gap:1rem}.kars .cetvel-ust{grid-area:c}.kr-b{grid-area:b;padding:3rem 0 0 4rem}.kr-o{grid-area:o}.kr-i{grid-area:i;align-self:center;padding:0 0 0 4rem}.kr-n{grid-area:n;padding:0 0 3rem 4rem}.kr-k{flex-basis:88%}.kr-k:first-child{margin-left:6%}.kr-k:last-child{margin-right:6%}.kr-k button{padding:3rem 2rem}}
 @media(orientation:landscape) and (max-height:34rem) and (max-width:61.99rem){.kars{grid-template:auto auto 1fr auto/minmax(19rem,1fr) 1fr;grid-template-areas:"c c" "b o" "i o" "n o"}.kars .cetvel-ust{grid-area:c}.kr-b{grid-area:b}.kr-b h1{font-size:1.9rem}.kr-o{grid-area:o}.kr-i{grid-area:i;align-self:center}.kr-i h2{font-size:1.5rem}.kr-i p{display:none}.kr-n{grid-area:n;padding-top:.6rem}.kr-d .dug{min-height:3rem}}
 .kr-s{align-items:center;flex-wrap:wrap;gap:.4rem 1.2rem}.kr-u{margin-left:auto}.kr-u a{display:flex;align-items:center;gap:.4rem;min-height:2.6rem;padding:0 1rem 0 .8rem;border-radius:2rem;background:var(--koyu);color:var(--koyuy);font-weight:700;text-decoration:none}.kr-u .sm{width:1.3rem;height:1.3rem}
+
+.kr-b{position:relative}.kr-uyg{position:absolute;right:1.1rem;top:.75rem;display:inline-flex;align-items:center;gap:.35rem;min-height:2.6rem;padding:0 1rem 0 .75rem;border-radius:2rem;box-shadow:inset 0 0 0 2px var(--koyu);font-weight:700;font-size:.95rem;text-decoration:none;color:inherit}.kr-uyg .sm{width:1.25rem;height:1.25rem}
+.kr-b:has(.kr-uyg) h1{margin-top:1.15rem}@media(min-width:62rem){.kr-uyg{position:static;margin-top:1rem}}
 
 </style>
 </head>
@@ -1110,11 +1114,14 @@ const kLis=()=>KGR.flatMap(g=>g[1]).filter(m=>M[m]);
 const karsIlk=kis=>{const h=location.hash;let yeni=true;try{yeni=!sessionStorage.getItem('kars');sessionStorage.setItem('kars','1')}catch{}if(M[kis]||(h&&h!=='#ariza'&&h!=='#model')||!(yeni||!h))return;kAcilis=true;if(D.m)try{history.replaceState(null,'',location.pathname+'#model')}catch{}};
 const ucPil=m=>FPV_VAR?`<li class="kr-u"><a href="ucus/?d=${m}">${si('cubuk')}Uçur</a></li>`:'';
 const ucSat=()=>FPV_VAR?`<a class="sat" href="ucus/?d=${D.m}"><span class="g alet-c">${si('cubuk')}</span><b>Uçuş simülasyonu</b><small>Önce burada çarpın, gerçeği kırılmasın</small>${si('ileri')}</a>`:'';
+// uygulamada indirilenler, sitede Android uygulaması
+const APKB='https://github.com/bmuti2havan/drone-onarim/releases/latest/download/Drone-Rehberi.apk';
+const uygBag=()=>!FPV_VAR?'':window.Cihaz?`<a class="kr-uyg" href="indir.html">${si('indir')}İndirilenler</a>`:/iPhone|iPad/.test(navigator.userAgent)?'':`<a class="kr-uyg" href="${APKB}">${si('indir')}Uygulamayı indir</a>`;
 const kGor=m=>gor(m==='fpv6'?'ghero':MR[m],'','');
 const kBilgi=m=>{const J=Object.values(V.J[m]),A=new Set(J.flatMap(o=>o.a)),r=kayitlar().find(x=>x.m===m&&(x.durum==='suruyor'||x.durum==='bekliyor')),o=r&&V.J[m][r.is],n=r?o.a.filter(k=>r.tam[k]).length:0;
  return `<h2>${M[m]}</h2><p>${KRS[m][0]}</p><ul class="kr-s"><li><b>${FPM(m)?V.FP[m].s.length:J.length}</b>${FPM(m)?'aşama':'plan'}</li><li><b>${A.size}</b>adım</li><li><b>${V.P[m].length}</b>parça</li>${ucPil(m)}</ul><div class="kr-d">${o?`<button class="dug ana" data-e="krsDevam|${m}|${r.id}"><span>Devam et<small>${kac(o.ad)}, ${n} / ${o.a.length}</small></span></button><button class="dug" data-e="modelSec|${m}">${KRS[m][1]}</button>`:`<button class="dug ana" data-e="modelSec|${m}">${KRS[m][1]}</button>`}</div>`};
 const ekrModel=ilk=>{const s=new Date().getHours(),L=kLis();kSec=M[D.m]?D.m:L[0];
- return `<div class="mat kars${kAcilis||ilk?' ac':''}"><div class="cetvel-ust"></div><header class="kr-b">${kAcilis||ilk?'':`<button class="geri" data-e="geri|ariza">${si('geri')}<span>Geri</span></button>`}<p>${s<5?'İyi geceler':s<12?'Günaydın':s<18?'İyi günler':'İyi akşamlar'}</p><h1>Bugün hangi drone?</h1></header>
+ return `<div class="mat kars${kAcilis||ilk?' ac':''}"><div class="cetvel-ust"></div><header class="kr-b">${kAcilis||ilk?'':`<button class="geri" data-e="geri|ariza">${si('geri')}<span>Geri</span></button>`}<p>${s<5?'İyi geceler':s<12?'Günaydın':s<18?'İyi günler':'İyi akşamlar'}</p><h1>Bugün hangi drone?</h1>${uygBag()}</header>
  <div class="kr-o"><div class="kr-v" id="krv" tabindex="0" role="group" aria-roledescription="kaydırmalı liste" aria-label="Drone’lar">${L.map(m=>`<div class="kr-k" data-m="${m}"><button data-e="modelSec|${m}" tabindex="-1" aria-label="${M[m]}">${kGor(m)}</button></div>`).join('')}</div></div>
  <div class="kr-i" id="kri" aria-live="polite">${kBilgi(kSec)}</div>
  <nav class="kr-n" aria-label="Drone seçin">${KGR.map(([a,G])=>[a,G.filter(m=>M[m])]).filter(g=>g[1].length).map(([a,G])=>`<div style="flex:${G.length}"><span>${a}</span><div>${G.map(m=>`<button data-e="krs|${m}" data-m="${m}" aria-label="${M[m]}" aria-pressed="${m===kSec}">${gor(MR[m],'','')}</button>`).join('')}</div></div>`).join('')}</nav></div>`};

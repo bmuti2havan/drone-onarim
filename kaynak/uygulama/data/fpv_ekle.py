@@ -61,4 +61,5 @@ def site(h,js):
     a="“Drone Kalibrasyon” ayrı bir Android uygulamasıdır, bu sayfadan kurulmaz.";assert a in js
     js=js.replace(a,'“Drone Kalibrasyon” ayrı bir Android uygulamasıdır. <a href="apk/Drone-Kalibrasyon.apk" download>APK dosyasını indirin.</a>')
     h=h.replace('<title>Drone onarım rehberi, gerçek görseller</title>','<title>Drone onarım ve FPV kurulum rehberi</title>').replace('Tamir matı açılıyor','Çalışma matı açılıyor')
+    h=h.replace('<style>','<script src="cihaz.js"></script>\n<style>',1)
     return h,js

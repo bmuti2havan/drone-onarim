@@ -1,0 +1,7 @@
+# bash derle.sh SURUM_ADI : siteyi listeler, APK üretir
+set -e;cd /home/claude/uyg;S=/home/claude/drone-onarim;unset JAVA_TOOL_OPTIONS _JAVA_OPTIONS;B=$(ls -d sdk/android-14 sdk/android-34|while read d;do [ -f $d/aapt2 ]&&echo $d;done|head -1);P=$(find sdk/ -name android.jar|head -1)
+cp site/cihaz.js site/indir.html $S/;sed -i 's#APKADRES#https://github.com/bmuti2havan/drone-onarim/releases/latest/download/Drone-Rehberi.apk#' $S/indir.html;python3 liste.py;KOD=$(head -1 $S/dosyalar.txt|cut -d' ' -f2);KOD=${KOD:2}
+rm -rf out as;mkdir -p out/c out/d as/s;cp $S/dosyalar.txt as/s/;awk '$3=="c"{print $4}' $S/dosyalar.txt|tar -C $S -cf - -T -|tar -C as/s -xf -
+$B/aapt2 compile --dir res -o out/r.zip;$B/aapt2 link -o out/a.apk -I $P --manifest AndroidManifest.xml -A as -0 mp3 -0 webp -0 jpg -0 ktx2 -0 glb -0 woff2 --min-sdk-version 26 --target-sdk-version 34 --version-code $KOD --version-name ${1:-1.0} --java out/g out/r.zip
+javac -encoding UTF-8 -nowarn --release 11 -cp $P -d out/c src/com/dronetamir/rehber/*.java 2>/dev/null;java -cp lib/r8.jar com.android.tools.r8.D8 --release --min-api 26 --lib $P --output out/d $(find out/c -name '*.class');(cd out/d&&zip -qj ../a.apk classes.dex);$B/zipalign -f 4 out/a.apk out/b.apk
+$B/apksigner sign --ks /home/claude/apk/anahtar.jks --ks-pass pass:dronetamir --out Drone-Rehberi.apk out/b.apk;$B/apksigner verify -v Drone-Rehberi.apk|head -4;$B/aapt2 dump badging Drone-Rehberi.apk|grep -E "^package|sdk|targetSdk|permission|application-label:"|head;ls -la Drone-Rehberi.apk
